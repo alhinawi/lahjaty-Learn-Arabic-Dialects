@@ -6852,7 +6852,19 @@
         "standard": "جبل سمحان",
         "noteAr": "جبل سمحان، أعلى جبال ظفار، ومن آخر معاقل النمر العربي",
         "note": "Jabal Samhan is Dhofar's highest mountain and a last refuge of the Arabian leopard",
-        "example": "من جبل سمحان تشوف السحاب تحتك في الخريف"
+        "example": "من جبل سمحان تشوف السحاب تحتك في الخريف",
+        "noteSources": [
+          {
+            "title": "Oman News Agency: Jabal Samhan summit documented as Dhofar's highest point",
+            "titleAr": "وكالة الأنباء العُمانية: توثيق أعلى ارتفاع في ظفار بقمة جبل سمحان",
+            "url": "https://alroya.om/post/368497/%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D8%A9-%D8%AA%D9%86%D9%81%D8%B0-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%A8%D9%88%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9-%D8%A8%D9%82%D9%85%D8%A9-%D8%AC%D8%A8%D9%84-%D8%B3%D9%85%D8%AD%D8%A7%D9%86"
+          },
+          {
+            "title": "IUCN SSC Cat Specialist Group: Arabian leopard in Oman",
+            "titleAr": "فريق المختصين بالقط البري IUCN SSC: النمر العربي في عُمان",
+            "url": "https://www.catsg.org/_files/ugd/7a07e2_4bb123207d774d7d89dfe8e075d32d55.pdf"
+          }
+        ]
       },
       {
         "id": "famous.raysut",
