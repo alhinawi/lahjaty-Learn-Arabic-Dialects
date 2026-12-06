@@ -55,6 +55,9 @@ export interface SeoEntry {
   jsonLd?: Record<string, unknown>
 }
 
+/** The form the site actually serves: the static export uses trailing slashes, so a bare path 308s to the slashed one. */
+export const servedPath = (path: string) => (path.endsWith('/') ? path : `${path}/`)
+
 const sections: [string, string, string][] = [
   ['dialects', t('allDialects'), t('tagline')],
   ['lessons', t('lessonsTitle'), t('heroBody').split('،')[0]],
@@ -75,7 +78,7 @@ const itemList = (name: string, paths: string[]): Record<string, unknown> => ({
   '@type': 'ItemList',
   name,
   numberOfItems: paths.length,
-  itemListElement: paths.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}${p}` })),
+  itemListElement: paths.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}${servedPath(p)}` })),
 })
 
 /** Concept pages the catalog actually ships: those with at least one dialect variant. */
@@ -160,7 +163,7 @@ export function seoCatalog(): SeoEntry[] {
           name: e.fs,
           alternateName: [...new Set(Object.values(e.words))].slice(0, 20),
           description: e.en,
-          inDefinedTermSet: { '@type': 'DefinedTermSet', name: t('dictTitle'), url: `${SITE_URL}/dictionary` },
+          inDefinedTermSet: { '@type': 'DefinedTermSet', name: t('dictTitle'), url: `${SITE_URL}/dictionary/` },
         },
       }
     }),
@@ -190,7 +193,7 @@ export function seoCatalog(): SeoEntry[] {
             '@type': 'DefinedTerm',
             name: concept.name,
             alternateName: [concept.nameEn, ...new Set(variants.map((v) => v.phrase.text))].slice(0, 20),
-            inDefinedTermSet: { '@type': 'DefinedTermSet', name: t('conceptsTitle'), url: `${SITE_URL}/concepts` },
+            inDefinedTermSet: { '@type': 'DefinedTermSet', name: t('conceptsTitle'), url: `${SITE_URL}/concepts/` },
           },
         }
         return [entry]
@@ -279,7 +282,7 @@ function breadcrumbs(path: string) {
   for (let i = 1; i <= parts.length; i++) {
     const sub = '/' + parts.slice(0, i).join('/')
     const name = seoByPath.get(sub)?.title
-    if (name) items.push({ name, url: SITE_URL + sub })
+    if (name) items.push({ name, url: SITE_URL + servedPath(sub) })
   }
   return {
     '@type': 'BreadcrumbList',
