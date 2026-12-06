@@ -12,8 +12,9 @@ import {
 } from './content'
 import { allDictEntries, topicEntries } from './dictionaryAll'
 import { allEgyptNodes } from './egypt'
-import { sharePath } from './og'
-import { metadataFor, jsonLdFor, seoByPath, seoCatalog } from './seo'
+import { sharePath, SITE_URL } from './og'
+import { metadataFor, jsonLdFor, seoByPath, seoCatalog, servedPath } from './seo'
+import sitemap from '../app/sitemap'
 
 /** Every route pattern that has a page, e.g. '/concepts/[conceptId]', from src/app on disk. */
 function routePatterns(): string[] {
@@ -100,6 +101,19 @@ describe('seo catalog route coverage', () => {
     }
   })
 
+  it('lists the served trailing-slash URL for every sitemap entry', () => {
+    const entries = seoCatalog().filter((e) => e.sitemap)
+    const listed = sitemap()
+    expect(listed).toHaveLength(entries.length)
+    expect(listed.map((item) => item.url)).toEqual(entries.map((e) => SITE_URL + servedPath(e.path)))
+    for (const item of listed) {
+      expect(item.url.startsWith(SITE_URL), item.url).toBe(true)
+      expect(item.url.endsWith('/'), item.url).toBe(true)
+      expect(item.url.endsWith('//'), item.url).toBe(false)
+    }
+    expect(servedPath('/')).toBe('/')
+  })
+
   it('keeps personal pages, interactive shells and share targets out of the sitemap', () => {
     for (const path of ['/favorites', '/settings', '/profile', '/search', '/compare', '/practice/cards', '/practice/meaning']) {
       expect(seoByPath.get(path)!.sitemap, path).toBe(false)
@@ -118,7 +132,7 @@ describe('seo catalog route coverage', () => {
       ['/concepts', concepts.filter((c) => famousByConcept(c.id).some((v) => v.dialectId !== STANDARD_ID)).length],
       ['/regions', WORD_GROUPS.length],
     ]
-    const paths = new Set(catalog.map((e) => e.path))
+    const paths = new Set(catalog.map((e) => e.path.replace(/\/$/, '')))
     for (const [path, count] of indexes) {
       const ld = jsonLdFor(path)
       expect(ld, path).not.toBeNull()
@@ -129,7 +143,7 @@ describe('seo catalog route coverage', () => {
       expect(list!.itemListElement, path).toHaveLength(count)
       for (const [i, item] of list!.itemListElement!.entries()) {
         expect(item.position, `${path} item ${i}`).toBe(i + 1)
-        const itemPath = item.url.replace(/^https?:\/\/[^/]+/, '')
+        const itemPath = item.url.replace(/^https?:\/\/[^/]+/, '').replace(/\/$/, '')
         expect(paths.has(itemPath), `${path} lists non-page ${itemPath}`).toBe(true)
       }
     }
