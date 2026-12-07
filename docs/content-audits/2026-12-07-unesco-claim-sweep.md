@@ -38,3 +38,17 @@ The five fixed notes are accurate now but still uncited, because each needs a se
 ## Limits
 
 This checks what each note says about inscription status and nothing else: not pronunciation, examples, dialect placement, or the other factual claims in unsourced notes such as Baalbek's superlatives. No audio, no new entries, no hosting change.
+
+## Citation outcome per entry
+
+Each corrected note now carries two sources: the inscription record, and a national source that is not UNESCO's text restated. Verified December 7, 2026.
+
+- `dho/famous.al_baleed`: UNESCO 1010, and Experience Oman's Al Baleed Archaeological Park page (Ministry of Heritage and Tourism), which says the park "is one of the Land of Frankincense sites inscribed on the UNESCO World Heritage List since 2000".
+- `emi/famous.al_ain`: UNESCO 1343, and Abu Dhabi's Department of Culture and Tourism page listing Al Ain's world heritage locations as the six oases and the archaeological sites of Hili, Hafeet and Bida bin Saud.
+- `shm/famous.jubbah`: UNESCO 1472, and the Saudi Ministry of Culture's Al Dalila route page for Jubbah, which describes the Jabal Umm Sinman petroglyphs and the site's World Heritage status.
+- `mar/famous.jemaa_el_fna`: UNESCO 331 for the medina, and the Moroccan Ministry of Youth, Culture and Communication's tangible-heritage page, which lists Marrakesh (1985) and states that Jemaa el-Fna was inscribed on the intangible heritage list. One national source covers both halves of the note.
+- `mar/famous.essaouira`: UNESCO 753, and the same Moroccan ministry page, which lists "مدينة الصويرة (قديمًا موغادور) (2001)".
+
+Essaouira was the entry at risk of staying uncited: the ministry's ticketing site and the national tourism page never state the inscription. The ministry's own heritage page does, so the note is cited rather than left bare.
+
+`src/lib/noteSources.test.ts` moves from twenty to twenty-five pinned notes, adding the five in dialect order.

@@ -5578,7 +5578,19 @@
         "standard": "جبّة",
         "noteAr": "جبّة في حائل، نقوش جبل أم سنمان الصخرية جزء من موقع النقوش الصخرية في منطقة حائل المسجل في اليونسكو",
         "note": "Jubbah in Ha'il holds the rock carvings of Jabal Umm Sinman, part of the Rock Art in the Hail Region World Heritage site",
-        "example": "نقوش جبّة عمرها آلاف السنين"
+        "example": "نقوش جبّة عمرها آلاف السنين",
+        "noteSources": [
+          {
+            "title": "UNESCO: Rock Art in the Hail Region of Saudi Arabia",
+            "titleAr": "اليونسكو: النقوش الصخرية في منطقة حائل",
+            "url": "https://whc.unesco.org/en/list/1472"
+          },
+          {
+            "title": "Saudi Ministry of Culture, Al Dalila: Jubbah",
+            "titleAr": "وزارة الثقافة السعودية، الدليل: جبّة",
+            "url": "https://aldalila.moc.gov.sa/en/route-detail/1ddd5390-43da-11ed-93db-ad35448c1c5c/grid"
+          }
+        ]
       },
       {
         "id": "famous.jabal_salma",
@@ -6008,7 +6020,19 @@
         "standard": "العين",
         "noteAr": "العين، مدينة الواحات، وفيها قلعة الجاهلي، ومواقعها الأثرية وواحاتها مسجلة في اليونسكو",
         "note": "Al Ain is the city of oases, home to Jahili Fort, and its archaeological sites and oases areas are a UNESCO World Heritage site",
-        "example": "أفلاج العين تسقي النخيل من زمان"
+        "example": "أفلاج العين تسقي النخيل من زمان",
+        "noteSources": [
+          {
+            "title": "UNESCO: Cultural Sites of Al Ain (Hafit, Hili, Bidaa Bint Saud and Oases Areas)",
+            "titleAr": "اليونسكو: المواقع الثقافية في العين (حفيت وهلي وبدع بنت سعود والواحات)",
+            "url": "https://whc.unesco.org/en/list/1343"
+          },
+          {
+            "title": "Department of Culture and Tourism Abu Dhabi: UNESCO World Heritage Sites",
+            "titleAr": "دائرة الثقافة والسياحة أبوظبي: مواقع التراث العالمي",
+            "url": "https://dct.gov.ae/en/what.we.do/culture/tangible.intangible.heritage/unesco.world.heritage.sites.aspx"
+          }
+        ]
       },
       {
         "id": "famous.sharjah",
@@ -6891,7 +6915,19 @@
         "standard": "البليد",
         "noteAr": "أرض البليد في صلالة، ميناء اللبان القديم، وهي أحد مواقع «أرض اللبان» المسجلة في اليونسكو",
         "note": "Al Baleed in Salalah was the old frankincense port and is one of the sites of the Land of Frankincense World Heritage listing",
-        "example": "في البليد متحف أرض اللبان"
+        "example": "في البليد متحف أرض اللبان",
+        "noteSources": [
+          {
+            "title": "UNESCO: Land of Frankincense",
+            "titleAr": "اليونسكو: أرض اللبان",
+            "url": "https://whc.unesco.org/en/list/1010"
+          },
+          {
+            "title": "Experience Oman: Al Baleed Archaeological Park",
+            "titleAr": "تجربة عمان: حديقة البليد الأثرية",
+            "url": "https://experienceoman.om/destinations/dhofar/al-baleed-archaeological-park"
+          }
+        ]
       },
       {
         "id": "famous.jabal_samhan",
@@ -8001,7 +8037,19 @@
         "standard": "ساحة جامع الفنا",
         "noteAr": "ساحة مراكش الشهيرة، مسرح مفتوح للحكواتية والموسيقى والأكل، داخل مدينة مراكش العتيقة المسجلة في اليونسكو، وهي نفسها على قائمة التراث غير المادي",
         "note": "Jemaa el-Fnaa in Marrakech is an open-air theatre of storytellers, musicians and food stalls, inside the UNESCO-listed medina and itself on UNESCO's intangible heritage list",
-        "example": "جامع الفنا بالليل عالم لحالها"
+        "example": "جامع الفنا بالليل عالم لحالها",
+        "noteSources": [
+          {
+            "title": "UNESCO: Medina of Marrakesh",
+            "titleAr": "اليونسكو: مدينة مراكش العتيقة",
+            "url": "https://whc.unesco.org/en/list/331"
+          },
+          {
+            "title": "Moroccan Ministry of Youth, Culture and Communication: UNESCO tangible heritage",
+            "titleAr": "وزارة الشباب والثقافة والتواصل: التراث المادي لليونسكو",
+            "url": "https://mjcc.gov.ma/ar/%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9%d8%a7%d8%aa/%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d8%a9/%d8%a7%d9%84%d8%aa%d8%b1%d8%a7%d8%ab-%d8%a7%d9%84%d9%85%d8%a7%d8%af%d9%8a-%d9%84%d9%84%d9%8a%d9%88%d9%86%d8%b3%d9%83%d9%88/"
+          }
+        ]
       },
       {
         "id": "famous.hassan_ii_mosque",
@@ -8046,7 +8094,19 @@
         "standard": "الصويرة",
         "noteAr": "الصويرة، مدينة الرياح على الأطلسي، ومدينتها العتيقة مسجلة في اليونسكو",
         "note": "Essaouira is the city of wind on the Atlantic, and its old medina is UNESCO-listed",
-        "example": "الصويرة ريحها ما يهداش"
+        "example": "الصويرة ريحها ما يهداش",
+        "noteSources": [
+          {
+            "title": "UNESCO: Medina of Essaouira (formerly Mogador)",
+            "titleAr": "اليونسكو: مدينة الصويرة العتيقة (موغادور سابقًا)",
+            "url": "https://whc.unesco.org/en/list/753"
+          },
+          {
+            "title": "Moroccan Ministry of Youth, Culture and Communication: UNESCO tangible heritage",
+            "titleAr": "وزارة الشباب والثقافة والتواصل: التراث المادي لليونسكو",
+            "url": "https://mjcc.gov.ma/ar/%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9%d8%a7%d8%aa/%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d8%a9/%d8%a7%d9%84%d8%aa%d8%b1%d8%a7%d8%ab-%d8%a7%d9%84%d9%85%d8%a7%d8%af%d9%8a-%d9%84%d9%84%d9%8a%d9%88%d9%86%d8%b3%d9%83%d9%88/"
+          }
+        ]
       },
       {
         "id": "famous.rabat",
