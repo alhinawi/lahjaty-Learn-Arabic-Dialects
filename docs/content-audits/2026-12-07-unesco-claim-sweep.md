@@ -2,6 +2,12 @@
 
 Reviewed December 7, 2026, after three notes in two days turned out to claim a monument was UNESCO-listed when the inscribed property is the wider site containing it (the Zubarah fort, the Sousse ribat, the Essaouira harbour). That is a class, not a coincidence, so this sweep checks every entry that mentions UNESCO at all.
 
+## What needs a source, and what does not
+
+935 notes at two sources each is not the goal, and the sourced count is not a debt the site owes. A note needs a source when a reader could repeat it to someone else as a fact and be wrong: a name, a date or a year, a number, an inscription or a listing, a superlative ("oldest", "largest", "first"), who built or founded something, or a location a reader might act on. A note that says a market sells spices, that a dish is eaten with bread, or that a word is common in a city needs no citation and will not get one.
+
+So the count records what has been checked. The working question is not how many of the 935 are cited, but which of the unsourced notes could mislead someone, and that is the queue.
+
 ## Method
 
 A mechanical filter over `src/content/famous.json` for `يونسكو`, `تراث عالمي`, `UNESCO` or `World Heritage` in either the Arabic or the English note returned 35 of the 935 famous entries. Each one was checked against the inscription record on the UNESCO list, by property name and by the components the record describes. No new source was needed to classify an entry; the question was only whether the note names the property that is actually inscribed.
@@ -33,7 +39,7 @@ The remaining seventeen sourced notes have not been re-read against their two so
 
 ## Still to cite
 
-The five fixed notes are accurate now but still uncited, because each needs a second independent source before it can carry citations under the two-source rule. The UNESCO record for each is named above and is the first of the pair. `mar/famous.essaouira` is the hardest: the Moroccan ministry site found so far only has monument ticketing, and the national tourism page for the medina does not mention the listing.
+Closed for these five: the second sources are recorded under "Citation outcome per entry" below, so the notes carry citations as of PR #208. The two-source rule still applies to every note from here on. The inscription record alone is not enough, and a note that cannot find a second independent source stays uncited rather than carrying one citation dressed up as two.
 
 ## Limits
 
