@@ -58,3 +58,40 @@ Each corrected note now carries two sources: the inscription record, and a natio
 Essaouira was the entry at risk of staying uncited: the ministry's ticketing site and the national tourism page never state the inscription. The ministry's own heritage page does, so the note is cited rather than left bare.
 
 `src/lib/noteSources.test.ts` moves from twenty to twenty-five pinned notes, adding the five in dialect order.
+
+## Sentence pass over the twenty-five sourced notes
+
+Done December 7, 2026, one sentence at a time: each sentence checked against both of that note's two sources, not the note as a whole. `emi/famous.al_ain` and `alg/famous.casbah_algiers` had already lost a clause each in this shape and were re-checked here with the rest.
+
+Every sentence covered by at least one of its two sources:
+
+- `cai/famous.awi`: "very" = أوي after an adjective (lisaanmasry lists قوي/أوي under very; desert-sky gives very = قوي 'awi). The verb half rests on desert-sky's example, عجبني قوي, where the intensifier modifies a verb; lisaanmasry only shows adjectives.
+- `sai/famous.luxor`: Thebes is modern Luxor, and Karnak, Luxor Temple and the Valley of the Kings sit inside the inscribed property. UNESCO 87 and the Ministry of Tourism and Antiquities page each state both parts.
+- `psu/famous.kunafa_nabulsiyye`: Nablus, nabulsi cheese and syrup. The Guardian gives all three, travelpalestine gives all three.
+- `psu/famous.musakhan`: chicken, onion, olive oil, sumac and taboon bread from seriouseats; the tie to the olive harvest from Mondoweiss, which opens on musakhan made with the season's new oil. seriouseats does not make the harvest link.
+- `psr/famous.maqluba`: layers, meat, vegetables, flipped onto a platter. seriouseats states each step; the Bethlehem festival page supplies "the traditional Palestinian upside-down dish".
+- `psr/famous.khubz_taboon`: clay oven from Bethlehem University's tabun page; hot pebbles and the dimpled surface from seriouseats, which describes baking on river rocks "giving the bread its classic dimpled shape".
+- `psr/famous.bethlehem`: church completed in 339, replaced after a sixth-century fire, earlier fabric retained. UNESCO 1433 and the ICOMOS Palestine page each state it.
+- `bag/famous.chai`: tea called چاي with the "ch" sound. Wiktionary gives Iraqi Arabic چاي with the /tʃ/ pronunciation; Chaldean News says "tea, or chai, as we call it in Iraq".
+- `shm/famous.jubbah`: Jabal Umm Sinman, Jubbah, Hail, part of the inscribed rock art property. UNESCO 1472 names the component; the Saudi Ministry of Culture's Al Dalila page calls the site a UNESCO World Heritage Site and names Jabal Umm Sinman.
+- `qat/famous.zubarah`: pearling and trading town, site inscribed. Qatar Museums says "once a thriving pearl fishing town and trading port" and "a UNESCO World Heritage site since 2013"; UNESCO 1402 agrees.
+- `oma/famous.bahla_fort`: unbaked brick on stone foundations from UNESCO 433; 9,822 square metres and the inscription year from Experience Oman.
+- `dho/famous.ubar`: UNESCO 1010 describes Shisr-Wubar as a caravan stopping place inside the Land of Frankincense; the ICOMOS evaluation says Shisr "could be either Ubar or the Omanum Emporium of Ptolemy", which is the hedge the note makes.
+- `dho/famous.al_baleed`: UNESCO 1010 lists Al-Baleed as a component; Experience Oman says the park "is one of the Land of Frankincense sites inscribed on the UNESCO World Heritage List since 2000" and describes the frankincense port.
+- `mar/famous.jemaa_el_fna`: UNESCO 331 places the square in the medina and calls it inscribed on the Representative List of the Intangible Cultural Heritage; the Moroccan ministry page calls it "مسرحًا رائعًا في الهواء الطلق".
+- `alg/famous.casbah_algiers`: mosques and Ottoman palaces from both UNESCO 565 and the Ministry of Culture page, which also gives the position above the sea.
+- `tun/famous.sousse`: the medina and its inscription from both UNESCO 498 and the National Heritage Institute page ("inscrite depuis le 9 décembre 1988").
+
+### Sentences no source covers
+
+Nine clauses, each found by checking the sentence against both sources rather than the note as a whole. None is fixed yet: each needs a wording change or a source, and each fix gets its own preview check.
+
+1. `emi/famous.al_ain`, "وفيها قلعة الجاهلي". Neither UNESCO 1343 nor the Abu Dhabi DCT page mentions Jahili Fort. Fix: drop the fort, or cite a source that names it.
+2. `emi/famous.fujairah`, the first sentence: Fujairah is the only emirate lying entirely on the Gulf of Oman coast. The MOFA "The UAE" page carries no Fujairah text at all, so it does not cover the sentence. The second sentence is covered: the u.ae Sharjah page says Sharjah is the only emirate on both coasts. Fix: replace the MOFA link with a source that states Fujairah's east-coast position, u.ae's own Fujairah page first.
+3. `psr/famous.al_khalil`, "تشتهر الخليل بالزجاج والخزف". The Hebron Rehabilitation Committee page puts glassmaking among Hebron's three claims to fame and describes a ceramics industry, but does not rank pottery with it. Fix: keep glass as the fame, name pottery as a craft.
+4. `bah/famous.bahrain_fort`, "قرب المنامة". Neither source places the site relative to Manama; the Bahrain Authority page says northern coast. Fix: drop the phrase or source a distance.
+5. `bah/famous.muharraq`, "مدينة البحرين القديمة". Both sources put the Pearling Path in Muharraq and describe its merchant quarters; neither calls Muharraq Bahrain's old city. Fix: reword to what the sources say.
+6. `dho/famous.jabal_samhan`, "من آخر معاقل النمر العربي". Al Roya supports the height: peak مودن, 1,757.6 m, the highest in Dhofar. The IUCN cat specialist group paper discusses the Arabian leopard in the Dhofar Mountains but does not name Jabal Samhan as a refuge. Fix: find an Environment Authority or reserve source, or drop the leopard half.
+7. `mar/famous.essaouira`, "مدينة الرياح". Both sources place the town on the Atlantic; neither calls it the city of wind. Fix: drop the nickname or source it.
+8. `alg/famous.tipaza`, "غرب العاصمة". Neither UNESCO 193 nor the Ministry of Culture page gives the direction or distance from Algiers. Fix: drop the phrase or source it.
+9. `cnl/famous.fayed`, "بمحافظة الإسماعيلية". NASA puts Fayid on the western shore of the Great Bitter Lake; neither source names the governorate. Fix: add a governorate source or drop it.
