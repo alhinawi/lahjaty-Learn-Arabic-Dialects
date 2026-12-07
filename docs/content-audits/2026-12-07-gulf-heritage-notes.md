@@ -20,15 +20,20 @@ Each note carries two independent sources: the inscription record and the nation
 
 The Al Zubarah note said "قلعتها مسجلة في اليونسكو" / "whose fort is UNESCO-listed". Neither source inscribes the fort: the inscription covers the archaeological site, and the fort is the modern landmark and visitor entrance at its edge. The note now says "موقعها الأثري مسجل في اليونسكو" / "its archaeological site is a UNESCO World Heritage site", which both sources state directly.
 
-## Unresolved lead, not changed here
+## Bahla ranking removed
 
-`oma/famous.bahla_fort` says "أكبر قلعة طينية في عمان" / "Oman's largest mud-brick fort". UNESCO listing 433 describes Bahla Fort as immense, with walls and towers of unbaked brick on stone foundations, and does not give a size ranking. No Omani official source supporting "largest" was found in this pass, so the entry stays uncited and the claim stays as it is until a source is found or the wording is softened in a separate change.
+The first version of this note recorded `oma/famous.bahla_fort` as an unresolved lead: it said "أكبر قلعة طينية في عمان" / "Oman's largest mud-brick fort", and UNESCO 433 describes the fort as immense, with walls and towers of unbaked brick on stone foundations, without any size ranking. A superlative with no source behind it is a claim, so the wording is now the part the sources support:
+
+- Arabic: "قلعة بهلا، قلعة ضخمة من الطوب اللبن على أساسات حجرية، مساحتها نحو 9,822 مترًا مربعًا، ومسجلة في اليونسكو"
+- English: "Bahla Fort is a vast fort of unbaked brick on stone foundations, covering about 9,822 square metres, and a UNESCO World Heritage site"
+
+Sources: UNESCO listing 433 for the material, the stone foundations and the inscription; and Experience Oman, the national tourism site, for the 9,822 m² footprint, the mud-brick architecture and the 1987 inscription, which it calls the first Omani site on the list. No ranking is asserted anywhere in the entry now.
 
 ## Implementation
 
 Metadata only, using the existing optional `noteSources` field: bilingual note and labels required, HTTPS only, no credentials, no duplicate URL per note. The disclosure renders collapsed on famous cards, concept pages and the daily phrase, with scope text saying the sources support the note only.
 
-`src/lib/noteSources.test.ts` pins the sourced-note list and is updated from thirteen to sixteen entries, adding `qat/famous.zubarah`, `bah/famous.bahrain_fort` and `bah/famous.muharraq` in dialect order.
+`src/lib/noteSources.test.ts` pins the sourced-note list and is updated from thirteen to seventeen entries, adding `qat/famous.zubarah`, `bah/famous.bahrain_fort`, `bah/famous.muharraq` and `oma/famous.bahla_fort` in dialect order.
 
 The Bahrain Authority URL for the Pearling Path project contains literal commas, which the site serves fine but which a query-string splitter can break, so the citation uses the percent-encoded form `Name%2C14932%2Cen.php`.
 

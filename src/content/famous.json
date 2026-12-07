@@ -6640,9 +6640,21 @@
         "text": "قلعة بهلا",
         "english": "Bahla Fort",
         "standard": "قلعة بهلا",
-        "noteAr": "قلعة بهلا، أكبر قلعة طينية في عمان، مسجلة في اليونسكو",
-        "note": "Bahla Fort is Oman's largest mud-brick fort and a UNESCO World Heritage site",
-        "example": "بهلا قلعتها من الطين وعريقة"
+        "noteAr": "قلعة بهلا، قلعة ضخمة من الطوب اللبن على أساسات حجرية، مساحتها نحو 9,822 مترًا مربعًا، ومسجلة في اليونسكو",
+        "note": "Bahla Fort is a vast fort of unbaked brick on stone foundations, covering about 9,822 square metres, and a UNESCO World Heritage site",
+        "example": "بهلا قلعتها من الطين وعريقة",
+        "noteSources": [
+          {
+            "title": "UNESCO: Bahla Fort",
+            "titleAr": "اليونسكو: قلعة بهلا",
+            "url": "https://whc.unesco.org/en/list/433"
+          },
+          {
+            "title": "Experience Oman: Bahla Fort",
+            "titleAr": "تجربة عمان: قلعة بهلا",
+            "url": "https://experienceoman.om/en/destinations/al-dakhiliyah/bahla-fort"
+          }
+        ]
       },
       {
         "id": "famous.muttrah_corniche",
