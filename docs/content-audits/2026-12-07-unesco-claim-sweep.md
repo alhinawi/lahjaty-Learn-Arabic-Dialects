@@ -95,3 +95,17 @@ Nine clauses, each found by checking the sentence against both sources rather th
 7. `mar/famous.essaouira`, "مدينة الرياح". Both sources place the town on the Atlantic; neither calls it the city of wind. Fix: drop the nickname or source it.
 8. `alg/famous.tipaza`, "غرب العاصمة". Neither UNESCO 193 nor the Ministry of Culture page gives the direction or distance from Algiers. Fix: drop the phrase or source it.
 9. `cnl/famous.fayed`, "بمحافظة الإسماعيلية". NASA puts Fayid on the western shore of the Great Bitter Lake; neither source names the governorate. Fix: add a governorate source or drop it.
+
+### What each clause became
+
+Fixed in PR #211, merge 6d8d2e228644a013f78d0936450707a1e217b52c, and checked on that PR's preview in Arabic and English before the merge. The rule applied to all nine: a clause gets a source that actually states it, or it gets cut. No nearby source, no vaguer version of the same claim.
+
+- `emi/famous.al_ain`: Jahili Fort kept. The second source moves from the DCT UNESCO page to the Department of Culture and Tourism's own Al Jahili Fort page, which places the fort in Al Ain; UNESCO 1343 still covers the oases and archaeological sites. Still two sources.
+- `emi/famous.fujairah`: sentence kept, citation replaced. The MOFA page carried no Fujairah text at all, so it never covered the sentence; the u.ae Fujairah page states the emirate lies "entirely on the eastern coast of the UAE along the Gulf of Oman".
+- `psr/famous.al_khalil`: cut "known for ceramics". Glassmaking stays as the claim to fame, which the Hebron Rehabilitation Committee page supports; pottery is now named as an industry that page describes, not as a second fame.
+- `bah/famous.bahrain_fort`: cut "near Manama", replaced with the northern coast, which UNESCO 1192 states ("immediately adjacent to the northern coast of Bahrain").
+- `bah/famous.muharraq`: cut "Bahrain's old city". The Pearling Path on Muharraq Island stays; both sources state it.
+- `dho/famous.jabal_samhan`: cut "a last refuge of the Arabian leopard". The IUCN paper discussed the leopard in Dhofar but never named Samhan, so it is replaced by the Oman Environment Authority's nature-reserves page, which lists the Arabian leopard among the mammals found in the Samhan reserve; the note says that. The height stays (Al Roya: peak مودن, 1,757.6 m, highest in Dhofar).
+- `mar/famous.essaouira`: cut "city of wind".
+- `alg/famous.tipaza`: cut "west of Algiers"; neither source gives the distance or direction and no official source stating it was found.
+- `cnl/famous.fayed`: cut "Ismailia Governorate"; the governorate's own site is http-only, so it cannot serve as a citation under the HTTPS rule, and neither source names it.
