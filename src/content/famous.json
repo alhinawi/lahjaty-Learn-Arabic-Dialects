@@ -3958,8 +3958,8 @@
         "text": "الخليل",
         "english": "Hebron",
         "standard": "الخليل",
-        "noteAr": "تشتهر الخليل بالزجاج والخزف، وتطورت بلدتها القديمة حول الحرم الإبراهيمي بطابع معماري مملوكي وعثماني.",
-        "note": "Hebron is known for glass and ceramics; its Old Town developed around the Ibrahimi sanctuary, with Mamluk and Ottoman architecture.",
+        "noteAr": "تشتهر الخليل بصناعة الزجاج، وفيها صناعة خزف، وتطورت بلدتها القديمة حول الحرم الإبراهيمي بطابع معماري مملوكي وعثماني.",
+        "note": "Hebron is known for its glassmaking and has a ceramics industry; its Old Town developed around the Ibrahimi sanctuary, with Mamluk and Ottoman architecture.",
         "example": "زجاج الخليل مشهور من مئات السنين",
         "noteSources": [
           {
@@ -6028,9 +6028,9 @@
             "url": "https://whc.unesco.org/en/list/1343"
           },
           {
-            "title": "Department of Culture and Tourism Abu Dhabi: UNESCO World Heritage Sites",
-            "titleAr": "دائرة الثقافة والسياحة أبوظبي: مواقع التراث العالمي",
-            "url": "https://dct.gov.ae/en/what.we.do/culture/tangible.intangible.heritage/unesco.world.heritage.sites.aspx"
+            "title": "Department of Culture and Tourism Abu Dhabi: Al Jahili Fort",
+            "titleAr": "دائرة الثقافة والسياحة أبوظبي: قلعة الجاهلي",
+            "url": "https://dct.gov.ae/en/what.we.do/culture/museums/al.jahili.fort.aspx"
           }
         ]
       },
@@ -6053,9 +6053,9 @@
         "example": "الفجيرة شتوية حلوة في الشتا",
         "noteSources": [
           {
-            "title": "UAE Ministry of Foreign Affairs: Fujairah",
-            "titleAr": "وزارة الخارجية الإماراتية: الفجيرة",
-            "url": "https://www.mofa.gov.ae/en/the-uae"
+            "title": "UAE Government: Fujairah",
+            "titleAr": "حكومة الإمارات: الفجيرة",
+            "url": "https://u.ae/en/about-the-uae/the-seven-emirates/fujairah"
           },
           {
             "title": "UAE Government: Sharjah location and geography",
@@ -6430,8 +6430,8 @@
         "text": "قلعة البحرين",
         "english": "Bahrain Fort",
         "standard": "قلعة البحرين",
-        "noteAr": "قلعة البحرين قرب المنامة، موقع دلمون الأثري، مسجلة في اليونسكو",
-        "note": "Bahrain Fort near Manama is the archaeological site of Dilmun, a UNESCO World Heritage site",
+        "noteAr": "قلعة البحرين على الساحل الشمالي للبحرين، موقع دلمون الأثري، مسجلة في اليونسكو",
+        "note": "Bahrain Fort, on the northern coast of Bahrain, is the archaeological site of Dilmun, a UNESCO World Heritage site",
         "example": "من قلعة البحرين تشوف البحر والتاريخ مع بعض",
         "noteSources": [
           {
@@ -6469,8 +6469,8 @@
         "text": "المحرق",
         "english": "Muharraq",
         "standard": "المحرق",
-        "noteAr": "المحرق، مدينة البحرين القديمة، وطريق اللؤلؤ فيها مسجل في اليونسكو",
-        "note": "Muharraq is Bahrain's old city, and its Pearling Path is UNESCO-listed",
+        "noteAr": "المحرق، وفي جزيرتها طريق اللؤلؤ المسجل في اليونسكو",
+        "note": "Muharraq, whose island holds the UNESCO-listed Pearling Path",
         "example": "بيوت المحرق القديمة من حجر البحر",
         "noteSources": [
           {
@@ -6934,8 +6934,8 @@
         "text": "جبل سمحان",
         "english": "Jabal Samhan",
         "standard": "جبل سمحان",
-        "noteAr": "جبل سمحان، أعلى جبال ظفار، ومن آخر معاقل النمر العربي",
-        "note": "Jabal Samhan is Dhofar's highest mountain and a last refuge of the Arabian leopard",
+        "noteAr": "جبل سمحان، أعلى جبال ظفار، ومن ثديياته النمر العربي",
+        "note": "Jabal Samhan is Dhofar's highest mountain, and the Arabian leopard is among its mammals",
         "example": "من جبل سمحان تشوف السحاب تحتك في الخريف",
         "noteSources": [
           {
@@ -6944,9 +6944,9 @@
             "url": "https://alroya.om/post/368497/%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D8%A9-%D8%AA%D9%86%D9%81%D8%B0-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%A8%D9%88%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9-%D8%A8%D9%82%D9%85%D8%A9-%D8%AC%D8%A8%D9%84-%D8%B3%D9%85%D8%AD%D8%A7%D9%86"
           },
           {
-            "title": "IUCN SSC Cat Specialist Group: Arabian leopard in Oman",
-            "titleAr": "فريق المختصين بالقط البري IUCN SSC: النمر العربي في عُمان",
-            "url": "https://www.catsg.org/_files/ugd/7a07e2_4bb123207d774d7d89dfe8e075d32d55.pdf"
+            "title": "Oman Environment Authority: nature reserves",
+            "titleAr": "هيئة البيئة العُمانية: المحميات الطبيعية",
+            "url": "https://www.ea.gov.om/ar/knowledge-center/nature-reserves-in-oman/"
           }
         ]
       },
@@ -8092,8 +8092,8 @@
         "text": "الصويرة",
         "english": "Essaouira",
         "standard": "الصويرة",
-        "noteAr": "الصويرة، مدينة الرياح على الأطلسي، ومدينتها العتيقة مسجلة في اليونسكو",
-        "note": "Essaouira is the city of wind on the Atlantic, and its old medina is UNESCO-listed",
+        "noteAr": "الصويرة على الأطلسي، ومدينتها العتيقة مسجلة في اليونسكو",
+        "note": "Essaouira sits on the Atlantic, and its old medina is UNESCO-listed",
         "example": "الصويرة ريحها ما يهداش",
         "noteSources": [
           {
@@ -8526,8 +8526,8 @@
         "text": "تيبازة",
         "english": "Tipaza",
         "standard": "تيبازة",
-        "noteAr": "تيبازة، مدينة أثرية على البحر غرب العاصمة، فيها آثار فينيقية ورومانية، ومسجلة في اليونسكو",
-        "note": "Tipaza is an archaeological town on the coast west of Algiers, with Phoenician and Roman remains, and is UNESCO-listed",
+        "noteAr": "تيبازة، مدينة أثرية على البحر، فيها آثار فينيقية ورومانية، ومسجلة في اليونسكو",
+        "note": "Tipaza is an archaeological town on the coast, with Phoenician and Roman remains, and is UNESCO-listed",
         "example": "تيبازة بحر وأثار في نفس الوقت",
         "noteSources": [
           {
@@ -9478,8 +9478,8 @@
         "text": "فايد",
         "english": "Fayed",
         "standard": "فايد",
-        "noteAr": "فايد مدينة بمحافظة الإسماعيلية، على الشاطئ الغربي للبحيرة المرة الكبرى.",
-        "note": "Fayed is a city in Ismailia Governorate, on the western shore of the Great Bitter Lake.",
+        "noteAr": "فايد مدينة على الشاطئ الغربي للبحيرة المرة الكبرى.",
+        "note": "Fayed is a city on the western shore of the Great Bitter Lake.",
         "example": "بوري فايد على الفحم",
         "noteSources": [
           {
