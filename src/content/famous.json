@@ -6219,9 +6219,21 @@
         "text": "الزبارة",
         "english": "Al Zubarah",
         "standard": "الزبارة",
-        "noteAr": "الزبارة، مدينة الغوص على اللؤلؤ القديمة، وقلعتها مسجلة في اليونسكو",
-        "note": "Al Zubarah is an old pearling town whose fort is UNESCO-listed",
-        "example": "الزبارة كانت أهم موانئ اللؤلؤ في الخليج"
+        "noteAr": "الزبارة، مدينة الغوص والتجارة القديمة، وموقعها الأثري مسجل في اليونسكو",
+        "note": "Al Zubarah is an old pearling and trading town; its archaeological site is a UNESCO World Heritage site",
+        "example": "الزبارة كانت أهم موانئ اللؤلؤ في الخليج",
+        "noteSources": [
+          {
+            "title": "UNESCO: Al Zubarah Archaeological Site",
+            "titleAr": "اليونسكو: موقع الزبارة الأثري",
+            "url": "https://whc.unesco.org/en/list/1402"
+          },
+          {
+            "title": "Qatar Museums: Al Zubarah",
+            "titleAr": "متاحف قطر: الزبارة",
+            "url": "https://qm.org.qa/en/visit/heritage-sites/al-zubarah/"
+          }
+        ]
       },
       {
         "id": "famous.wakra",
@@ -6396,7 +6408,19 @@
         "standard": "قلعة البحرين",
         "noteAr": "قلعة البحرين قرب المنامة، موقع دلمون الأثري، مسجلة في اليونسكو",
         "note": "Bahrain Fort near Manama is the archaeological site of Dilmun, a UNESCO World Heritage site",
-        "example": "من قلعة البحرين تشوف البحر والتاريخ مع بعض"
+        "example": "من قلعة البحرين تشوف البحر والتاريخ مع بعض",
+        "noteSources": [
+          {
+            "title": "UNESCO: Qal'at al-Bahrain, Ancient Harbour and Capital of Dilmun",
+            "titleAr": "اليونسكو: قلعة البحرين، الميناء القديم وعاصمة دلمون",
+            "url": "https://whc.unesco.org/en/list/1192"
+          },
+          {
+            "title": "Bahrain Authority for Culture and Antiquities: Qal'at al-Bahrain site and museum",
+            "titleAr": "هيئة البحرين للثقافة والآثار: موقع قلعة البحرين والمتحف",
+            "url": "https://culture.gov.bh/en/visitingbahrain/CulturalTourism/Destinations/QalatalBahrainsiteandmuseum/"
+          }
+        ]
       },
       {
         "id": "famous.alfateh_mosque",
@@ -6423,7 +6447,19 @@
         "standard": "المحرق",
         "noteAr": "المحرق، مدينة البحرين القديمة، وطريق اللؤلؤ فيها مسجل في اليونسكو",
         "note": "Muharraq is Bahrain's old city, and its Pearling Path is UNESCO-listed",
-        "example": "بيوت المحرق القديمة من حجر البحر"
+        "example": "بيوت المحرق القديمة من حجر البحر",
+        "noteSources": [
+          {
+            "title": "UNESCO: Pearling, Testimony of an Island Economy",
+            "titleAr": "اليونسكو: أنشطة اللؤلؤ، شهادة على اقتصاد الجزيرة",
+            "url": "https://whc.unesco.org/en/list/1364"
+          },
+          {
+            "title": "Bahrain Authority for Culture and Antiquities: Pearling Path Project",
+            "titleAr": "هيئة البحرين للثقافة والآثار: مشروع طريق اللؤلؤ",
+            "url": "https://culture.gov.bh/en/authority/infra_projects/Name%2C14932%2Cen.php"
+          }
+        ]
       },
       {
         "id": "famous.riffa",
