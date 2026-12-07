@@ -8400,9 +8400,21 @@
         "text": "القصبة",
         "english": "the Casbah of Algiers",
         "standard": "قصبة الجزائر",
-        "noteAr": "المدينة العتيقة فوق البحر في الجزائر العاصمة، تراث عالمي ورمز الثورة",
-        "note": "The Casbah, Algiers' Ottoman-era old city above the sea, is a UNESCO site and a symbol of the revolution",
-        "example": "القصبة فيها أزقة ضيقة وبيوت عثمانية"
+        "noteAr": "المدينة العتيقة فوق البحر في الجزائر العاصمة، بمساجدها وقصورها العثمانية، ومسجلة في اليونسكو",
+        "note": "The Casbah, Algiers' Ottoman-era old city above the sea, with its old mosques and palaces, is a UNESCO World Heritage site",
+        "example": "القصبة فيها أزقة ضيقة وبيوت عثمانية",
+        "noteSources": [
+          {
+            "title": "UNESCO: Kasbah of Algiers",
+            "titleAr": "اليونسكو: قصبة الجزائر",
+            "url": "https://whc.unesco.org/en/list/565"
+          },
+          {
+            "title": "Ministère de la Culture et des Arts: Casbah d'Alger",
+            "titleAr": "وزارة الثقافة والفنون: قصبة الجزائر",
+            "url": "https://m-culture.gov.dz/index.php/fr/sites-class%C3%A9s-patrimoine-mondial/97-la-casbah-d-alger"
+          }
+        ]
       },
       {
         "id": "famous.maqam_echahid",
@@ -8454,9 +8466,21 @@
         "text": "تيبازة",
         "english": "Tipaza",
         "standard": "تيبازة",
-        "noteAr": "تيبازة، مدينة أثرية رومانية على البحر غرب العاصمة، مسجلة في اليونسكو",
-        "note": "Tipaza is a Roman coastal ruin town west of Algiers, UNESCO-listed",
-        "example": "تيبازة بحر وأثار في نفس الوقت"
+        "noteAr": "تيبازة، مدينة أثرية على البحر غرب العاصمة، فيها آثار فينيقية ورومانية، ومسجلة في اليونسكو",
+        "note": "Tipaza is an archaeological town on the coast west of Algiers, with Phoenician and Roman remains, and is UNESCO-listed",
+        "example": "تيبازة بحر وأثار في نفس الوقت",
+        "noteSources": [
+          {
+            "title": "UNESCO: Tipasa",
+            "titleAr": "اليونسكو: تيبازة",
+            "url": "https://whc.unesco.org/en/list/193"
+          },
+          {
+            "title": "Ministère de la Culture et des Arts: Site de Tipasa",
+            "titleAr": "وزارة الثقافة والفنون: موقع تيبازة",
+            "url": "https://m-culture.gov.dz/index.php/fr/sites-class%C3%A9s-patrimoine-mondial/101-le-site-de-tipasa"
+          }
+        ]
       },
       {
         "id": "famous.setif",
@@ -8638,9 +8662,21 @@
         "text": "سوسة",
         "english": "Sousse",
         "standard": "سوسة",
-        "noteAr": "سوسة، مدينة الساحل، ورباطها القديم مسجل في اليونسكو",
-        "note": "Sousse is a Sahel city whose old ribat is UNESCO-listed",
-        "example": "رباط سوسة على البحر مباشرة"
+        "noteAr": "سوسة، مدينة الساحل، ومدينتها العتيقة مسجلة في اليونسكو",
+        "note": "Sousse is a Sahel city whose old medina is UNESCO-listed",
+        "example": "رباط سوسة على البحر مباشرة",
+        "noteSources": [
+          {
+            "title": "UNESCO: Medina of Sousse",
+            "titleAr": "اليونسكو: مدينة سوسة العتيقة",
+            "url": "https://whc.unesco.org/en/list/498"
+          },
+          {
+            "title": "Institut National du Patrimoine: Les sites classés patrimoine mondial",
+            "titleAr": "المعهد الوطني للتراث: المواقع المسجلة في التراث العالمي",
+            "url": "https://www.inp2020.tn/fr/blog_inp/_sites_patrimoine_mondial/"
+          }
+        ]
       },
       {
         "id": "famous.djerba",
