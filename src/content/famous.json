@@ -7596,8 +7596,8 @@
         "text": "يا زول",
         "english": "Hey, person (buddy)",
         "standard": "يا رجل",
-        "noteAr": "أشهر كلمة سودانية، «الزول» يعني الإنسان",
-        "note": "The best-known Sudanese word: 'zol' means a person",
+        "noteAr": "«الزول» يعني الإنسان، والنداء «يا زول» تحية للقريب والغريب",
+        "note": "'Zol' means a person, and 'ya zol' calls out to anyone, close or not",
         "example": "يا زول وينك من زمان؟",
         "concept": "buddy"
       },
@@ -7696,8 +7696,8 @@
         "text": "شدّ حيلك",
         "english": "Hang in there / push through",
         "standard": "اجتهد وثابر",
-        "noteAr": "كلمة التشجيع السودانية الأولى في الشغل والمذاكرة",
-        "note": "Sudan's number one word of encouragement, for work or study",
+        "noteAr": "تشجيع في الشغل والمذاكرة: «شدّ حيلك» يعني كمّل وما توقف",
+        "note": "Encouragement for work or study: 'shid helak' means keep at it",
         "example": "شدّ حيلك، باقي يومين ونخلص.",
         "concept": "lets_go"
       },
@@ -7706,8 +7706,8 @@
         "text": "الكركدي",
         "english": "karkade (hibiscus tea)",
         "standard": "الكركديه",
-        "noteAr": "مشروب الكركدي البارد أشهر مشروب سوداني في الصيف",
-        "note": "Cold karkade (hibiscus) is Sudan's signature summer drink, served sweetened at gatherings",
+        "noteAr": "الكركدي شراب الكركديه البارد، ينشرب محلّى في اللمّات",
+        "note": "Karkade is cold hibiscus, drunk sweetened at gatherings",
         "example": "اشربيلي كاسة كركدي بارد"
       },
       {
@@ -7724,8 +7724,8 @@
         "text": "لقاء النيلين",
         "english": "the meeting of the two Niles",
         "standard": "ملتقى النيلين",
-        "noteAr": "الخرطوم عند ملتقى النيلين الأبيض والأزرق، من أشهر مناظر السودان",
-        "note": "Khartoum sits where the White and Blue Niles meet, Sudan's most famous view",
+        "noteAr": "الخرطوم عند ملتقى النيلين الأبيض والأزرق",
+        "note": "Khartoum sits where the White and Blue Niles meet",
         "example": "في المقرن تشوف النيلين بيلتقوا"
       },
       {
@@ -7733,9 +7733,21 @@
         "text": "أهرامات مروي",
         "english": "the pyramids of Meroe",
         "standard": "أهرامات مروي",
-        "noteAr": "أهرامات مروي في الشمالية، أهرامات مملكة كوش النوبية، أكثر من 200 هرم في الصحراء",
-        "note": "The pyramids of Meroe, built by the Nubian Kingdom of Kush, number over 200 in the desert",
-        "example": "أهرامات مروي أكثر من أهرامات مصر عدداً"
+        "noteAr": "أهرامات مروي في الشمالية، أكثر من مئتي هرم لمملكة كوش النوبية",
+        "note": "The pyramids of Meroe in northern Sudan: more than two hundred tombs of the kings and queens of Kush",
+        "example": "أهرامات مروي أكثر من أهرامات مصر عدداً",
+        "noteSources": [
+          {
+            "title": "Embassy of Sudan: the pyramids of Meroe",
+            "titleAr": "سفارة السودان: أهرامات مروي",
+            "url": "https://www.embassyofsudan.ng/en/discover-sudan/pyramids-of-meroe"
+          },
+          {
+            "title": "UNESCO World Heritage Centre: Archaeological Sites of the Island of Meroe",
+            "titleAr": "اليونسكو: المواقع الأثرية في جزيرة مروي",
+            "url": "https://whc.unesco.org/en/list/1336/"
+          }
+        ]
       },
       {
         "id": "famous.omdurman",
@@ -7751,17 +7763,29 @@
         "text": "بورتسودان",
         "english": "Port Sudan",
         "standard": "بورتسودان",
-        "noteAr": "بورتسودان، ميناء السودان الأول على البحر الأحمر",
-        "note": "Port Sudan is Sudan's main port on the Red Sea",
-        "example": "من بورتسودان يطلع صادر السودان كله"
+        "noteAr": "بورتسودان ميناء السودان الرئيسي على البحر الأحمر، وأُسّس الميناء سنة ١٩١٠",
+        "note": "Port Sudan is Sudan's main seaport on the Red Sea; the port was established in 1910",
+        "example": "من بورتسودان يطلع صادر السودان كله",
+        "noteSources": [
+          {
+            "title": "Logistics Cluster: Port of Port Sudan",
+            "titleAr": "مجموعة اللوجستيات: ميناء بورتسودان",
+            "url": "https://lca.logcluster.org/21-sudan-port-port-sudan"
+          },
+          {
+            "title": "Sudan Sea Ports Corporation: sea ports",
+            "titleAr": "هيئة الموانئ البحرية السودانية: الموانئ البحرية",
+            "url": "https://sudanports.gov.sd/web/en/sea-ports/"
+          }
+        ]
       },
       {
         "id": "famous.kassala",
         "text": "كسلا",
         "english": "Kassala",
         "standard": "كسلا",
-        "noteAr": "كسلا، مدينة الشرق تحت جبل توتيل، مشهورة بفواكهها وأسواقها",
-        "note": "Kassala is the eastern city under the Taka mountains, famous for its fruits and markets",
+        "noteAr": "كسلا مدينة في شرق السودان عند جبال التاكا",
+        "note": "Kassala is a city in eastern Sudan by the Taka mountains",
         "example": "مانجو كسلا من أحسن المانجو"
       },
       {
