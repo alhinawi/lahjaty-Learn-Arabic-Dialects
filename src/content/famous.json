@@ -5653,8 +5653,8 @@
         "text": "شلونك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "أشهر سؤال في الكويت",
-        "note": "The best-known greeting in Kuwait",
+        "noteAr": "سؤال الحال بالكويتي",
+        "note": "The Kuwaiti way of asking how someone is",
         "example": "شلونك؟ شلون العيال؟",
         "concept": "how_are_you"
       },
@@ -5663,8 +5663,8 @@
         "text": "وايد",
         "english": "Very / A lot",
         "standard": "كثيرًا",
-        "noteAr": "أشهر كلمة خليجية، بتنفع للكمية وللتأكيد",
-        "note": "The most famous Gulf word, for 'a lot' and 'very'",
+        "noteAr": "«وايد» تعني «كثير»، وتنفع للتأكيد بمعنى «جدًّا»",
+        "note": "'Wayed' means 'a lot', and also 'very'",
         "example": "الجو حارّ وايد اليوم",
         "concept": "alot"
       },
@@ -5683,18 +5683,30 @@
         "text": "جذي",
         "english": "Like this",
         "standard": "هكذا",
-        "noteAr": "الكاف بتبقى «تش»، وبتتكتب أحيانًا جيم",
-        "note": "The K turns into 'ch', sometimes written with a J",
+        "noteAr": "الكاف تنطق «تش» في الكويتي، فـ«كذي» تصير «جذي»، وتتكتب أحيانًا بالجيم",
+        "note": "Kuwaiti turns the K into 'ch', so 'kidhi' comes out 'chidhi' and is written with a J",
         "example": "لا تسوّيها جذي، خلني أعلمك",
-        "concept": "like_this"
+        "concept": "like_this",
+        "noteSources": [
+          {
+            "title": "Dialectologia: Egyptian and Kuwaiti Arabic in contact, the case of Kuwaiti /k, tʃ/",
+            "titleAr": "ديالكتولوجيا: العربية المصرية والكويتية في تماس، حالة الكاف الكويتية",
+            "url": "https://raco.cat/index.php/Dialectologia/article/view/306616"
+          },
+          {
+            "title": "Durham University: Kuwaiti Arabic, a socio-phonological perspective",
+            "titleAr": "جامعة درم: العربية الكويتية من منظور اجتماعي صوتي",
+            "url": "https://etheses.durham.ac.uk/id/eprint/935/1/Shamlan_al-Qenaie.._Final_Draft_%28PhD%29.pdf"
+          }
+        ]
       },
       {
         "id": "famous.sij",
         "text": "صج؟",
         "english": "Really?",
         "standard": "حقًّا؟",
-        "noteAr": "من «صدق»، سؤال استغراب شهير",
-        "note": "From 'sidq' (truth), a famous 'really?'",
+        "noteAr": "«صج؟» يعني «حقًّا؟»",
+        "note": "'Sij?' means 'really?'",
         "example": "صج؟ ما كنت أدري",
         "concept": "really"
       },
@@ -5771,9 +5783,21 @@
         "text": "أبراج الكويت",
         "english": "Kuwait Towers",
         "standard": "أبراج الكويت",
-        "noteAr": "الأبراج الثلاثة على البحر، أشهر علم في الكويت من سنة ١٩٧٩",
-        "note": "The three Kuwait Towers on the seafront have been the country's most famous landmark since 1979",
-        "example": "أبراج الكويت على صدر الدينار القديم"
+        "noteAr": "أبراج الكويت الثلاثة على شارع الخليج العربي في شرق، افتُتحت سنة ١٩٧٩، وبُنيت أول الأمر لخزن الماء، وصارت من أشهر معالم الكويت",
+        "note": "The three Kuwait Towers on the Arabian Gulf Road in Sharq opened in 1979, were first built to store water, and have become one of Kuwait's best-known landmarks",
+        "example": "أبراج الكويت على صدر الدينار القديم",
+        "noteSources": [
+          {
+            "title": "KUNA: Kuwait Towers, a national landmark",
+            "titleAr": "كونا: أبراج الكويت معلَم وطني",
+            "url": "https://www.kuna.net.kw/ArticleDetails.aspx?Language=en&id=3276665"
+          },
+          {
+            "title": "Kuwait Government Online: tourist spots in Kuwait",
+            "titleAr": "حكومة الكويت الإلكترونية: المعالم السياحية في الكويت",
+            "url": "https://e.gov.kw/sites/kgoenglish/Pages/Visitors/TourismInKuwait/ActivitiesInKuwaitAttractiveSpots.aspx"
+          }
+        ]
       },
       {
         "id": "famous.souk_mubarakiya",
@@ -5789,18 +5813,42 @@
         "text": "جزيرة فيلكا",
         "english": "Failaka Island",
         "standard": "جزيرة فيلكا",
-        "noteAr": "جزيرة فيلكا قدام الكويت، فيها آثار يونانية وبيوت قديمة، ورحلة البحر لها قصيرة",
-        "note": "Failaka Island off Kuwait holds Greek ruins and old houses, a short ferry ride away",
-        "example": "الويكند نروح فيلكا بالفيري"
+        "noteAr": "جزيرة فيلكا على بعد نحو ٢٠ كم من مدينة الكويت، فيها آثار سكنى من الألف الثالث قبل الميلاد وحصن من العهد الهلنستي",
+        "note": "Failaka Island, about 20 km off Kuwait City, holds traces of settlement from the 3rd millennium BC and a Hellenistic fortress",
+        "example": "الويكند نروح فيلكا بالفيري",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage Centre: Failaka Island, a palimpsest of human civilizations",
+            "titleAr": "اليونسكو: جزيرة فيلكا، طبقات حضارات إنسانية",
+            "url": "https://whc.unesco.org/en/tentativelists/6800/"
+          },
+          {
+            "title": "ArScAn (Paris Nanterre): Failaka-Ikaros excavation and research programme",
+            "titleAr": "مختبر ArScAn (باريس نانتير): برنامج التنقيب في فيلكا-إيكاروس",
+            "url": "https://arscan.parisnanterre.fr/failaka-ikaros-excavation-and-study-program/"
+          }
+        ]
       },
       {
         "id": "famous.kuwait_grand_mosque",
         "text": "المسجد الكبير",
         "english": "the Grand Mosque of Kuwait",
         "standard": "المسجد الكبير",
-        "noteAr": "المسجد الكبير في الكويت، أكبر مسجد في البلد، قبته ونقوشه مميزة",
-        "note": "Kuwait's Grand Mosque is the country's largest, known for its dome and calligraphy",
-        "example": "التراويح في المسجد الكبير عالم"
+        "noteAr": "المسجد الكبير وسط مدينة الكويت، بدأ بناؤه سنة ١٩٧٩ وافتُتح رسميًا سنة ١٩٨٧، ويوصف بأنه من أبرز المعالم الإسلامية في الكويت",
+        "note": "The Grand Mosque in central Kuwait City: building began in 1979, it opened officially in 1987, and it is described as one of Kuwait's most prominent Islamic landmarks",
+        "example": "التراويح في المسجد الكبير عالم",
+        "noteSources": [
+          {
+            "title": "Kuwait Ministry of Awqaf: the Grand Mosque, about the mosque",
+            "titleAr": "وزارة الأوقاف الكويتية: المسجد الكبير، عن المسجد",
+            "url": "https://thegrandmosque.awqaf.gov.kw/ar/%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF"
+          },
+          {
+            "title": "KUNA: the Grand Mosque, a landmark of Islamic architecture",
+            "titleAr": "كونا: المسجد الكبير.. صرح جمالي يعبر عن أصالة العمارة الإسلامية",
+            "url": "https://www.kuna.net.kw/ArticleDetails.aspx?id=3137549&language=ar"
+          }
+        ]
       },
       {
         "id": "famous.liberation_tower",
@@ -5816,9 +5864,21 @@
         "text": "الجهرة",
         "english": "Jahra",
         "standard": "الجهرة",
-        "noteAr": "الجهرة، بلدة القصر الأحمر، وفيها صارت معركة الجهرة سنة 1920",
-        "note": "Jahra is the town of the Red Palace and the 1920 Battle of Jahra",
-        "example": "القصر الأحمر في الجهرة من الطين"
+        "noteAr": "الجهرة فيها القصر الأحمر، وكان نقطة انطلاق عسكرية، وفيها تحصن الشيخ سالم سنة ١٩٢٠ في معركة الجهرة",
+        "note": "Jahra is home to the Red Palace, a military staging point where Sheikh Salem took shelter during the Battle of Jahra in 1920",
+        "example": "القصر الأحمر في الجهرة من الطين",
+        "noteSources": [
+          {
+            "title": "Kuwait Times: Red Palace, fort of steadfastness",
+            "titleAr": "كويت تايمز: القصر الأحمر، حصن الصمود",
+            "url": "https://kuwaittimes.com/article/22223/lifestyle/art-fashion/red-palace-fort-of-steadfastness/"
+          },
+          {
+            "title": "KUNA: Jahra, the old city of the Red Palace",
+            "titleAr": "كونا: الجهراء.. المدينة العريقة التي صنعت بطولات (القصر الأحمر)",
+            "url": "https://www.kuna.net.kw/ArticleDetails.aspx?Language=ar&id=2469735"
+          }
+        ]
       },
       {
         "id": "famous.salmiya",

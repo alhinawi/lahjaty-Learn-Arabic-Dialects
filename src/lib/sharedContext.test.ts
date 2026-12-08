@@ -25,7 +25,7 @@ describe('shared famous-phrase context', () => {
         expect(html).toContain('<details')
         expect(html).not.toContain(' open=')
         expect(html).toContain(lang === 'ar' ? 'ليست توثيقًا للنطق أو المثال' : 'not pronunciation or example verification')
-        for (const source of phrase.noteSources!) expect(html).toContain(source.url)
+        for (const source of phrase.noteSources!) expect(html).toContain(source.url.replace(/&/g, '&amp;'))
       }
     }
   })
