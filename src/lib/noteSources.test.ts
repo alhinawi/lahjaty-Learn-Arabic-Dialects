@@ -14,14 +14,16 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the thirty scoped context notes at two sources each', () => {
+  it('keeps the thirty-two scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['sai', 'famous.luxor'],
       ['psu', 'famous.kunafa_nabulsiyye'], ['psu', 'famous.musakhan'],
       ['psr', 'famous.maqluba'], ['psr', 'famous.khubz_taboon'], ['psr', 'famous.al_khalil'], ['psr', 'famous.bethlehem'], ['bag', 'famous.chai'], ['shm', 'famous.jubbah'],
       ['kuw', 'famous.chetheh'], ['kuw', 'famous.abraj_al_kuwait'], ['kuw', 'famous.failaka'], ['kuw', 'famous.kuwait_grand_mosque'], ['kuw', 'famous.jahra'],
-      ['emi', 'famous.al_ain'], ['emi', 'famous.fujairah'], ['qat', 'famous.zubarah'], ['bah', 'famous.bahrain_fort'], ['bah', 'famous.muharraq'], ['oma', 'famous.bahla_fort'], ['dho', 'famous.ubar'], ['dho', 'famous.al_baleed'], ['dho', 'famous.jabal_samhan'], ['mar', 'famous.jemaa_el_fna'], ['mar', 'famous.essaouira'], ['alg', 'famous.casbah_algiers'], ['alg', 'famous.tipaza'], ['tun', 'famous.sousse'], ['cnl', 'famous.fayed'],
+      ['emi', 'famous.al_ain'], ['emi', 'famous.fujairah'], ['qat', 'famous.zubarah'], ['bah', 'famous.bahrain_fort'], ['bah', 'famous.muharraq'], ['oma', 'famous.bahla_fort'], ['dho', 'famous.ubar'], ['dho', 'famous.al_baleed'], ['dho', 'famous.jabal_samhan'],
+      ['sud', 'famous.meroe'], ['sud', 'famous.port_sudan'],
+      ['mar', 'famous.jemaa_el_fna'], ['mar', 'famous.essaouira'], ['alg', 'famous.casbah_algiers'], ['alg', 'famous.tipaza'], ['tun', 'famous.sousse'], ['cnl', 'famous.fayed'],
     ])
     for (const [dialectId, id] of sourced) {
       const p = getFamous(dialectId, id)!
