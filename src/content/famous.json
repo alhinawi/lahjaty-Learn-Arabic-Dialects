@@ -7715,9 +7715,21 @@
         "text": "جزيرة توتي",
         "english": "Tuti Island",
         "standard": "جزيرة توتي",
-        "noteAr": "الجزيرة الخضرا في ملتقى النيلين بالخرطوم، مزارعها بتسقي العاصمة",
-        "note": "Tuti Island sits at the meeting point of the two Niles in Khartoum and its farms feed the capital",
-        "example": "توتي أخضر مكان في الخرطوم"
+        "noteAr": "جزيرة توتي عند ملتقى النيلين في الخرطوم، وفيها بساتين ليمون",
+        "note": "Tuti Island sits where the two Niles meet in Khartoum, and its gardens grow limes",
+        "example": "توتي أخضر مكان في الخرطوم",
+        "noteSources": [
+          {
+            "title": "Embassy of Sudan: Tuti Island",
+            "titleAr": "سفارة السودان: جزيرة توتي",
+            "url": "https://www.embassyofsudan.ng/en/discover-sudan/tuti-island"
+          },
+          {
+            "title": "University of Hohenheim: the gardens of urban and peri-urban Khartoum",
+            "titleAr": "جامعة هوهنايم: بساتين الخرطوم داخل المدينة وحولها",
+            "url": "https://www.stiftung-fiat-panis.de/images/PF/PF2007_15.pdf"
+          }
+        ]
       },
       {
         "id": "famous.two_niles",
@@ -7793,9 +7805,21 @@
         "text": "عطبرة",
         "english": "Atbara",
         "standard": "عطبرة",
-        "noteAr": "عطبرة، مدينة السكة حديد، عند التقاء نهر عطبرة بالنيل",
-        "note": "Atbara is Sudan's railway city, where the Atbara river meets the Nile",
-        "example": "عطبرة عاصمة السكة حديد"
+        "noteAr": "عطبرة عند التقاء نهر عطبرة بالنيل، وفيها مقر سكك حديد السودان وورشها",
+        "note": "Atbara sits where the Atbara river meets the Nile, and it is home to the headquarters and workshops of Sudan's railways",
+        "example": "عطبرة عاصمة السكة حديد",
+        "noteSources": [
+          {
+            "title": "Encyclopedia.com (Columbia Encyclopedia): Atbarah",
+            "titleAr": "إنكيلوبيديا.كوم (موسوعة كولومبيا): عطبرة",
+            "url": "https://www.encyclopedia.com/places/africa/sudan-political-geography/atbara"
+          },
+          {
+            "title": "Ohio State University Press: City of Steel and Fire, a social history of Atbara, Sudan's railway town",
+            "titleAr": "مطبعة جامعة ولاية أوهايو: مدينة الفولاذ والنار، تاريخ عطبرة مدينة سكك حديد السودان",
+            "url": "https://history.osu.edu/publications/city-steel-and-fire-social-history-atbara-sudans-railway-town-1906-1984"
+          }
+        ]
       },
       {
         "id": "famous.el_obeid",

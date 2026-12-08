@@ -24,3 +24,9 @@ The rest of the set glosses words (`شديد`, `حبّابك`, `سمح`, `ماف
 - `famous.atbara`: "Sudan's railway city" is a real and well-known description but needs a source that says it.
 
 Still untouched: `san`, `ade`, `leb`, `jor`.
+
+## Second pass, later the same day
+
+- `famous.atbara` cited: the Columbia Encyclopedia entry states Atbara is an important rail junction, the headquarters of Sudan's railway system, with large railroad workshops; Ohio State University Press's book on Atbara calls it "Sudan's railway town" and the headquarters of the Sudan railways. The note now says what both say.
+- `famous.tuti_island` cited: the Embassy of Sudan's Tuti page for the confluence, and the Hohenheim study of Khartoum's gardens for the lime growing on the island (it surveyed 120 gardens there and found lime production widespread). The unsourced "its farms feed the capital" is gone; the note says the gardens grow limes, which is what the study reports.
+- `famous.omdurman` still open. "Sudan's largest city" rests on the 2008 census ranking, and the only pages found that state the ranking are aggregators reprinting that same census, which is one source restated rather than two. The World Bank's urban report says Omdurman was the largest city in 1886, not today. Until a second independent publication states the current ranking, the note stands as it is; cutting the ranking would also lose the market line with it, and the market claim needs its own source either way.
