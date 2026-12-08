@@ -7046,8 +7046,8 @@
         "text": "ما بش",
         "english": "There isn't",
         "standard": "لا يوجد",
-        "noteAr": "أشهر كلمة نفي يمنية",
-        "note": "The best-known Yemeni 'there isn't'",
+        "noteAr": "«ما بش» يعني «ما في»، وهي نفي «بش» التي تعني «يوجد»",
+        "note": "'Ma bish' means 'there isn't', the negation of 'bish', 'there is'",
         "example": "ما بش مشكلة، نتقابل بكرة",
         "concept": "none"
       },
@@ -7085,9 +7085,21 @@
         "text": "القشر",
         "english": "Qishr (coffee husk drink)",
         "standard": "شراب قشر البن",
-        "noteAr": "مشروب يمني شهير من قشر البن والزنجبيل",
-        "note": "A famous Yemeni drink of coffee husks and ginger",
-        "example": "تشرب قشر ولا شاي؟"
+        "noteAr": "القشر شراب يمني من قشور البن والزنجبيل، وأحيانًا القرفة",
+        "note": "Qishr is a Yemeni drink of coffee husks and ginger, sometimes with cinnamon",
+        "example": "تشرب قشر ولا شاي؟",
+        "noteSources": [
+          {
+            "title": "The Spruce Eats: qishr, Yemeni ginger coffee",
+            "titleAr": "ذا سبروس إيتس: القشر، قهوة الزنجبيل اليمنية",
+            "url": "https://www.thespruceeats.com/ginger-coffee-qishr-2355502"
+          },
+          {
+            "title": "Food & Wine: the spiced Yemeni drink made from coffee husks",
+            "titleAr": "فود آند واين: الشراب اليمني المتبّل من قشور البن",
+            "url": "https://www.foodandwine.com/yemeni-qishr-drink-explainer-12150031"
+          }
+        ]
       },
       {
         "id": "famous.bint_al_sahn",
@@ -7196,8 +7208,8 @@
         "text": "قصر غمدان",
         "english": "Ghumedan Palace",
         "standard": "قصر غمدان",
-        "noteAr": "قصر غمدان، أشهر قصور صنعاء القديمة، يذكره اليمنيون في أدبهم وأمثالهم",
-        "note": "Ghumedan Palace is the most famous of old Sanaa's palaces, alive in Yemeni poetry and proverbs",
+        "noteAr": "قصر غمدان، قصر من قصور صنعاء القديمة",
+        "note": "Ghumdan Palace, one of the palaces of old Sana'a",
         "example": "غمدان مضرب المثل في عراقة صنعاء"
       },
       {
