@@ -7689,8 +7689,20 @@
         "text": "شبام",
         "english": "Shibam",
         "standard": "شبام",
-        "noteAr": "مدينة الأبراج الطينية في حضرموت، بيسمّوها «مانهاتن الصحراء»",
-        "note": "Hadhramaut's city of mud towers, nicknamed 'Manhattan of the desert'",
+        "noteAr": "شبام مدينة الأبراج الطينية في وادي حضرموت، وبيسمّوها «مانهاتن الصحراء»",
+        "note": "Shibam is the mud-tower city of Wadi Hadhramaut, nicknamed the 'Manhattan of the desert'",
+        "noteSources": [
+          {
+            "title": "UNESCO tentative list: Old Walled City of Shibam (192)",
+            "titleAr": "اليونسكو، القائمة التمهيدية: مدينة شبام القديمة المسوّرة (192)",
+            "url": "https://whc.unesco.org/en/tentativelists/192/"
+          },
+          {
+            "title": "National Geographic: the 'Manhattan of the Desert'",
+            "titleAr": "ناشونال جيوغرافيك: «مانهاتن الصحراء»",
+            "url": "https://www.nationalgeographic.com/travel/article/shibam-mud-skyscraper-yemen"
+          }
+        ],
         "example": "من شبام شفت الأبراج كلها"
       },
       {
@@ -7708,8 +7720,20 @@
         "text": "عسل دوعني",
         "english": "Doani honey",
         "standard": "عسل وادي دوعن",
-        "noteAr": "أشهر وأغلى عسل في اليمن، من وادي دوعن في حضرموت",
-        "note": "Yemen's best-known and priciest honey, from Wadi Do'an in Hadhramaut",
+        "noteAr": "عسل دوعن، عسل حضرموت، ويُقال إنه أفضل عسل في العالم",
+        "note": "Do'ani honey is the honey of Hadhramaut, and is said to be the best in the world",
+        "noteSources": [
+          {
+            "title": "Arab News: Doa'ani honey",
+            "titleAr": "عرب نيوز: العسل الدوعني",
+            "url": "https://www.arabnews.com/archive/331907"
+          },
+          {
+            "title": "RAW in Focus: Doani sidr honey in Wadi Doan",
+            "titleAr": "راو إن فوكس: عسل السدر الدوعني في وادي دوعن",
+            "url": "https://rawinfocus.com/magazine/a-photographic-journey-through-southern-yemen"
+          }
+        ],
         "example": "هديتك علبة عسل دوعني أصلي"
       },
       {
@@ -7737,8 +7761,20 @@
         "text": "المندي",
         "english": "Mandi",
         "standard": "المندي",
-        "noteAr": "أكلة حضرمية بالرز واللحم، انتشرت في كل الجزيرة",
-        "note": "A Hadhrami dish of rice and meat that spread across Arabia",
+        "noteAr": "المندي أكلة حضرمية من الرز واللحم، انتشرت في الخليج كله",
+        "note": "Mandi is a Hadhrami dish of rice and meat that spread across the Gulf",
+        "noteSources": [
+          {
+            "title": "Yemen Tourism Promotion Board: Yemeni mandi",
+            "titleAr": "مجلس الترويج السياحي اليمني: المندي",
+            "url": "https://yementourism.com/food-drinks/18-food/214-yemeni-mandi"
+          },
+          {
+            "title": "The National: the rich history of Yemeni cuisine",
+            "titleAr": "ذا ناشونال: تاريخ المطبخ اليمني",
+            "url": "https://www.thenationalnews.com/lifestyle/food/food-trails-the-rich-history-of-yemeni-cuisine-1.157071"
+          }
+        ],
         "example": "الغدا اليوم مندي حضرمي"
       },
       {
@@ -7746,8 +7782,20 @@
         "text": "المظبي",
         "english": "Hadhrami stone-grilled meat",
         "standard": "اللحم المطبوخ على الحجر الساخن",
-        "noteAr": "أكلة حضرموت الشهيرة: لحم يتطبخ على حجر ملتهب",
-        "note": "Hadhramout's famous dish: meat cooked on a blazing hot stone",
+        "noteAr": "المظبي لحم يُشوى على حجر محمّى",
+        "note": "Madhbi is meat seared on a heated stone",
+        "noteSources": [
+          {
+            "title": "Tchahit Kitchen: Yemeni madhbi, stone-grilled meat",
+            "titleAr": "تشاهيت كيتشن: المظبي اليمني",
+            "url": "https://tchahit.com/en/kitchen/yemen/al-madhbi"
+          },
+          {
+            "title": "Maraheb: mandi vs madhbi",
+            "titleAr": "مراحب: المندي والمظبي",
+            "url": "https://www.maraheb.me/blog/mandi-vs-madhbi-vs-madfoon"
+          }
+        ],
         "example": "جربت المظبي في المكلا؟ شي ثاني."
       },
       {
@@ -7755,8 +7803,20 @@
         "text": "تريم",
         "english": "Tarim",
         "standard": "تريم",
-        "noteAr": "مدينة العلم والعلماء في وادي حضرموت، فيها أعلى مئذنة طينية في العالم",
-        "note": "Tarim in Wadi Hadhramaut is famed as a city of scholars and holds the world's tallest mudbrick minaret",
+        "noteAr": "تريم مركز حضرموت الديني، وفي جامع المحضار مئذنة مبنية كلها من الطين بارتفاع 40 مترًا",
+        "note": "Tarim is the religious centre of Hadhramaut; its al-Mihdar mosque has a minaret built entirely of mud brick, 40 m high",
+        "noteSources": [
+          {
+            "title": "UNESCO tentative list: Tarim City, Hadramout (6851)",
+            "titleAr": "اليونسكو، القائمة التمهيدية: مدينة تريم، حضرموت (6851)",
+            "url": "https://whc.unesco.org/en/tentativelists/6851/"
+          },
+          {
+            "title": "Atlas Obscura: the minaret of al-Muhdhar mosque",
+            "titleAr": "أطلس أوبسكيورا: مئذنة جامع المحضار",
+            "url": "https://www.atlasobscura.com/places/minaret-of-almuhdhar-mosque"
+          }
+        ],
         "example": "في تريم أكثر من ٣٦٠ مسجد"
       },
       {
@@ -7764,8 +7824,20 @@
         "text": "المكلا",
         "english": "Mukalla",
         "standard": "المكلا",
-        "noteAr": "عاصمة حضرموت على البحر، بيوتها البيضا طالعة من الجبل للشاطي",
-        "note": "Mukalla, the coastal capital of Hadhramaut, is known for its white houses climbing from the shore up the cliffs",
+        "noteAr": "المكلا عاصمة حضرموت على البحر، بيوتها البيضا ومآذنها تطل على بحر العرب",
+        "note": "Mukalla is the capital of Hadhramaut, its white buildings and minarets looking out over the Arabian Sea",
+        "noteSources": [
+          {
+            "title": "UNESCO tentative list: Historic City of Al-Mukalla (6852)",
+            "titleAr": "اليونسكو، القائمة التمهيدية: مدينة المكلا التاريخية (6852)",
+            "url": "https://whc.unesco.org/en/tentativelists/6852/"
+          },
+          {
+            "title": "Archnet: al Mukalla",
+            "titleAr": "أركنت: المكلا",
+            "url": "https://www.archnet.org/authorities/6451"
+          }
+        ],
         "example": "المكلا بوابة حضرموت على بحر العرب"
       },
       {
@@ -7773,8 +7845,20 @@
         "text": "سيئون",
         "english": "Say'un",
         "standard": "سيئون",
-        "noteAr": "سيئون عاصمة وادي حضرموت، قصر السلطان الكثيري الطيني من أكبر مباني الطين في العالم",
-        "note": "Say'un, capital of Wadi Hadhramaut, has the Kathiri sultans' mud-brick palace, one of the largest mud buildings in the world",
+        "noteAr": "سيئون عاصمة وادي حضرموت، وفيها قصر السلطان الكثيري الطيني",
+        "note": "Say'un is the capital of Wadi Hadhramaut and holds the Kathiri sultans' mud-brick palace",
+        "noteSources": [
+          {
+            "title": "UNESCO tentative list: Say'un Palace (6853)",
+            "titleAr": "اليونسكو، القائمة التمهيدية: قصر سيئون (6853)",
+            "url": "https://whc.unesco.org/en/tentativelists/6853/"
+          },
+          {
+            "title": "UNESCO Doha: rehabilitation of the Seiyoun Palace",
+            "titleAr": "اليونسكو الدوحة: ترميم قصر سيئون",
+            "url": "https://www.unesco.org/en/fieldoffice/doha/rehabilitation-seiyoun-palace"
+          }
+        ],
         "example": "قصر سيئون أبيض وشامخ في قلب الوادي"
       },
       {
@@ -7782,8 +7866,20 @@
         "text": "وادي دوعن",
         "english": "Wadi Do'an",
         "standard": "وادي دوعن",
-        "noteAr": "وادي دوعن في حضرموت، قراه الملونة معلقة على الجبال، ومنه أغلى عسل في العالم",
-        "note": "Wadi Do'an in Hadhramaut has colorful villages clinging to the cliffs and produces the world's priciest honey",
+        "noteAr": "وادي دوعن وادٍ في حضرموت بقرى طينية، ومنه عسل دوعن",
+        "note": "Wadi Do'an is a Hadhramaut valley of mud-brick villages and the home of Do'ani honey",
+        "noteSources": [
+          {
+            "title": "Amusing Planet: the mud-brick villages of Wadi Hadramaut and Wadi Dawan",
+            "titleAr": "أميوزينج بلانيت: قرى وادي حضرموت ووادي دوعن الطينية",
+            "url": "https://www.amusingplanet.com/2015/05/the-mud-brick-villages-of-wadi-hadramut.html"
+          },
+          {
+            "title": "Arab News: Doa'ani honey",
+            "titleAr": "عرب نيوز: العسل الدوعني",
+            "url": "https://www.arabnews.com/archive/331907"
+          }
+        ],
         "example": "بيوت دوعن معلقة على الجبل"
       },
       {
@@ -7791,8 +7887,20 @@
         "text": "الشحر",
         "english": "Al-Shihr",
         "standard": "الشحر",
-        "noteAr": "الشحر، ميناء حضرموت القديم، منه كان يطلع البخور والسمك المجفف",
-        "note": "Al-Shihr is Hadhramaut's old port, once shipping frankincense and dried fish",
+        "noteAr": "الشحر ميناء حضرموت القديم، وكان ميناء بخور في العصر الإسلامي ومركزًا لتجارة السمك",
+        "note": "Al-Shihr was Hadhramaut's harbour, a frankincense port in the Islamic period and a centre of the fish trade",
+        "noteSources": [
+          {
+            "title": "Hardy-Guilbert: the harbour of al-Shihr, Hadramawt",
+            "titleAr": "هاردي-غيلبير: ميناء الشحر بحضرموت",
+            "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/AlShihr-HardyGuilbert2005.pdf"
+          },
+          {
+            "title": "Al-Shihr, porte du Hadramawt (Persee)",
+            "titleAr": "الشحر، بوابة حضرموت على المحيط الهندي",
+            "url": "https://www.persee.fr/doc/anisl_0570-1716_2004_num_38_1_1396"
+          }
+        ],
         "example": "الشحر ميناء حضرموت من زمان"
       },
       {
@@ -7800,8 +7908,8 @@
         "text": "غيل باوزير",
         "english": "Ghayl Ba Wazir",
         "standard": "غيل باوزير",
-        "noteAr": "غيل باوزير، قرية النخيل والشاطئ قرب المكلا",
-        "note": "Ghayl Ba Wazir is a village of palms and beach near Mukalla",
+        "noteAr": "غيل باوزير بلدة نخيل على ساحل حضرموت قرب المكلا",
+        "note": "Ghayl Ba Wazir is a palm town on the Hadhramaut coast near Mukalla",
         "example": "غيل باوزير نخيلها على البحر"
       },
       {
@@ -7809,8 +7917,20 @@
         "text": "القطن",
         "english": "Al-Qatn",
         "standard": "القطن",
-        "noteAr": "القطن، أكبر مدن وادي حضرموت التجارية، وسوقها يخدم الوادي كله",
-        "note": "Al-Qatn is Wadi Hadhramaut's largest trading town, its market serving the whole valley",
+        "noteAr": "القطن مدينة سوقية في وادي حضرموت، فيها سوق تجاري سنوي، وتشتهر بصناعة الطوب",
+        "note": "Al-Qatn is a market town of Wadi Hadhramaut, with an annual trade fair and a brick-making trade",
+        "noteSources": [
+          {
+            "title": "Hadhramaut governorate: Qatn district",
+            "titleAr": "موقع محافظة حضرموت: مديرية القطن",
+            "url": "https://www.hadhramaut.info/view/7637.aspx"
+          },
+          {
+            "title": "Petit Fute: Al Qatn",
+            "titleAr": "بوتي فوتيه: القطن",
+            "url": "https://www.petitfute.com/v52318-al-qatn/"
+          }
+        ],
         "example": "سوق القطن يجمع كل الوادي"
       },
       {
@@ -7818,8 +7938,20 @@
         "text": "قصر الكثيري",
         "english": "Al-Kathiri Palace",
         "standard": "قصر الكثيري",
-        "noteAr": "قصر الكثيري في سيئون، أكبر مبنى طيني في حضرموت، يطل على المدينة كلها",
-        "note": "Al-Kathiri Palace in Say'un is Hadhramaut's grand mud-brick palace, overlooking the whole city",
+        "noteAr": "قصر سيئون مقر سلاطين الكثيري حتى 1967، وهو اليوم متحف، ومن أكبر مباني الطين في العالم",
+        "note": "Say'un Palace was the seat of the Kathiri sultans until 1967 and is now a museum; it is one of the world's largest mud-brick buildings",
+        "noteSources": [
+          {
+            "title": "UNESCO Doha: rehabilitation of the Seiyoun Palace",
+            "titleAr": "اليونسكو الدوحة: ترميم قصر سيئون",
+            "url": "https://www.unesco.org/en/fieldoffice/doha/rehabilitation-seiyoun-palace"
+          },
+          {
+            "title": "The Jerusalem Post: Seiyun Palace restored",
+            "titleAr": "جيروزاليم بوست: ترميم قصر سيئون",
+            "url": "https://www.jpost.com/archaeology/article-859585"
+          }
+        ],
         "example": "قصر الكثيري يبان من كل نواحي سيئون"
       },
       {
