@@ -2195,36 +2195,84 @@
         "text": "الورشة",
         "english": "The workshop",
         "standard": "المصنع الصغير",
-        "noteAr": "دمياط مدينة شغل، وفي كل شارع ورشة",
-        "note": "Damietta is a working city with a workshop on every street",
-        "example": "بعد المدرسة بنروح الورشة نتعلّم الصنعة"
+        "noteAr": "دمياط مدينة ورش، وأكثرها ورش موبيليا",
+        "note": "Damietta is a city of workshops, most of them furniture",
+        "example": "بعد المدرسة بنروح الورشة نتعلّم الصنعة",
+        "noteSources": [
+          {
+            "title": "Los Angeles Times: Egypt's furniture craftsmen",
+            "titleAr": "لوس أنجلوس تايمز: حرفيو الأثاث في مصر",
+            "url": "https://www.latimes.com/archives/la-xpm-2009-nov-30-la-fg-no-jobless30-2009nov30-story.html"
+          },
+          {
+            "title": "Al-Ahram: Damietta, the furniture fortress of Egypt",
+            "titleAr": "الأهرام: دمياط قلعة الأثاث في مصر",
+            "url": "https://gate.ahram.org.eg/daily/News/51442/112/357038/%D8%A8%D8%B1-%D9%85%D8%B5%D8%B1/%D8%AF%D9%85%D9%8A%D8%A7%D8%B7-%D8%A7%D9%84%D8%AA%D9%89-%D9%83%D8%A7%D9%86%D8%AA-%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%AB%D8%A7%D8%AB-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B3%D8%AA%D8%BA%D9%8A%D8%AB.aspx"
+          }
+        ]
       },
       {
         "id": "famous.el_mobilia",
         "text": "الموبيليا الدمياطي",
         "english": "Damietta furniture",
         "standard": "الأثاث الدمياطي",
-        "noteAr": "أشهر أثاث في مصر، وأي عريس بيدوّر عليه",
-        "note": "Egypt's best-known furniture; every bride and groom looks for it",
-        "example": "العرسان نازلين دمياط ينقّوا الموبيليا"
+        "noteAr": "دمياط قلعة الأثاث في مصر، وفيها نحو 37 ألف ورشة أثاث بحسب غرفة تجارتها",
+        "note": "Damietta is Egypt's furniture city; its chamber of commerce counts some 37,000 furniture workshops",
+        "example": "العرسان نازلين دمياط ينقّوا الموبيليا",
+        "noteSources": [
+          {
+            "title": "Los Angeles Times: Egypt's furniture craftsmen",
+            "titleAr": "لوس أنجلوس تايمز: حرفيو الأثاث في مصر",
+            "url": "https://www.latimes.com/archives/la-xpm-2009-nov-30-la-fg-no-jobless30-2009nov30-story.html"
+          },
+          {
+            "title": "Al-Ahram: Damietta, the furniture fortress of Egypt",
+            "titleAr": "الأهرام: دمياط قلعة الأثاث في مصر",
+            "url": "https://gate.ahram.org.eg/daily/News/51442/112/357038/%D8%A8%D8%B1-%D9%85%D8%B5%D8%B1/%D8%AF%D9%85%D9%8A%D8%A7%D8%B7-%D8%A7%D9%84%D8%AA%D9%89-%D9%83%D8%A7%D9%86%D8%AA-%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%AB%D8%A7%D8%AB-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B3%D8%AA%D8%BA%D9%8A%D8%AB.aspx"
+          }
+        ]
       },
       {
         "id": "famous.ras_el_bar",
         "text": "نصيّف في راس البر",
         "english": "Let's spend summer in Ras El Bar",
         "standard": "لنقضِ الصيف في رأس البر",
-        "noteAr": "مصيف دمياط المشهور عند ملتقى النيل بالبحر",
-        "note": "Damietta's famous resort where the Nile meets the sea",
-        "example": "الصيف ده نصيّف في راس البر زي كل سنة"
+        "noteAr": "راس البر مصيف دمياط عند ملتقى النيل بالبحر المتوسط",
+        "note": "Ras El-Bar is Damietta's resort town, where the Nile meets the Mediterranean",
+        "example": "الصيف ده نصيّف في راس البر زي كل سنة",
+        "noteSources": [
+          {
+            "title": "The National: the once-exclusive resort of Ras El Bar",
+            "titleAr": "ذا ناشونال: مصيف راس البر",
+            "url": "https://www.thenationalnews.com/news/mena/2026/07/10/ras-el-bar-egypt-resort-town-toursim-al-lesan/"
+          },
+          {
+            "title": "Wikipedia: Ras El Bar",
+            "titleAr": "ويكيبيديا: راس البر",
+            "url": "https://en.wikipedia.org/wiki/Ras_el-Barr"
+          }
+        ]
       },
       {
         "id": "famous.el_meshabbek",
         "text": "المشبّك",
         "english": "Mishabbek (syrup sweets)",
         "standard": "حلوى المشبّك",
-        "noteAr": "حلويات دمياط مشهورة، والمشبّك أشهرها",
-        "note": "Damietta sweets are famous, and mishabbek leads the list",
-        "example": "ماترجعش من دمياط من غير علبة مشبّك"
+        "noteAr": "المشبك الدمياطي حلوى دمياط المشهورة، وبيتباع بالكيلو",
+        "note": "Mishabbek is the sweet Damietta is known for, sold by the kilo",
+        "example": "ماترجعش من دمياط من غير علبة مشبّك",
+        "noteSources": [
+          {
+            "title": "Youm7: the Damietta mishabbek",
+            "titleAr": "اليوم السابع: المشبك الدمياطي",
+            "url": "https://www.youm7.com/story/2025/10/19/%D8%A7%D9%84%D9%85%D8%B4%D8%A8%D9%83-%D8%A7%D9%84%D8%AF%D9%85%D9%8A%D8%A7%D8%B7%D9%8A-%D8%AD%D9%84%D9%88%D9%89-%D8%AA%D9%85%D9%8A%D8%B2%D8%AA-%D8%A8%D9%87%D8%A7-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7-%D9%88%D8%B0%D8%A7%D8%B9-%D8%B5%D9%8A%D8%AA%D9%87%D8%A7-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/7161516"
+          },
+          {
+            "title": "Al-Masry Al-Youm: the Damietta mishabbek",
+            "titleAr": "المصري اليوم: المشبك الدمياطي",
+            "url": "https://www.almasryalyoum.com/news/details/4403450"
+          }
+        ]
       },
       {
         "id": "famous.edak_ma3aya",
@@ -2278,62 +2326,134 @@
         "text": "جبنة دمياطية",
         "english": "Domiati cheese",
         "standard": "الجبنة الدمياطية البيضاء",
-        "noteAr": "أشهر جبنة بيضاء في مصر، سميت على دمياط بلدها",
-        "note": "Egypt's most famous white cheese, named after its home Damietta",
-        "example": "فطار دمياطي أصلي: جبنة دمياطية وعيش بلدي."
+        "noteAr": "الجبنة الدمياطي جبنة مصر البيضا، واسمها من دمياط بلدها",
+        "note": "Domiati is Egypt's white cheese, and takes its name from Damietta",
+        "example": "فطار دمياطي أصلي: جبنة دمياطية وعيش بلدي.",
+        "noteSources": [
+          {
+            "title": "Abou-Donia: origin and manufacture of Egyptian dairy products",
+            "titleAr": "أبو دنيا: أصل منتجات الألبان المصرية وصناعتها",
+            "url": "https://ajfs.journals.ekb.eg/jufile?ar_sfile=56759"
+          },
+          {
+            "title": "Egyptian Journal of Dairy Science: Domiati cheese research",
+            "titleAr": "المجلة المصرية لعلوم الألبان: أبحاث الجبنة الدمياطي",
+            "url": "https://doi.org/10.21608/ejds.2022.137355.1003"
+          }
+        ]
       },
       {
         "id": "famous.damietta_port",
         "text": "ميناء دمياط",
         "english": "Damietta Port",
         "standard": "ميناء دمياط",
-        "noteAr": "من أهم مواني مصر على المتوسط، والموبيليا الدمياطية بتتصدر منه",
-        "note": "Damietta Port is one of Egypt's main Mediterranean ports, exporting the city's famous furniture",
-        "example": "الشحنة طلعت من ميناء دمياط"
+        "noteAr": "ميناء دمياط من أهم مواني مصر على المتوسط، ويقع غرب فرع دمياط بنحو 10 كيلومترات",
+        "note": "Damietta Port is one of Egypt's main Mediterranean ports, about 10 km west of the Damietta branch",
+        "example": "الشحنة طلعت من ميناء دمياط",
+        "noteSources": [
+          {
+            "title": "Egypt Maritime Transport Sector: Damietta Port Authority",
+            "titleAr": "قطاع النقل البحري: هيئة ميناء دمياط",
+            "url": "https://www.mts.gov.eg/en/%D9%87%D9%8A%D8%A6%D8%A9-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7/"
+          },
+          {
+            "title": "Logistics Cluster: Egypt, Port of Damietta",
+            "titleAr": "لوجستكس كلاستر: ميناء دمياط",
+            "url": "https://www.lca.logcluster.org/213-egypt-port-damietta"
+          }
+        ]
       },
       {
         "id": "famous.ezbet_el_borg",
         "text": "عزبة البرج",
         "english": "Ezbet El-Borg",
         "standard": "عزبة البرج",
-        "noteAr": "مدينة الصيادين وبناة المراكب عند مصب النيل في دمياط",
-        "note": "Ezbet El-Borg at the Nile mouth is Damietta's fishermen and shipwrights town",
-        "example": "مراكب الصيد كلها بتتعمل في عزبة البرج"
+        "noteAr": "عزبة البرج مدينة الصيادين عند مصب النيل، وفيها ورش بناء المراكب",
+        "note": "Ezbet El-Borg is the fishing town at the Nile mouth, with Damietta's boatyards",
+        "example": "مراكب الصيد كلها بتتعمل في عزبة البرج",
+        "noteSources": [
+          {
+            "title": "Daily News Egypt: Damietta, Egypt's ship-building centre",
+            "titleAr": "ديلي نيوز إيجيبت: دمياط مركز بناء السفن",
+            "url": "https://dailynewsegypt.com/2020/11/22/damietta-continues-to-spread-its-sails-as-egypts-ship-building-centre/"
+          },
+          {
+            "title": "Wikipedia: Ezbet el-Borg",
+            "titleAr": "ويكيبيديا: عزبة البرج",
+            "url": "https://en.wikipedia.org/wiki/Ezbet_el_Borg"
+          }
+        ]
       },
       {
         "id": "famous.masjid_al_bahr",
         "text": "مسجد البحر",
         "english": "the Sea Mosque",
         "standard": "مسجد البحر",
-        "noteAr": "معلم دمياط الأشهر على الكورنيش، بيبان من النيل ومن البحر",
-        "note": "Al-Bahr Mosque is Damietta's iconic landmark on the corniche, seen from both the Nile and the sea",
-        "example": "أي دمياطي هيقولك اقصدني عند مسجد البحر"
+        "noteAr": "مسجد البحر على الضفة الشرقية للنيل، أشهر مساجد دمياط، وبُني في العهد العثماني",
+        "note": "Al-Bahr Mosque on the eastern bank of the Nile is Damietta's best-known mosque, built in the Ottoman period",
+        "example": "أي دمياطي هيقولك اقصدني عند مسجد البحر",
+        "noteSources": [
+          {
+            "title": "Egyptian Awqaf Ministry: al-Bahr Mosque in Damietta",
+            "titleAr": "وزارة الأوقاف المصرية: مسجد البحر بدمياط",
+            "url": "https://awkafonline.gov.eg/about/mosques/74/%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A8%D8%AF%D9%85%D9%8A%D8%A7%D8%B7"
+          },
+          {
+            "title": "Youm7: al-Bahr, the best-known mosque of Damietta",
+            "titleAr": "اليوم السابع: مسجد البحر أشهر مساجد دمياط",
+            "url": "https://www.youm7.com/story/2024/8/23/%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A3%D8%B4%D9%87%D8%B1-%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7-%D8%A8%D9%86%D9%8A-%D9%81%D9%89-%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D8%B9%D8%AB%D9%85%D8%A7%D9%86%D9%89-%D9%88%D9%8A%D8%B9%D8%A7%D8%AF/6683160"
+          }
+        ]
       },
       {
         "id": "famous.damietta_furniture_city",
         "text": "مدينة دمياط للأثاث",
         "english": "Damietta Furniture City",
         "standard": "مدينة دمياط للأثاث",
-        "noteAr": "مدينة دمياط للأثاث، أكبر مجمع لصناعة الموبيليا في مصر، والعفش منها لكل البلاد",
-        "note": "Damietta Furniture City is Egypt's biggest furniture-making complex, furnishing homes nationwide",
-        "example": "العروسة بتفرش من مدينة الأثاث"
+        "noteAr": "مدينة دمياط للأثاث مجمع صناعي على 331 فدانًا، وأول وأكبر منطقة صناعية متخصصة في الأثاث في مصر",
+        "note": "Damietta Furniture City is a 331-feddan industrial complex, Egypt's first and largest zone devoted to furniture",
+        "example": "العروسة بتفرش من مدينة الأثاث",
+        "noteSources": [
+          {
+            "title": "Egyptian Presidency: Damietta Furniture City",
+            "titleAr": "رئاسة الجمهورية: مدينة دمياط للأثاث",
+            "url": "https://www.presidency.eg/ar/%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A%D8%A9/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7-%D9%84%D9%84%D8%A3%D8%AB%D8%A7%D8%AB/"
+          },
+          {
+            "title": "AYADY: Damietta Furniture City",
+            "titleAr": "أيادي مصر: مدينة دمياط للأثاث",
+            "url": "https://ayadyegypt.com/ar/companies/damietta-furniture-city/"
+          }
+        ]
       },
       {
         "id": "famous.kafr_el_bateekh",
         "text": "كفر البطيخ",
         "english": "Kafr El-Bateekh",
         "standard": "كفر البطيخ",
-        "noteAr": "كفر البطيخ في دمياط، أشهر بطيخ في مصر بيتحصد منها",
-        "note": "Kafr El-Bateekh in Damietta grows Egypt's most famous watermelons",
-        "example": "بطيخ كفر البطيخ غير أي بطيخ"
+        "noteAr": "كفر البطيخ بلدة دمياطية اسمها من زراعة البطيخ فيها قديمًا",
+        "note": "Kafr El-Bateekh, 'the watermelon village', takes its name from the melon fields that were once around it",
+        "example": "بطيخ كفر البطيخ غير أي بطيخ",
+        "noteSources": [
+          {
+            "title": "Sada El-Balad: why Kafr El-Bateekh is named for watermelons",
+            "titleAr": "صدى البلد: كفر البطيخ وسبب التسمية",
+            "url": "https://www.elbalad.news/4025958"
+          },
+          {
+            "title": "Wikipedia (Arabic): Kafr El-Battikh",
+            "titleAr": "ويكيبيديا: كفر البطيخ",
+            "url": "https://ar.wikipedia.org/wiki/%D9%83%D9%81%D8%B1_%D8%A7%D9%84%D8%A8%D8%B7%D9%8A%D8%AE"
+          }
+        ]
       },
       {
         "id": "famous.new_damietta",
         "text": "دمياط الجديدة",
         "english": "New Damietta",
         "standard": "دمياط الجديدة",
-        "noteAr": "دمياط الجديدة، مدينة ساحلية حديثة شرق راس البر على البحر",
-        "note": "New Damietta is a modern coastal city east of Ras El-Bar on the sea",
+        "noteAr": "دمياط الجديدة مدينة ساحلية حديثة على البحر المتوسط قريب من راس البر",
+        "note": "New Damietta is a modern coastal city on the Mediterranean near Ras El-Bar",
         "example": "دمياط الجديدة بحرها قريب ونضيف"
       },
       {
@@ -2341,26 +2461,50 @@
         "text": "فارسكور",
         "english": "Faraskur",
         "standard": "فارسكور",
-        "noteAr": "فارسكور، مركز قديم على فرع دمياط من النيل، أرضها زراعة وسمك",
-        "note": "Faraskur is an old district on the Damietta branch of the Nile, land of farming and fish",
-        "example": "فارسكور على النيل في وسط دمياط"
+        "noteAr": "فارسكور من أكبر مراكز دمياط، على فرع دمياط من النيل",
+        "note": "Faraskur is one of Damietta's largest districts, on the Damietta branch of the Nile",
+        "example": "فارسكور على النيل في وسط دمياط",
+        "noteSources": [
+          {
+            "title": "Youm7: Faraskur district in Damietta",
+            "titleAr": "اليوم السابع: مركز فارسكور بدمياط",
+            "url": "https://www.youm7.com/story/2018/7/9/%D9%83%D9%84-%D8%B4%D9%89%D8%A1-%D8%B9%D9%86-%D9%85%D8%B1%D9%83%D8%B2-%D9%81%D8%A7%D8%B1%D8%B3%D9%83%D9%88%D8%B1-%D8%A8%D8%AF%D9%85%D9%8A%D8%A7%D8%B7-%D9%8A%D8%B6%D9%85-%D8%A7%D9%84%D8%B9%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D9%85/3864132"
+          },
+          {
+            "title": "Wikipedia (Arabic): Faraskur markaz",
+            "titleAr": "ويكيبيديا: مركز فارسكور",
+            "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D8%B1%D8%B3%D9%83%D9%88%D8%B1_(%D9%85%D8%B1%D9%83%D8%B2)"
+          }
+        ]
       },
       {
         "id": "famous.kafr_saad",
         "text": "كفر سعد",
         "english": "Kafr Saad",
         "standard": "كفر سعد",
-        "noteAr": "كفر سعد، بلدة دمياطية مشهورة بمزارع المانجو والجوافة",
-        "note": "Kafr Saad is a Damietta town known for its mango and guava orchards",
-        "example": "مانجو كفر سعد من أحلى مانجو في مصر"
+        "noteAr": "كفر سعد مركز دمياطي فيه مزارع الجوافة والمانجو",
+        "note": "Kafr Saad is a Damietta district of guava and mango orchards",
+        "example": "مانجو كفر سعد من أحلى مانجو في مصر",
+        "noteSources": [
+          {
+            "title": "El-Watan: guava growers in Damietta",
+            "titleAr": "الوطن: مزارعو الجوافة في دمياط",
+            "url": "https://www.elwatannews.com/news/details/1220430"
+          },
+          {
+            "title": "Raseef22: guava and mango farmers in Egypt",
+            "titleAr": "رصيف22: مزارعو الجوافة والمانجو في مصر",
+            "url": "https://raseef22.net/article/1087646-%D8%A7%D9%84%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1-%D9%84%D9%85-%D8%AA%D8%B9%D8%AF-%D8%AA%D8%B7%D8%B1%D8%AD-%D9%85%D8%B2%D8%A7%D8%B1%D8%B9%D9%88-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%81%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%A7%D9%86%D8%BA%D9%88-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%82%D9%84%D9%82%D9%88%D9%86-%D9%85%D9%86-%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE"
+          }
+        ]
       },
       {
         "id": "famous.el_zarqa",
         "text": "الزرقا",
         "english": "El-Zarqa (Damietta)",
         "standard": "الزرقا",
-        "noteAr": "الزرقا، مدينة في جنوب دمياط، عرفت بصناعة الغزل والنسيج",
-        "note": "El-Zarqa in southern Damietta is known for spinning and weaving",
+        "noteAr": "الزرقا مدينة في جنوب دمياط",
+        "note": "El-Zarqa is a town in southern Damietta",
         "example": "الزرقا بلد النسيج في دمياط"
       },
       {
@@ -2368,9 +2512,21 @@
         "text": "ميت أبو غالب",
         "english": "Mit Abu Ghaleb",
         "standard": "ميت أبو غالب",
-        "noteAr": "ميت أبو غالب، مركز في غرب دمياط على فرع دمياط من النيل",
-        "note": "Mit Abu Ghaleb is a district in western Damietta on the Nile's Damietta branch",
-        "example": "ميت أبو غالب جنب شربين"
+        "noteAr": "ميت أبو غالب مدينة على فرع دمياط من النيل، وكانت مرسى نهريًا ومكانًا لصناعة المراكب، وصارت مدينة عام 1998",
+        "note": "Mit Abu Ghaleb on the Damietta branch was long a river port and boat-building town, and became a city in 1998",
+        "example": "ميت أبو غالب جنب شربين",
+        "noteSources": [
+          {
+            "title": "Youm7: Mit Abu Ghaleb, once a main river anchorage",
+            "titleAr": "اليوم السابع: ميت أبو غالب أهم المراسي النهرية",
+            "url": "https://www.youm7.com/story/2017/12/16/%D9%85%D9%8A%D8%AA-%D8%A3%D8%A8%D9%88-%D8%BA%D8%A7%D9%84%D8%A8-%D9%81%D9%89-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7-%D8%A3%D9%87%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%B3%D9%89-%D8%A7%D9%84%D9%86%D9%87%D8%B1%D9%8A%D8%A9-%D9%81%D9%89-%D9%85%D8%B5%D8%B1/3556363"
+          },
+          {
+            "title": "Wikipedia (Arabic): Mit Abu Ghaleb",
+            "titleAr": "ويكيبيديا: ميت أبو غالب",
+            "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D8%AA_%D8%A3%D8%A8%D9%88_%D8%BA%D8%A7%D9%84%D8%A8"
+          }
+        ]
       }
     ],
     "kfs": [

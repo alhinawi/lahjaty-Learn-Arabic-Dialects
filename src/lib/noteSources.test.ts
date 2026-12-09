@@ -14,10 +14,15 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the sixty-six scoped context notes at two sources each', () => {
+  it('keeps the seventy-nine scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
-      ['cai', 'famous.awi'], ['sai', 'famous.luxor'],
+      ['cai', 'famous.awi'], 
+      ['dmt', 'famous.el_warsha'], ['dmt', 'famous.el_mobilia'], ['dmt', 'famous.ras_el_bar'], ['dmt', 'famous.el_meshabbek'],
+      ['dmt', 'famous.gibna_domyati'], ['dmt', 'famous.damietta_port'], ['dmt', 'famous.ezbet_el_borg'], ['dmt', 'famous.masjid_al_bahr'],
+      ['dmt', 'famous.damietta_furniture_city'], ['dmt', 'famous.kafr_el_bateekh'], ['dmt', 'famous.faraskur'], ['dmt', 'famous.kafr_saad'],
+      ['dmt', 'famous.mit_abu_ghaleb'],
+      ['sai', 'famous.luxor'],
       ['psu', 'famous.kunafa_nabulsiyye'], ['psu', 'famous.musakhan'],
       ['psr', 'famous.maqluba'], ['psr', 'famous.khubz_taboon'], ['psr', 'famous.al_khalil'], ['psr', 'famous.bethlehem'], ['bag', 'famous.chai'], ['shm', 'famous.jubbah'],
       ['kuw', 'famous.chetheh'], ['kuw', 'famous.abraj_al_kuwait'], ['kuw', 'famous.failaka'], ['kuw', 'famous.kuwait_grand_mosque'], ['kuw', 'famous.jahra'],
