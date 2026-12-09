@@ -7071,16 +7071,6 @@
         "concept": "buddy"
       },
       {
-        "id": "famous.alheen",
-        "text": "الحين",
-        "english": "Now",
-        "standard": "الآن",
-        "noteAr": "كلمة الوقت الحالي",
-        "note": "The word for right now",
-        "example": "الحين بنروح السوق",
-        "concept": "now"
-      },
-      {
         "id": "famous.qishr",
         "text": "القشر",
         "english": "Qishr (coffee husk drink)",
@@ -7145,18 +7135,42 @@
         "text": "باب اليمن",
         "english": "Bab al-Yaman (Old Sana'a gate)",
         "standard": "باب اليمن",
-        "noteAr": "البوابة الشهيرة لصنعاء القديمة ومدخل سوقها القديم",
-        "note": "Bab al-Yaman is the iconic gate of Old Sana'a, a UNESCO World Heritage city, leading into its ancient souq",
-        "example": "نمشي من باب اليمن لسوق الملح"
+        "noteAr": "باب اليمن بوابة صنعاء القديمة المسوّرة، وهي موقع تراث عالمي، ويفتح على سوقها القديم",
+        "note": "Bab al-Yaman is the gate into the walled old city of Sana'a, a UNESCO World Heritage site, opening onto its ancient souq",
+        "example": "نمشي من باب اليمن لسوق الملح",
+        "noteSources": [
+          {
+            "title": "BBC Travel: Yemen's ancient, soaring skyscraper cities",
+            "titleAr": "بي بي سي ترافل: مدن اليمن القديمة الشاهقة",
+            "url": "https://www.bbc.com/travel/article/20211004-yemens-ancient-soaring-skyscraper-cities"
+          },
+          {
+            "title": "UNESCO: Old City of Sana'a (World Heritage List 385)",
+            "titleAr": "اليونسكو: مدينة صنعاء القديمة (قائمة التراث العالمي 385)",
+            "url": "https://whc.unesco.org/en/list/385/"
+          }
+        ]
       },
       {
         "id": "famous.souk_al_milh",
         "text": "سوق الملح",
         "english": "Souk al-Milh",
         "standard": "سوق الملح",
-        "noteAr": "السوق القديم جوه باب اليمن، تلقى فيه كل شي من البهارات للجمبية",
-        "note": "Souk al-Milh inside Bab al-Yemen is Old Sana'a's great market, from spices to janbiya daggers",
-        "example": "سوق الملح أقدم سوق في صنعاء"
+        "noteAr": "سوق الملح هو السوق الرئيسي في صنعاء القديمة، يمتد شمالًا من باب اليمن ويبيع البهارات والبن والخناجر الجنبية",
+        "note": "Souk al-Milh, the Salt Market, is Old Sana'a's main souk, running north from Bab al-Yemen and selling spices, coffee and janbiya daggers",
+        "example": "سوق الملح أقدم سوق في صنعاء",
+        "noteSources": [
+          {
+            "title": "EBSCO Research Starters: Sana'a, Yemen",
+            "titleAr": "إبسكو: صنعاء، اليمن",
+            "url": "https://www.ebsco.com/research-starters/geography-and-cartography/sanaa-yemen/"
+          },
+          {
+            "title": "AtlasIslamica: Souk Al-Milh",
+            "titleAr": "أطلس إسلاميكا: سوق الملح",
+            "url": "https://atlasislamica.com/souk-al-milh/"
+          }
+        ]
       },
       {
         "id": "famous.sanaa_great_mosque",
@@ -7165,43 +7179,103 @@
         "standard": "الجامع الكبير بصنعاء",
         "noteAr": "من أقدم جوامع الإسلام، في قلب صنعاء القديمة المسجلة في اليونسكو",
         "note": "The Great Mosque of Sana'a is among the oldest mosques in Islam, in the heart of the UNESCO-listed old city",
-        "example": "الجامع الكبير في قلب صنعاء القديمة"
+        "example": "الجامع الكبير في قلب صنعاء القديمة",
+        "noteSources": [
+          {
+            "title": "UNESCO: Old City of Sana'a (World Heritage List 385)",
+            "titleAr": "اليونسكو: مدينة صنعاء القديمة (قائمة التراث العالمي 385)",
+            "url": "https://whc.unesco.org/en/list/385/"
+          },
+          {
+            "title": "Archnet: Al-Saleh Mosque (calls Sana'a's 7th-century mosque one of the world's oldest)",
+            "titleAr": "أركنت: جامع الصالح (يصف جامع صنعاء العائد للقرن السابع بأنه من أقدم مساجد العالم)",
+            "url": "https://www.archnet.org/sites/7146"
+          }
+        ]
       },
       {
         "id": "famous.dar_al_hajar",
         "text": "دار الحجر",
         "english": "Dar al-Hajar",
         "standard": "دار الحجر",
-        "noteAr": "دار الحجر في وادي ظهر قرب صنعاء، قصر مبني فوق صخرة، من أشهر معالم اليمن",
-        "note": "Dar al-Hajar in Wadi Dhahr near Sana'a is a palace built on a single rock, an icon of Yemen",
-        "example": "دار الحجر باين من بعيد فوق الصخرة"
+        "noteAr": "دار الحجر قصر من سبعة أدوار مبني على صخرة في وادي ظهر، على نحو 14 كيلومترًا شمال غرب صنعاء",
+        "note": "Dar al-Hajar is a seven-storey palace built on a rock in Wadi Dhahr, about 14 km northwest of Sana'a",
+        "example": "دار الحجر باين من بعيد فوق الصخرة",
+        "noteSources": [
+          {
+            "title": "UNESCO tentative list: Dar Al Hajar (6872)",
+            "titleAr": "اليونسكو، القائمة التمهيدية: دار الحجر (6872)",
+            "url": "https://whc.unesco.org/en/tentativelists/6872/"
+          },
+          {
+            "title": "Yemen Tourism Promotion Board: Wadi Dhahr",
+            "titleAr": "مجلس الترويج السياحي اليمني: وادي ظهر",
+            "url": "https://yementourism.com/explore-yemen/historical-tourism/117-wadidhahr"
+          }
+        ]
       },
       {
         "id": "famous.saleh_mosque",
         "text": "جامع الصالح",
         "english": "Al-Saleh Mosque",
         "standard": "جامع الصالح",
-        "noteAr": "جامع الصالح في صنعاء، أكبر جامع في اليمن، بمآذنه الست",
-        "note": "Al-Saleh Mosque in Sana'a is Yemen's largest, with six minarets",
-        "example": "جامع الصالح يتسع لعشرات الآلاف"
+        "noteAr": "جامع الصالح في صنعاء، افتُتح عام 2008، وله ست مآذن يبلغ أطولها 100 متر",
+        "note": "Al-Saleh Mosque in Sana'a, opened in 2008, has six minarets, the tallest 100 m",
+        "example": "جامع الصالح يتسع لعشرات الآلاف",
+        "noteSources": [
+          {
+            "title": "Dar Al-Handasah: President Al-Saleh Mosque",
+            "titleAr": "دار الهندسة: جامع الرئيس الصالح",
+            "url": "https://dar.com/work/project/president-al-saleh-mosque"
+          },
+          {
+            "title": "The National: mosque a move for a moderate era of Islam",
+            "titleAr": "ذا ناشونال: مسجد في عهد اعتدال الإسلام",
+            "url": "https://www.thenationalnews.com/world/mena/mosque-a-move-for-moderate-era-of-islam-1.536345"
+          }
+        ]
       },
       {
         "id": "famous.jabal_nuqum",
         "text": "جبل نقم",
         "english": "Jabal Nuqum",
         "standard": "جبل نقم",
-        "noteAr": "جبل نقم يطل على صنعاء من الشرق، وعليه بقايا قلعة قديمة",
-        "note": "Jabal Nuqum overlooks Sana'a from the east and holds the remains of an old fort",
-        "example": "من نقم تشوف صنعاء كلها"
+        "noteAr": "يشرف جبل نقم على صنعاء من الشرق، وقد تضررت قلعة القشلة العثمانية على قمته ضررًا بالغًا بغارة جوية في 2025",
+        "note": "Jabal Nuqum overlooks Sana'a from the east; the Ottoman-era Qishla fortress on its summit was badly damaged by an air strike in 2025",
+        "example": "من نقم تشوف صنعاء كلها",
+        "noteSources": [
+          {
+            "title": "Al Jazeera: the Qishla fortress, a Yemeni monument hit by US strikes",
+            "titleAr": "الجزيرة نت: قلعة القشلة.. معلم أثري يمني أصابته الغارات الأميركية",
+            "url": "https://www.aljazeera.net/culture/2025/4/16/%d9%82%d9%84%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%b4%d9%84%d8%a9-%d9%85%d8%b9%d9%84%d9%85-%d8%a3%d8%ab%d8%b1%d9%8a-%d9%8a%d9%85%d9%86%d9%8a-%d8%aa%d8%b7%d9%85%d8%b3%d9%87"
+          },
+          {
+            "title": "Türkiye Today: US destroys Ottoman fortress in Yemen",
+            "titleAr": "تركيا توداي: تدمير حصن عثماني في اليمن",
+            "url": "https://www.turkiyetoday.com/culture/us-destroys-ottoman-fortress-in-yemen-sparking-outrage-over-cultural-heritage-loss-142633"
+          }
+        ]
       },
       {
         "id": "famous.national_museum_ye",
         "text": "المتحف الوطني",
         "english": "the National Museum of Yemen",
         "standard": "المتحف الوطني",
-        "noteAr": "المتحف الوطني في صنعاء، فيه كنوز ممالك سبأ وحمير ومعين",
-        "note": "The National Museum in Sana'a holds the treasures of the Saba, Himyar and Ma'in kingdoms",
-        "example": "تماثيل سبأ في المتحف الوطني"
+        "noteAr": "المتحف الوطني في صنعاء، تأسس عام 1971، ويضم آثارًا من ممالك اليمن القديمة ومنها مأرب",
+        "note": "The National Museum in Sana'a, founded in 1971, holds artifacts from Yemen's ancient kingdoms, Marib among them",
+        "example": "تماثيل سبأ في المتحف الوطني",
+        "noteSources": [
+          {
+            "title": "Yemen Tourism Promotion Board: National Museum",
+            "titleAr": "مجلس الترويج السياحي اليمني: المتحف الوطني",
+            "url": "https://yementourism.com/explore-yemen/historical-tourism/81-museums/150-national-museum"
+          },
+          {
+            "title": "Yemen Times: a tour of ancient Yemeni artifacts",
+            "titleAr": "يمن تايمز: جولة في الآثار اليمنية القديمة",
+            "url": "https://yementimes.com/a-tour-of-ancient-yemeni-artifacts-archives2006-1011-last-page/"
+          }
+        ]
       },
       {
         "id": "famous.ghumdan",
@@ -7217,9 +7291,21 @@
         "text": "باب شعوب",
         "english": "Bab Sha'ub",
         "standard": "باب شعوب",
-        "noteAr": "باب شعوب، من أبواب صنعاء القديمة في السور الشمالي",
-        "note": "Bab Sha'ub is one of old Sanaa's gates in the northern wall",
-        "example": "باب شعوب يوديك على سوق شعوب"
+        "noteAr": "باب شعوب أحد أبواب سور صنعاء القديمة السبعة، في جهته الشمالية",
+        "note": "Bab Sha'ub is one of the seven gates of old Sana'a's wall, on its northern side",
+        "example": "باب شعوب يوديك على سوق شعوب",
+        "noteSources": [
+          {
+            "title": "The Yemen Guide: Bab Shu'ub",
+            "titleAr": "دليل اليمن: باب شعوب",
+            "url": "https://yeguide.com/en/sanaa/bab-shuub"
+          },
+          {
+            "title": "Yemen Times: Old Sana'a has overwhelming charm",
+            "titleAr": "يمن تايمز: صنعاء القديمة تأسر الزائر",
+            "url": "https://yementimes.com/its-more-than-just-the-housesold-sanaa-has-overwhelming-charm-archives2004-718-culture/"
+          }
+        ]
       }
     ],
     "ade": [
@@ -7238,8 +7324,8 @@
         "text": "ما بش",
         "english": "There isn't",
         "standard": "لا يوجد",
-        "noteAr": "كلمة النفي اليمنية المشهورة",
-        "note": "The famous Yemeni 'there isn't'",
+        "noteAr": "«ما بش» يعني «ما في»، وهي نفي «بش» التي تعني «يوجد»",
+        "note": "'Ma bish' means 'there isn't', the negation of 'bish', 'there is'",
         "example": "ما بش زحمة اليوم",
         "concept": "none"
       },
