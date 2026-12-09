@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the forty-three scoped context notes at two sources each', () => {
+  it('keeps the fifty-five scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['sai', 'famous.luxor'],
@@ -22,8 +22,10 @@ describe('note source metadata', () => {
       ['psr', 'famous.maqluba'], ['psr', 'famous.khubz_taboon'], ['psr', 'famous.al_khalil'], ['psr', 'famous.bethlehem'], ['bag', 'famous.chai'], ['shm', 'famous.jubbah'],
       ['kuw', 'famous.chetheh'], ['kuw', 'famous.abraj_al_kuwait'], ['kuw', 'famous.failaka'], ['kuw', 'famous.kuwait_grand_mosque'], ['kuw', 'famous.jahra'],
       ['emi', 'famous.al_ain'], ['emi', 'famous.fujairah'], ['qat', 'famous.zubarah'], ['bah', 'famous.bahrain_fort'], ['bah', 'famous.muharraq'], ['oma', 'famous.bahla_fort'], ['dho', 'famous.ubar'], ['dho', 'famous.al_baleed'], ['dho', 'famous.jabal_samhan'],
-      ['san', 'famous.qishr'], ['san', 'famous.bab_al_yemen'], ['san', 'famous.souk_al_milh'], ['san', 'famous.sanaa_great_mosque'],
+      ['san', 'famous.qishr'], ['san', 'famous.bint_al_sahn'], ['san', 'famous.bab_al_yemen'], ['san', 'famous.souk_al_milh'], ['san', 'famous.sanaa_great_mosque'],
       ['san', 'famous.dar_al_hajar'], ['san', 'famous.saleh_mosque'], ['san', 'famous.jabal_nuqum'], ['san', 'famous.national_museum_ye'], ['san', 'famous.bab_shaub'],
+      ['ade', 'famous.shahi_3adani'], ['ade', 'famous.kareeter'], ['ade', 'famous.malooh'], ['ade', 'famous.tawila_tanks'], ['ade', 'famous.port_aden'],
+      ['ade', 'famous.sira_fortress'], ['ade', 'famous.khor_maksar'], ['ade', 'famous.tawahi'], ['ade', 'famous.mansoura_aden'], ['ade', 'famous.sheikh_othman'], ['ade', 'famous.buraiqeh'],
       ['sud', 'famous.tuti_island'], ['sud', 'famous.meroe'], ['sud', 'famous.port_sudan'], ['sud', 'famous.atbara'],
       ['mar', 'famous.jemaa_el_fna'], ['mar', 'famous.essaouira'], ['alg', 'famous.casbah_algiers'], ['alg', 'famous.tipaza'], ['tun', 'famous.sousse'], ['cnl', 'famous.fayed'],
     ])
