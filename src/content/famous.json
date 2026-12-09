@@ -7096,8 +7096,20 @@
         "text": "بنت الصحن",
         "english": "Bint al-Sahn (honey cake)",
         "standard": "بنت الصحن",
-        "noteAr": "حلوى صنعانية مشهورة بالعسل والحبة السوداء",
-        "note": "A famous Sana'a sweet with honey and black seed",
+        "noteAr": "بنت الصحن خبز مورّق من صنعاء يُقدّم بالسمن والعسل، ويضعه أهل صنعاء للضيوف",
+        "note": "Bint al-sahn is a layered bread from Sana'a served with butter and honey, and the dish a Sana'a host sets out for guests",
+        "noteSources": [
+          {
+            "title": "Los Angeles Times: bint al-sahn in Sana",
+            "titleAr": "لوس أنجلس تايمز: بنت الصحن في صنعاء",
+            "url": "https://www.latimes.com/archives/la-xpm-1997-jul-30-fo-17595-story.html"
+          },
+          {
+            "title": "Xinhua: bint al-sahn from a Sanaa kitchen",
+            "titleAr": "شينخوا: بنت الصحن من مطبخ صنعاء",
+            "url": "https://www.xinhuanet.com/english/2019-09/07/c_138373493.htm"
+          }
+        ],
         "example": "ما فيش عزومة من غير بنت الصحن"
       },
       {
@@ -7354,8 +7366,20 @@
         "text": "شاهي عدني",
         "english": "Adeni tea",
         "standard": "شاي عدني",
-        "noteAr": "شاي بالحليب والهيل، واسمه في عدن «شاهي»",
-        "note": "Milk tea with cardamom; in Aden it's called 'shahi'",
+        "noteAr": "الشاهي هو اسم الشاي في عدن، والعدني منه شاي أسود يُغلى بالحليب والهيل",
+        "note": "Shahi is what tea is called in Aden; the Adeni version is black tea boiled with milk and cardamom",
+        "noteSources": [
+          {
+            "title": "Sheba Yemeni Food: Adeni tea",
+            "titleAr": "شيبا للطعام اليمني: الشاي العدني",
+            "url": "https://www.shebayemenifood.com/content/adeni-tea-or-arabic-shai"
+          },
+          {
+            "title": "Arab America: Adeni chai recipe",
+            "titleAr": "عرب أميركا: وصفة الشاي العدني",
+            "url": "https://www.arabamerica.com/adeni-chai-recipe-a-yemeni-classic/"
+          }
+        ],
         "example": "خلّينا نشرب شاهي عدني عالبحر",
         "concept": "tea"
       },
@@ -7374,8 +7398,20 @@
         "text": "كريتر",
         "english": "Cricket",
         "standard": "الكريكيت",
-        "noteAr": "عدن اتأثّرت بالإنجليزي والهندي، وفي كلامها كلمات كتير منهم",
-        "note": "Aden picked up words from English and Hindi over the years",
+        "noteAr": "كريتر هي مديرية كريتر بعدن، وقد أخذت اللهجة كلمات كثيرة من الإنجليزي والهندي، وهذه من الكلمات الإنجليزية",
+        "note": "Kareeter is Aden's Crater district; the dialect took many words from English and Hindi, and this one is English",
+        "noteSources": [
+          {
+            "title": "Al-Athwary: Hindi-Urdu loanwords in Adeni Arabic",
+            "titleAr": "العطوري: الألفاظ الهندية الأردية في العدنية",
+            "url": "https://psycholing-journal.com/index.php/journal/article/view/1516"
+          },
+          {
+            "title": "Bahumaid: English lexical interference in Aden Arabic",
+            "titleAr": "باهميد: التداخل المعجمي الإنجليزي في العامية العدنية",
+            "url": "https://hdl.handle.net/10068/514020"
+          }
+        ],
         "example": "العيال بيلعبوا كريتر في الحافة"
       },
       {
@@ -7413,8 +7449,20 @@
         "text": "الملوح",
         "english": "Yemeni layered bread",
         "standard": "خبز الملوح اليمني",
-        "noteAr": "الخبز اليمني المورّق بالسمن، عدني بامتياز على الفطور",
-        "note": "The buttery layered Yemeni bread, an Adeni breakfast staple",
+        "noteAr": "الملوح خبز يمني مورّق مطوي بالسمن، يُقدّم على فطور عدن",
+        "note": "Malooh is the layered Yemeni bread folded with ghee, served at breakfast in Aden",
+        "noteSources": [
+          {
+            "title": "The National: the rich history of Yemeni cuisine",
+            "titleAr": "ذا ناشونال: تاريخ المطبخ اليمني",
+            "url": "https://www.thenationalnews.com/lifestyle/food/food-trails-the-rich-history-of-yemeni-cuisine-1.157071"
+          },
+          {
+            "title": "A Yemeniyah's Recipes: khobz mulawah, Adeni bread",
+            "titleAr": "وصفات يمنية: خبز ملوح عدني",
+            "url": "https://yemeniyah.com/2010/07/25/khobz-mulawah-adeni-bread/"
+          }
+        ],
         "example": "فطورنا ملوح وعسل وسمن بلدي."
       },
       {
@@ -7422,8 +7470,20 @@
         "text": "صهاريج الطويلة",
         "english": "the Tawila Tanks",
         "standard": "صهاريج الطويلة",
-        "noteAr": "صهاريج مية قديمة متعمدة في جبل شمسان بعدن، عمرها أكثر من ألف سنة",
-        "note": "The ancient Tawila water cisterns carved into Jabal Shamsan are Aden's most distinctive landmark",
+        "noteAr": "صهاريج الطويلة محفورة في صخر جبل شمسان لتجمع مياه الأمطار، ويعود أقدمها إلى 1500-3000 قبل الميلاد بحسب اليونسكو",
+        "note": "The Tawila cisterns are cut into the rock of Jabal Shamsan to catch the rain off the mountain; UNESCO dates the oldest of them to 1500-3000 BC",
+        "noteSources": [
+          {
+            "title": "UNESCO tentative list: the Historic City of Aden (6858)",
+            "titleAr": "اليونسكو، القائمة التمهيدية: مدينة عدن التاريخية (6858)",
+            "url": "https://whc.unesco.org/en/tentativelists/6858/"
+          },
+          {
+            "title": "France 24 Observers: Aden's historic water tanks",
+            "titleAr": "فرانس 24: صهاريج عدن التاريخية",
+            "url": "https://observers.france24.com/en/20150203-young-yemenis-seek-save-aden%E2%80%99s-historic-water-tanks"
+          }
+        ],
         "example": "صهاريج الطويلة من عجائب عدن القديمة"
       },
       {
@@ -7431,8 +7491,20 @@
         "text": "ميناء عدن",
         "english": "the Port of Aden",
         "standard": "ميناء عدن",
-        "noteAr": "من أقدم وأهم مواني العالم، كان محطة الفحم لسفن نصف الدنيا",
-        "note": "The Port of Aden was once one of the busiest coaling stations in the world, on the route between Europe and Asia",
+        "noteAr": "بعد افتتاح قناة السويس عام 1869 صار ميناء عدن من محطات الفحم الرئيسية على طريق الهند والشرق الأقصى",
+        "note": "After the Suez Canal opened in 1869, Aden became one of the main coaling stations on the route to India and the Far East",
+        "noteSources": [
+          {
+            "title": "History Today: Aden, the first hundred years",
+            "titleAr": "هستوري توداي: عدن، المئة سنة الأولى",
+            "url": "https://www.historytoday.com/archive/aden-first-hundred-years-1839-1939"
+          },
+          {
+            "title": "Yemen Ministry of Transport: Aden Port",
+            "titleAr": "وزارة النقل اليمنية: ميناء عدن",
+            "url": "https://www.mot.gov.ye/ports-of-aden/?lang=en"
+          }
+        ],
         "example": "ميناء عدن كان من أكبر مواني العالم زمان"
       },
       {
@@ -7440,8 +7512,20 @@
         "text": "قلعة صيرة",
         "english": "Sira Fortress",
         "standard": "قلعة صيرة",
-        "noteAr": "قلعة صيرة على الجبل في مدخل عدن، حامية الميناء من قرون",
-        "note": "Sira Fortress sits on the mountain at Aden's entrance and guarded the port for centuries",
+        "noteAr": "قلعة صيرة على جزيرة صخرية عند مدخل ميناء عدن القديم، ويعود بناؤها الأصلي إلى القرن الحادي عشر",
+        "note": "Sira Fortress stands on a rocky island at the mouth of Aden's old harbour; the original fortress dates to the eleventh century",
+        "noteSources": [
+          {
+            "title": "ICESCO Heritage Portal: Sira Fortress",
+            "titleAr": "بوابة التراث (إيسيسكو): قلعة صيرة",
+            "url": "https://iwh.icesco.org/sira-fortress/"
+          },
+          {
+            "title": "South24: Aden's landmarks under threat",
+            "titleAr": "ساوث 24: معالم عدن الأثرية في خطر",
+            "url": "https://south24.net/news/newse.php?nid=2948"
+          }
+        ],
         "example": "قلعة صيرة شاهدة على تاريخ عدن كله"
       },
       {
@@ -7449,8 +7533,20 @@
         "text": "خور مكسر",
         "english": "Khor Maksar",
         "standard": "خور مكسر",
-        "noteAr": "خور مكسر في عدن، الحي اللي فيه المطار وجامعة عدن وكورنيش جميل على الخور",
-        "note": "Khor Maksar is Aden's modern quarter, home of the airport, Aden University and a pretty lagoon corniche",
+        "noteAr": "خور مكسر من مديريات عدن الحديثة، وفيها مطار عدن الدولي والحرم الجامعي الرئيسي",
+        "note": "Khor Maksar is one of Aden's modern districts, with Aden International Airport and the university's main campus",
+        "noteSources": [
+          {
+            "title": "Yemen Ministry of Local Administration: Khor Maksar",
+            "titleAr": "وزارة الإدارة المحلية: خور مكسر",
+            "url": "https://mola-ye.org/districts/%d8%ae%d9%88%d8%b1-%d9%85%d9%83%d8%b3%d8%b1/"
+          },
+          {
+            "title": "NASA Earth Observatory: Port of Aden",
+            "titleAr": "ناسا: ميناء عدن",
+            "url": "https://science.nasa.gov/earth/earth-observatory/port-of-aden-yemen-88574/"
+          }
+        ],
         "example": "خور مكسر قلب عدن الحديث"
       },
       {
@@ -7458,8 +7554,20 @@
         "text": "التواهي",
         "english": "Tawahi",
         "standard": "التواهي",
-        "noteAr": "التواهي، حي عدن العريق عند الميناء، من أيام الإنجليز",
-        "note": "Tawahi is Aden's old quarter by the port, dating to the British era",
+        "noteAr": "التواهي الحي عند الميناء، وكان يُعرف في العهد البريطاني باسم «ستيمر بوينت»",
+        "note": "Tawahi is the district by the harbour, Aden's Steamer Point under British rule",
+        "noteSources": [
+          {
+            "title": "Aden Historical Archive: Steamer Point",
+            "titleAr": "أرشيف عدن التاريخي: ستيمر بوينت",
+            "url": "https://www.aden1839.online/aden-photo-gallery/steamer-point"
+          },
+          {
+            "title": "Al-Amri: the town of Tawahi",
+            "titleAr": "العمري نت: مدينة التواهي",
+            "url": "https://alamree.com/aden%20-tawahi.htm"
+          }
+        ],
         "example": "التواهي سمّوها ستيمبوينت زمان"
       },
       {
@@ -7467,8 +7575,20 @@
         "text": "المنصورة",
         "english": "Al-Mansoura district",
         "standard": "المنصورة",
-        "noteAr": "المنصورة، حي عدن الشعبي الكبير، وأسواقه من أزحم أسواق المدينة",
-        "note": "Al-Mansoura is Aden's big popular district, its markets among the city's busiest",
+        "noteAr": "بدأ بناء المنصورة عام 1958، وسُمّيت بقرار من المجلس التشريعي العدني عام 1962",
+        "note": "Al-Mansoura was laid out from 1958 and named by Aden's Legislative Council in 1962",
+        "noteSources": [
+          {
+            "title": "Al-Ayyam: a history of Al-Mansoura",
+            "titleAr": "صحيفة الأيام: المنصورة، دراسة تاريخية",
+            "url": "https://www.alayyam.info/news/96W9905E-VFYY36-DA8B"
+          },
+          {
+            "title": "Al-Amri: Al-Mansoura, Aden",
+            "titleAr": "العمري نت: مدينة المنصورة عدن",
+            "url": "https://www.alamree.net/aden-almansoora.htm"
+          }
+        ],
         "example": "سوق المنصورة زحمة على طول"
       },
       {
@@ -7476,8 +7596,20 @@
         "text": "الشيخ عثمان",
         "english": "Sheikh Othman",
         "standard": "الشيخ عثمان",
-        "noteAr": "الشيخ عثمان، من أقدم أحياء عدن في شمال المدينة، وسوقه معروف",
-        "note": "Sheikh Othman is among Aden's oldest northern districts, with a well-known market",
+        "noteAr": "اشترى البريطانيون الشيخ عثمان عام 1880 لتكون مستوطنة مدنية خارج عدن المزدحمة، وهي اليوم من أحياء المدينة الشمالية",
+        "note": "Sheikh Othman was bought by the British in 1880 as a civil settlement outside crowded Aden, and is now one of the city's northern districts",
+        "noteSources": [
+          {
+            "title": "Echoes of Aden: the purchase of Sheikh Othman",
+            "titleAr": "أصداء عدن: شراء الشيخ عثمان",
+            "url": "https://echoesofaden.com/story-purchase-of-sheikh-othman--5c299faa.html"
+          },
+          {
+            "title": "World Bank: Aden city development strategy",
+            "titleAr": "البنك الدولي: استراتيجية تنمية مدينة عدن",
+            "url": "https://documents1.worldbank.org/curated/en/178151468340853860/pdf/687890ESW0P077075230Aden0CDS0090908.pdf"
+          }
+        ],
         "example": "سوق الشيخ عثمان زحمة على طول"
       },
       {
@@ -7485,8 +7617,8 @@
         "text": "المعلا",
         "english": "Maalla",
         "standard": "المعلا",
-        "noteAr": "المعلا، من أحياء عدن القديمة، فيها الميناء وسوق شعبي معروف",
-        "note": "Maalla is one of Aden's old quarters, home to the port and a busy market",
+        "noteAr": "المعلا كانت حي بناء القوارب الشراعية في عدن، وصارت في القرن التاسع عشر ميناءً للسفن الشراعية والقوارب البخارية الصغيرة",
+        "note": "Al-Ma'alla began as Aden's boat-building quarter and became the port for sailing ships and small steamers in the nineteenth century",
         "example": "المعلا جنب التواهي على البحر"
       },
       {
@@ -7494,8 +7626,20 @@
         "text": "البريقة",
         "english": "Al-Buraiqeh (Little Aden)",
         "standard": "البريقة",
-        "noteAr": "البريقة، عدن الصغيرة، فيها المصفاة والميناء النفطي",
-        "note": "Al-Buraiqeh, Little Aden, holds the refinery and the oil port",
+        "noteAr": "البريقة، عدن الصغيرة، فيها مصفاة النفط التي بنتها بريتيش بتروليوم عام 1954 وميناء التموين النفطي",
+        "note": "Al-Buraiqeh, Little Aden, holds the BP refinery built in 1954 and the oil-bunkering port",
+        "noteSources": [
+          {
+            "title": "History Today: Aden, the first hundred years",
+            "titleAr": "هستوري توداي: عدن، المئة سنة الأولى",
+            "url": "https://www.historytoday.com/archive/aden-first-hundred-years-1839-1939"
+          },
+          {
+            "title": "Echoes of Aden: Little Aden",
+            "titleAr": "أصداء عدن: عدن الصغيرة",
+            "url": "https://echoesofaden.com/little-aden.html"
+          }
+        ],
         "example": "البريقة بلد المصفاة"
       }
     ],
