@@ -3632,18 +3632,42 @@
         "text": "سوق الحميدية",
         "english": "Souk al-Hamidiyeh",
         "standard": "سوق الحميدية",
-        "noteAr": "أشهر سوق مسقوف في دمشق القديمة، بين قلعة دمشق والجامع الأموي",
-        "note": "Souk al-Hamidiyeh is Old Damascus's iconic covered bazaar, running from the citadel to the Umayyad Mosque",
-        "example": "بوظة بكداش في آخر سوق الحميدية ما بتتفوّت"
+        "noteAr": "سوق الحميدية من أشهر أسواق دمشق القديمة، سوق مسقوف طوله نحو ٦٠٠ متر بين قلعة دمشق والجامع الأموي",
+        "note": "Souk al-Hamidiyeh is one of the best-known markets of Old Damascus, a covered market about 600 m long between the Damascus citadel and the Umayyad Mosque",
+        "example": "بوظة بكداش في آخر سوق الحميدية ما بتتفوّت",
+        "noteSources": [
+          {
+            "title": "Discover Syria: Souk al-Hamidiyeh",
+            "titleAr": "اكتشف سوريا: سوق الحميدية",
+            "url": "https://discover-syria.com/bank/52"
+          },
+          {
+            "title": "SANA: the story of the roof of Souk al-Hamidiyeh",
+            "titleAr": "سانا: ما قصة سقف التوتياء في سوق الحميدية",
+            "url": "https://archive.sana.sy/%d9%85%d8%a7-%d9%82%d8%b5%d8%a9-%d8%b3%d9%82%d9%81-%d8%a7%d9%84%d8%aa%d9%88%d8%aa%d9%8a%d8%a7%d8%a1-%d9%81%d9%8a-%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%ad%d9%85%d9%8a%d8%af%d9%8a%d8%a9%d8%9f"
+          }
+        ]
       },
       {
         "id": "famous.umayyad_mosque",
         "text": "الجامع الأموي",
         "english": "the Umayyad Mosque",
         "standard": "الجامع الأموي",
-        "noteAr": "من أقدم وأعظم جوامع العالم، في قلب دمشق القديمة من ١٣٠٠ سنة",
-        "note": "The Umayyad Mosque in the heart of Old Damascus is one of the oldest and grandest mosques in the world",
-        "example": "سوق الحميدية بيوصلك لباب الجامع الأموي"
+        "noteAr": "الجامع الأموي في قلب دمشق القديمة، بناه الخليفة الوليد بن عبد الملك نحو سنة ٧٠٥م على موقع معبد ثم كنيسة",
+        "note": "The Umayyad Mosque in the heart of Old Damascus was built by Caliph al-Walid ibn Abd al-Malik from about 705 CE on the site of a temple and then a church",
+        "example": "سوق الحميدية بيوصلك لباب الجامع الأموي",
+        "noteSources": [
+          {
+            "title": "ALECSO: The Umayyad Mosque in Damascus",
+            "titleAr": "ألكسو: الجامع الأموي بدمشق",
+            "url": "https://n.alecso.org/en/observatory/monument/94-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%88%D9%8A-%D8%A8%D8%AF%D9%85%D8%B4%D9%82/index.html"
+          },
+          {
+            "title": "French Ministry of Culture: The Great Umayyad Mosque of Damascus",
+            "titleAr": "وزارة الثقافة الفرنسية: الجامع الأموي الكبير بدمشق",
+            "url": "https://archeologie.culture.gouv.fr/mosquee-omeyyades/en"
+          }
+        ]
       },
       {
         "id": "famous.damascus_jasmine",
@@ -3659,53 +3683,113 @@
         "text": "جبل قاسيون",
         "english": "Mount Qasioun",
         "standard": "جبل قاسيون",
-        "noteAr": "جبل قاسيون مطل على دمشق، ومن قمته تشوف المدينة كلها بالليل",
-        "note": "Mount Qasioun overlooks Damascus; from its top you see the whole city at night",
-        "example": "من قاسيون دمشق تحتك كلها"
+        "noteAr": "جبل قاسيون يطل على دمشق من الشمال الغربي، وارتفاعه نحو ١١٥٠ مترًا",
+        "note": "Mount Qasioun overlooks Damascus from the north-west and rises about 1,150 m",
+        "example": "من قاسيون دمشق تحتك كلها",
+        "noteSources": [
+          {
+            "title": "Arab Encyclopedia: Qasioun Mountain",
+            "titleAr": "الموسوعة العربية: قاسيون (جبل)",
+            "url": "https://www.arab-ency.com.sy/details/162814"
+          },
+          {
+            "title": "Wikipedia: Mount Qasioun",
+            "titleAr": "ويكيبيديا: جبل قاسيون",
+            "url": "https://en.wikipedia.org/wiki/Mount_Qasioun"
+          }
+        ]
       },
       {
         "id": "famous.bab_touma",
         "text": "باب توما",
         "english": "Bab Touma",
         "standard": "باب توما",
-        "noteAr": "باب توما، حي دمشق القديمة العريق بأزقته وبيوته الحجرية",
-        "note": "Bab Touma is an old quarter of Damascus with stone houses and narrow alleys",
-        "example": "أزقة باب توما كلها تاريخ"
+        "noteAr": "باب توما بوابة رومانية في الشمال الشرقي من سور دمشق القديمة، وهو كذلك اسم الحي والساحة حولها",
+        "note": "Bab Touma is a Roman gate in the north-east of the Old Damascus wall, and also the name of the quarter and square around it",
+        "example": "أزقة باب توما كلها تاريخ",
+        "noteSources": [
+          {
+            "title": "Contemporary Syrian History: Bab Touma",
+            "titleAr": "التاريخ السوري المعاصر: باب توما",
+            "url": "https://syrmh.com/2019/08/22/%D8%A8%D8%A7%D8%A8-%D8%AA%D9%88%D9%85%D8%A7/"
+          },
+          {
+            "title": "Damascus Encyclopedia: Bab Touma",
+            "titleAr": "الموسوعة الدمشقية: باب توما",
+            "url": "https://damapedia.com/%D8%A8%D8%A7%D8%A8-%D8%AA%D9%88%D9%85%D8%A7/"
+          }
+        ]
       },
       {
         "id": "famous.takiyya",
         "text": "التكية السليمانية",
         "english": "the Sulaymaniyya Takiyya",
         "standard": "التكية السليمانية",
-        "noteAr": "التكية السليمانية في دمشق، تحفة عثمانية من تصميم سنان بجانب سوق الحميدية",
-        "note": "The Sulaymaniyya Takiyya in Damascus is an Ottoman masterpiece by Sinan next to Souk al-Hamidiyya",
-        "example": "التكية السليمانية بقبابها من أجمل مباني دمشق"
+        "noteAr": "التكية السليمانية في دمشق على ضفة بردى، صممها المعمار العثماني سنان في منتصف القرن السادس عشر للسلطان سليمان القانوني",
+        "note": "The Sulaymaniyya Takiyya in Damascus stands on the bank of the Barada; the Ottoman architect Sinan designed it in the mid-16th century for Sultan Suleiman the Magnificent",
+        "example": "التكية السليمانية بقبابها من أجمل مباني دمشق",
+        "noteSources": [
+          {
+            "title": "Museum With No Frontiers: The Sulaymaniyya Takiyya",
+            "titleAr": "متحف بلا حدود: التكية السليمانية",
+            "url": "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Bsy%3BMon01%3B19%3Bar"
+          },
+          {
+            "title": "Syrian Tours: The Sulaymaniyya Takiyya, Sinan's architecture on the Barada",
+            "titleAr": "سيريان تورز: التكية السليمانية، عمارة سنان على ضفة بردى",
+            "url": "https://www.syriantours.com/%D8%AF%D9%84%D9%8A%D9%84-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9/%D9%85%D9%82%D8%A7%D9%84/%D8%A7%D9%84%D8%AA%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82"
+          }
+        ]
       },
       {
         "id": "famous.bab_sharqi",
         "text": "باب شرقي",
         "english": "Bab Sharqi",
         "standard": "باب شرقي",
-        "noteAr": "باب شرقي، من أحياء دمشق القديمة على الطريق المستقيم الروماني",
-        "note": "Bab Sharqi is an old Damascus quarter on the Roman Straight Street",
-        "example": "باب شرقي في نهاية الطريق المستقيم"
+        "noteAr": "باب شرقي، «باب الشمس»، بوابة رومانية على طرف الشارع المستقيم في شرق دمشق القديمة",
+        "note": "Bab Sharqi, the 'Gate of the Sun', is a Roman gate at the end of Straight Street on the east side of Old Damascus",
+        "example": "باب شرقي في نهاية الطريق المستقيم",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Bab Sharqi",
+            "titleAr": "ويكيبيديا: باب شرقي",
+            "url": "https://en.wikipedia.org/wiki/Bab_Sharqi"
+          },
+          {
+            "title": "Love Damascus: Bab Sharqi",
+            "titleAr": "أحب دمشق: باب شرقي",
+            "url": "https://www.lovedamascus.com/ar/what-to-see/tourist-attractions/bab-touma"
+          }
+        ]
       },
       {
         "id": "famous.souk_bzourieh",
         "text": "سوق البزورية",
         "english": "Souk al-Bzourieh",
         "standard": "سوق البزورية",
-        "noteAr": "سوق البزورية في دمشق القديمة، سوق البهارات والحلويات جنب الجامع الأموي",
-        "note": "Souk al-Bzourieh in old Damascus is the spice and sweets market by the Umayyad Mosque",
-        "example": "ريحة البهارات تملأ سوق البزورية"
+        "noteAr": "سوق البزورية في دمشق القديمة جنوب الجامع الأموي، سوق للتوابل والعطارة والحلويات",
+        "note": "Souk al-Bzourieh in Old Damascus lies south of the Umayyad Mosque and sells spices, herbal goods and sweets",
+        "example": "ريحة البهارات تملأ سوق البزورية",
+        "noteSources": [
+          {
+            "title": "Wikipedia (Arabic): Al-Bzourieh",
+            "titleAr": "ويكيبيديا: البزورية",
+            "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B2%D9%88%D8%B1%D9%8A%D8%A9"
+          },
+          {
+            "title": "Al Jazeera: Souk al-Bzourieh in Damascus",
+            "titleAr": "الجزيرة: سوق البزورية في دمشق",
+            "url": "https://www.aljazeera.net/culture/2025/6/22/%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%a8%d8%b2%d9%88%d8%b1%d9%8a%d8%a9-%d9%81%d9%8a-%d8%af%d9%85%d8%b4%d9%82-%d8%ad%d9%8a%d9%86-%d9%8a%d8%b9%d8%b7%d8%b1-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae"
+          }
+        ]
       },
       {
         "id": "famous.hamra_damascus",
         "text": "شارع الحمراء",
         "english": "Al-Hamra Street (Damascus)",
         "standard": "شارع الحمراء",
-        "noteAr": "شارع الحمراء، من أشهر شوارع دمشق التجارية في وسط المدينة",
-        "note": "Al-Hamra Street is among Damascus's best-known shopping streets downtown",
+        "noteAr": "شارع الحمراء شارع تجاري في منطقة الصالحية بدمشق",
+        "note": "Al-Hamra Street is a shopping street in the Salhiyya area of Damascus",
         "example": "الحمراء زحمة بالليل"
       }
     ],
