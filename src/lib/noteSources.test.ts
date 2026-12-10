@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the seventy-nine scoped context notes at two sources each', () => {
+  it('keeps the ninety scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], 
@@ -22,6 +22,9 @@ describe('note source metadata', () => {
       ['dmt', 'famous.gibna_domyati'], ['dmt', 'famous.damietta_port'], ['dmt', 'famous.ezbet_el_borg'], ['dmt', 'famous.masjid_al_bahr'],
       ['dmt', 'famous.damietta_furniture_city'], ['dmt', 'famous.kafr_el_bateekh'], ['dmt', 'famous.faraskur'], ['dmt', 'famous.kafr_saad'],
       ['dmt', 'famous.mit_abu_ghaleb'],
+      ['kfs', 'famous.el_balti'], ['kfs', 'famous.el_borollos'], ['kfs', 'famous.el_roz_el_me3ammar'], ['kfs', 'famous.sidi_ibrahim_desouki'],
+      ['kfs', 'famous.baltim'], ['kfs', 'famous.fuwa'], ['kfs', 'famous.sakha'], ['kfs', 'famous.desouk'],
+      ['kfs', 'famous.tell_el_farain'], ['kfs', 'famous.burg_el_burullus'], ['kfs', 'famous.sidi_salem'],
       ['sai', 'famous.luxor'],
       ['psu', 'famous.kunafa_nabulsiyye'], ['psu', 'famous.musakhan'],
       ['psr', 'famous.maqluba'], ['psr', 'famous.khubz_taboon'], ['psr', 'famous.al_khalil'], ['psr', 'famous.bethlehem'], ['bag', 'famous.chai'], ['shm', 'famous.jubbah'],
