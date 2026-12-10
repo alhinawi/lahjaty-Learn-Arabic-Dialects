@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the ninety scoped context notes at two sources each', () => {
+  it('keeps the ninety-nine scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], 
@@ -25,7 +25,10 @@ describe('note source metadata', () => {
       ['kfs', 'famous.el_balti'], ['kfs', 'famous.el_borollos'], ['kfs', 'famous.el_roz_el_me3ammar'], ['kfs', 'famous.sidi_ibrahim_desouki'],
       ['kfs', 'famous.baltim'], ['kfs', 'famous.fuwa'], ['kfs', 'famous.sakha'], ['kfs', 'famous.desouk'],
       ['kfs', 'famous.tell_el_farain'], ['kfs', 'famous.burg_el_burullus'], ['kfs', 'famous.sidi_salem'],
+      ['sai', 'famous.el_3omda'],
       ['sai', 'famous.luxor'],
+      ['sai', 'famous.aswan'], ['sai', 'famous.dendera'], ['sai', 'famous.qena'], ['sai', 'famous.esna'],
+      ['sai', 'famous.armant'], ['sai', 'famous.nag_hammadi'], ['sai', 'famous.edfu'], ['sai', 'famous.asyut'],
       ['psu', 'famous.kunafa_nabulsiyye'], ['psu', 'famous.musakhan'],
       ['psr', 'famous.maqluba'], ['psr', 'famous.khubz_taboon'], ['psr', 'famous.al_khalil'], ['psr', 'famous.bethlehem'], ['bag', 'famous.chai'], ['shm', 'famous.jubbah'],
       ['kuw', 'famous.chetheh'], ['kuw', 'famous.abraj_al_kuwait'], ['kuw', 'famous.failaka'], ['kuw', 'famous.kuwait_grand_mosque'], ['kuw', 'famous.jahra'],

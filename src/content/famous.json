@@ -2968,9 +2968,21 @@
         "text": "العمدة",
         "english": "the village mayor (Omda)",
         "standard": "عمدة القرية",
-        "noteAr": "أكبر شخصية في القرية في الصعيد، بيفضّ المشاكل ويقود المناسبات",
-        "note": "The Omda is the most powerful figure in a Sa'idi village, famous from countless Egyptian films and series set in Upper Egypt",
-        "example": "العمدة دعا أهل القرية كلهم على العزومة"
+        "noteAr": "العمدة رئيس القرية المصرية، ومنصب قديم بقى من سنة 1994 بالتعيين من وزارة الداخلية",
+        "note": "The omda heads the Egyptian village; since 1994 the post has been filled by appointment through the Interior Ministry",
+        "example": "العمدة دعا أهل القرية كلهم على العزومة",
+        "noteSources": [
+          {
+            "title": "Raseef22: the role of the Egyptian omda",
+            "titleAr": "رصيف22: أدوار العمدة المصري",
+            "url": "https://raseef22.net/article/120884-%D8%A3%D8%AF%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%8F%D9%85%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A8%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%AF-%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9"
+          },
+          {
+            "title": "Egyptke: the omda and the village notables",
+            "titleAr": "مصر كده: العمدة والمشايخ وذاكرة الريف",
+            "url": "https://www.egyptke.com/129288"
+          }
+        ]
       },
       {
         "id": "famous.luxor",
@@ -2998,72 +3010,168 @@
         "text": "أسوان",
         "english": "Aswan",
         "standard": "أسوان",
-        "noteAr": "أقصى جنوب مصر، بلد النوبة والسد العالي وجزيرة فيلة",
-        "note": "Aswan at Egypt's far south is the land of Nubia, the High Dam and Philae island",
-        "example": "الشتاء في أسوان دفا وجمال"
+        "noteAr": "أسوان أقصى جنوب مصر وبوابة النوبة، وفيها السد العالي ومعبد فيلة ضمن آثار النوبة المسجلة في اليونسكو",
+        "note": "Aswan at Egypt's far south is the gateway to Nubia, with the High Dam and the temple of Philae among the UNESCO-listed Nubian monuments",
+        "example": "الشتاء في أسوان دفا وجمال",
+        "noteSources": [
+          {
+            "title": "UNESCO: Nubian Monuments from Abu Simbel to Philae",
+            "titleAr": "اليونسكو: آثار النوبة من أبو سمبل حتى فيلة",
+            "url": "https://whc.unesco.org/en/list/88/"
+          },
+          {
+            "title": "Egyptian Ministry of Tourism and Antiquities: Philae",
+            "titleAr": "وزارة السياحة والآثار: فيلة",
+            "url": "https://egymonuments.gov.eg/ar/archaeological-sites/philae/"
+          }
+        ]
       },
       {
         "id": "famous.dendera",
         "text": "معبد دندرة",
         "english": "Dendera temple",
         "standard": "معبد دندرة",
-        "noteAr": "معبد دندرة في قنا، من أحسن المعابد المصرية حفظاً، وفيه زودياك دندرة الشهير",
-        "note": "Dendera temple in Qena is one of Egypt's best-preserved temples, home of the famous Dendera zodiac",
-        "example": "سقف دندرة مليان نجوم الفراعنة"
+        "noteAr": "معبد دندرة في قنا من أكمل المعابد المصرية، وسقفه المشهور بزودياك دندرة، والزودياك نفسه في متحف اللوفر",
+        "note": "Dendera's temple in Qena is among Egypt's most complete, and the zodiac ceiling it is famous for is now in the Louvre",
+        "example": "سقف دندرة مليان نجوم الفراعنة",
+        "noteSources": [
+          {
+            "title": "Louvre collections: the Dendera zodiac",
+            "titleAr": "متحف اللوفر: برج دندرة",
+            "url": "https://collections.louvre.fr/en/ark:/53355/cl010028871"
+          },
+          {
+            "title": "Wikipedia (Arabic): the Dendera zodiac",
+            "titleAr": "ويكيبيديا: برج دندرة",
+            "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AC_%D8%AF%D9%86%D8%AF%D8%B1%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.qena",
         "text": "قنا",
         "english": "Qena",
         "standard": "قنا",
-        "noteAr": "قنا، مدينة الصعيد على النيل، بلد القصب والسكر ومعبد دندرة جنبها",
-        "note": "Qena is an Upper Egyptian Nile city, land of sugarcane, with Dendera temple beside it",
-        "example": "قصب قنا أحلى قصب"
+        "noteAr": "قنا فيها نحو ثلث إنتاج مصر من السكر، ومصانعها في نجع حمادي ودشنا وقوص",
+        "note": "Qena grows about a third of Egypt's sugar, milled at Nag Hammadi, Dishna and Qous",
+        "example": "قصب قنا أحلى قصب",
+        "noteSources": [
+          {
+            "title": "Youm7: Qena's sugar factories and 120,000 feddans of cane",
+            "titleAr": "اليوم السابع: مصانع سكر قنا و120 ألف فدان قصب",
+            "url": "https://www.youm7.com/story/2026/1/19/%D9%82%D9%86%D8%A7-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1-%D9%85%D8%B5%D8%A7%D9%86%D8%B9-%D8%A7%D9%84%D8%B3%D9%83%D8%B1-%D8%AC%D8%A7%D9%87%D8%B2%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D8%B5%D9%88%D9%84/7273662"
+          },
+          {
+            "title": "Youm7: the cane season opens at the Nag Hammadi sugar mill",
+            "titleAr": "اليوم السابع: انطلاق موسم القصب بمصنع سكر نجع حمادي",
+            "url": "https://www.youm7.com/story/2026/2/10/%D9%8A%D8%A7-%D8%A3%D8%A8%D9%88-%D8%A7%D9%84%D9%84%D8%A8%D8%A7%D9%8A%D8%B4-%D9%8A%D8%A7-%D9%82%D8%B5%D8%A8-%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D9%82%D9%86%D8%A7-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%88%D8%B3%D9%85/7300333"
+          }
+        ]
       },
       {
         "id": "famous.esna",
         "text": "إسنا",
         "english": "Esna",
         "standard": "إسنا",
-        "noteAr": "إسنا، مدينة القناطر ومعبد خنوم، جنوب الأقصر",
-        "note": "Esna, south of Luxor, is the town of the barrage and the Khnum temple",
-        "example": "معبد إسنا ألوانه لسه موجودة"
+        "noteAr": "إسنا على 55 كيلومترًا جنوب الأقصر، وفيها قناطر إسنا على النيل ومعبد خنوم",
+        "note": "Esna, 55 km south of Luxor, has the Esna barrage across the Nile and the temple of Khnum",
+        "example": "معبد إسنا ألوانه لسه موجودة",
+        "noteSources": [
+          {
+            "title": "Youm7: the Esna barrage, 119 years of irrigation and navigation",
+            "titleAr": "اليوم السابع: قناطر إسنا 119 سنة في خدمة الري والملاحة",
+            "url": "https://www.youm7.com/story/2023/5/23/%D9%82%D9%86%D8%A7%D8%B7%D8%B1-%D8%A5%D8%B3%D9%86%D8%A7-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%83%D8%A8%D9%8A%D8%B1-%D9%81%D9%89-%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D9%89-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85-%D9%81%D9%89/6188178"
+          },
+          {
+            "title": "Wikipedia (Arabic): the temple of Khnum at Esna",
+            "titleAr": "ويكيبيديا: معبد خنوم",
+            "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AE%D9%86%D9%88%D9%85"
+          }
+        ]
       },
       {
         "id": "famous.armant",
         "text": "أرمنت",
         "english": "Armant",
         "standard": "أرمنت",
-        "noteAr": "أرمنت، من أقدم مدن الصعيد، جنوب الأقصر على الضفة الغربية",
-        "note": "Armant is among Upper Egypt's oldest towns, south of Luxor on the west bank",
-        "example": "أرمنت مدينة عريقة من زمن الفراعنة"
+        "noteAr": "أرمنت على الضفة الغربية للنيل على نحو 20 كيلومترًا جنوب الأقصر، وهي هرمونثيس عند اليونان",
+        "note": "Armant, about 20 km south of Luxor on the west bank of the Nile, is the Hermonthis of the Greeks",
+        "example": "أرمنت مدينة عريقة من زمن الفراعنة",
+        "noteSources": [
+          {
+            "title": "Edgepedia: Armant",
+            "titleAr": "إيدجبيديا: أرمنت",
+            "url": "https://www.edgepedia.org/ar/armant"
+          },
+          {
+            "title": "Princeton Encyclopedia of Classical Sites: Hermonthis (Armant)",
+            "titleAr": "موسوعة برينستون للمواقع الكلاسيكية: هرمونثيس (أرمنت)",
+            "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0006%3Aentry%3Dhermonthis"
+          }
+        ]
       },
       {
         "id": "famous.nag_hammadi",
         "text": "نجع حمادي",
         "english": "Nag Hammadi",
         "standard": "نجع حمادي",
-        "noteAr": "نجع حمادي، مدينة على النيل في قنا، مشهورة بمصنع الألومنيوم وبالمخطوطات القديمة",
-        "note": "Nag Hammadi in Qena is a Nile town known for its aluminum plant and the ancient library found there",
-        "example": "نجع حمادي قريبة من دندرة"
+        "noteAr": "نجع حمادي في قنا فيها مجمع الألومنيوم، وفيها اكتُشفت مخطوطات نجع حمادي سنة 1940",
+        "note": "Nag Hammadi in Qena has the aluminium complex, and it was there that the Nag Hammadi manuscripts were found in 1940",
+        "example": "نجع حمادي قريبة من دندرة",
+        "noteSources": [
+          {
+            "title": "Wikipedia (Arabic): Nag Hammadi",
+            "titleAr": "ويكيبيديا: نجع حمادي",
+            "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%AC%D8%B9_%D8%AD%D9%85%D8%A7%D8%AF%D9%89"
+          },
+          {
+            "title": "Wikipedia (Arabic): Egyptalum",
+            "titleAr": "ويكيبيديا: مصر للألومنيوم",
+            "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1_%D9%84%D9%84%D8%A3%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85"
+          }
+        ]
       },
       {
         "id": "famous.edfu",
         "text": "أدفو",
         "english": "Edfu",
         "standard": "أدفو",
-        "noteAr": "أدفو، مدينة بين الأقصر وأسوان، فيها معبد حورس، أحسن معبد باقي في مصر",
-        "note": "Edfu, between Luxor and Aswan, has the Temple of Horus, the best-preserved temple in Egypt",
-        "example": "معبد أدفو كامل من سقفه لأرضه"
+        "noteAr": "معبد حورس في إدفو، اللي بدأ بناؤه سنة 237 ق.م في عهد بطلميوس الثالث، من أكمل المعابد المصرية",
+        "note": "The temple of Horus at Edfu, begun in 237 BC under Ptolemy III, is among the most complete Egyptian temples",
+        "example": "معبد أدفو كامل من سقفه لأرضه",
+        "noteSources": [
+          {
+            "title": "Discover Egyptian Antiquities: the temple of Edfu",
+            "titleAr": "إكتشف الآثار المصرية: معبد إدفو",
+            "url": "https://egymonuments.gov.eg/ar/monuments/temple-of-edfu/"
+          },
+          {
+            "title": "Egyptian Ministry of Tourism and Antiquities: the temple of Edfu",
+            "titleAr": "وزارة السياحة والآثار: معبد إدفو",
+            "url": "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%85%D8%B9%D8%A8%D8%AF-%D8%A5%D8%AF%D9%81%D9%88/"
+          }
+        ]
       },
       {
         "id": "famous.asyut",
         "text": "أسيوط",
         "english": "Asyut",
         "standard": "أسيوط",
-        "noteAr": "أسيوط، عاصمة الصعيد، فيها جامعة مشهورة ودير المحرق",
-        "note": "Asyut, the capital of Upper Egypt, has a famous university and the Muharraq Monastery",
-        "example": "أسيوط أكبر مدينة في الصعيد"
+        "noteAr": "أسيوط العاصمة التجارية للصعيد، وفيها أول جامعة إقليمية في مصر",
+        "note": "Asyut is the commercial capital of Upper Egypt, and home to Egypt's first regional university",
+        "example": "أسيوط أكبر مدينة في الصعيد",
+        "noteSources": [
+          {
+            "title": "Egypt State Information Service: Asyut Governorate",
+            "titleAr": "الهيئة العامة للاستعلامات: محافظة أسيوط",
+            "url": "https://www.sis.gov.eg/Story/238477/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A3%D8%B3%D9%8A%D9%88%D8%B7?lang=ar"
+          },
+          {
+            "title": "Wikipedia (Arabic): Asyut",
+            "titleAr": "ويكيبيديا: أسيوط",
+            "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%8A%D9%88%D8%B7"
+          }
+        ]
       }
     ],
     "sin": [
