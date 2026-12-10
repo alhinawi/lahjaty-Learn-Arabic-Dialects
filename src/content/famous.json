@@ -3279,99 +3279,231 @@
         "text": "عيون موسى",
         "english": "The Springs of Moses",
         "standard": "عيون موسى في جنوب سيناء",
-        "noteAr": "الينابيع الشهيرة على خليج السويس، مزار أهل سيناء وضيوفها من زمان",
-        "note": "The famous springs on the Gulf of Suez, a long-time Sinai landmark",
-        "example": "في الطريق للطور لازم نقف عند عيون موسى."
+        "noteAr": "عيون موسى على خليج السويس واحة نخيل وعيون، والرواية تحكي أنها كانت اثنتي عشرة عينًا، وتقع قريبًا من رأس سدر",
+        "note": "Oyun Musa on the Gulf of Suez is a palm oasis of springs, counted at twelve in the tradition, near Ras Sedr",
+        "example": "في الطريق للطور لازم نقف عند عيون موسى.",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: Oyun Musa, a green oasis in the desert",
+            "titleAr": "الأهرام: عيون موسى واحة غناء وسط الصحراء",
+            "url": "https://gate.ahram.org.eg/daily/News/204572/1155/909521/%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%B5%D9%88%D8%B1/%D8%B9%D9%8A%D9%88%D9%86-%D9%85%D9%88%D8%B3%D9%89-%D9%88%D8%A7%D8%AD%D8%A9-%D8%BA%D9%86%D8%A7%D8%A1-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1.aspx"
+          },
+          {
+            "title": "Cairo24: Oyun Musa, twelve wells near Ras Sedr",
+            "titleAr": "القاهرة 24: عيون موسى تفجرت بها 12 بئرًا",
+            "url": "https://www.cairo24.com/2388244"
+          }
+        ]
       },
       {
         "id": "famous.st_catherine",
         "text": "دير سانت كاترين",
         "english": "St. Catherine's Monastery",
         "standard": "دير سانت كاترين",
-        "noteAr": "من أقدم أديرة العالم الشغالة، عند جبل موسى في جنوب سيناء",
-        "note": "St. Catherine's Monastery at the foot of Mount Sinai is one of the oldest working monasteries in the world",
-        "example": "السياح بييجوا من كل حتة يزوروا سانت كاترين"
+        "noteAr": "دير سانت كاترين عند سفح جبل موسى، من أقدم الأديرة اللي لسه شغالة في العالم، ومنطقة مسجلة في اليونسكو",
+        "note": "St Catherine's Monastery at the foot of Mount Sinai is one of the oldest monasteries still in use, and a UNESCO World Heritage site",
+        "example": "السياح بييجوا من كل حتة يزوروا سانت كاترين",
+        "noteSources": [
+          {
+            "title": "UNESCO: Saint Catherine Area",
+            "titleAr": "اليونسكو: منطقة سانت كاترين",
+            "url": "https://whc.unesco.org/en/list/954/"
+          },
+          {
+            "title": "Discover Egyptian Antiquities: St Catherine's Monastery and its surroundings",
+            "titleAr": "إكتشف الآثار المصرية: دير سانت كاترين والمنطقة المحيطة",
+            "url": "https://egymonuments.gov.eg/ar/world-heritage/saint-catherine-s-monastery-and-its-surrounding-area/"
+          }
+        ]
       },
       {
         "id": "famous.dahab",
         "text": "دهب",
         "english": "Dahab",
         "standard": "دهب",
-        "noteAr": "مدينة الغوص والهدوء على خليج العقبة في جنوب سيناء، أشهرها البلو هول",
-        "note": "Dahab on the Gulf of Aqaba is Sinai's laid-back diving town, home to the famous Blue Hole",
-        "example": "دهب أحلى مكان للغطس في سيناء"
+        "noteAr": "دهب على خليج العقبة مدينة غوص هادئة، وشمالها بكيلومترات قليلة البلو هول، حفرة في الشعاب بعمق نحو 130 مترًا",
+        "note": "Dahab on the Gulf of Aqaba is a laid-back diving town; a few kilometres north lies the Blue Hole, a reef hole about 130 m deep",
+        "example": "دهب أحلى مكان للغطس في سيناء",
+        "noteSources": [
+          {
+            "title": "Egyptian diving chamber: Dahab dive sites",
+            "titleAr": "غرفة سياحة الغوص: مواقع الغوص في دهب",
+            "url": "https://www.cdws.travel/ar/divesites/dahab"
+          },
+          {
+            "title": "Wikipedia (Arabic): the Blue Hole of the Red Sea",
+            "titleAr": "ويكيبيديا: الثقب الأزرق (البحر الأحمر)",
+            "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%82%D8%A8_%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82_(%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1)"
+          }
+        ]
       },
       {
         "id": "famous.sharm_el_sheikh",
         "text": "شرم الشيخ",
         "english": "Sharm el-Sheikh",
         "standard": "شرم الشيخ",
-        "noteAr": "مدينة الغوص العالمية في أقصى جنوب سيناء، شعابها المرجانية من الأجمل في العالم",
-        "note": "Sharm el-Sheikh at the tip of South Sinai is a world diving capital with some of the finest coral reefs",
-        "example": "شرم الشيخ فيها خليج نعمة ومحمية راس محمد"
+        "noteAr": "شرم الشيخ عند ملتقى خليجي العقبة والسويس، وأكبر مدن جنوب سيناء، وشعاب راس محمد على نحو 12 كيلومترًا منها",
+        "note": "Sharm el-Sheikh, where the gulfs of Aqaba and Suez meet, is South Sinai's largest city, with the reefs of Ras Mohammed about 12 km away",
+        "example": "شرم الشيخ فيها خليج نعمة ومحمية راس محمد",
+        "noteSources": [
+          {
+            "title": "Wikipedia (Arabic): Sharm el-Sheikh",
+            "titleAr": "ويكيبيديا: شرم الشيخ",
+            "url": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B1%D9%85_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE"
+          },
+          {
+            "title": "Al-Ahram: Ras Mohammed, 12 km from Sharm el-Sheikh",
+            "titleAr": "بوابة الأهرام: رأس محمد على 12 كم من شرم الشيخ",
+            "url": "https://gate.ahram.org.eg/News/5294172.aspx"
+          }
+        ]
       },
       {
         "id": "famous.taba",
         "text": "طابا",
         "english": "Taba",
         "standard": "طابا",
-        "noteAr": "طابا على خليج العقبة، جنب جزيرة فرعون وقلعتها، ومنها تشوف أربع دول",
-        "note": "Taba on the Gulf of Aqaba faces Pharaoh's Island, and four countries are visible from its shore",
-        "example": "من طابا تشوف مصر والسعودية والأردن وفلسطين"
+        "noteAr": "طابا على خليج العقبة، وقبالها جزيرة فرعون على 8 كيلومترات وفيها قلعة صلاح الدين، ومن هناك تشرف على حدود أربع دول",
+        "note": "Taba on the Gulf of Aqaba faces Pharaoh's Island 8 km offshore, with Saladin's castle; from there the borders of four countries are in view",
+        "example": "من طابا تشوف مصر والسعودية والأردن وفلسطين",
+        "noteSources": [
+          {
+            "title": "Wikipedia (Arabic): Pharaoh's Island",
+            "titleAr": "ويكيبيديا: جزيرة فرعون",
+            "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%81%D8%B1%D8%B9%D9%88%D9%86"
+          },
+          {
+            "title": "Ahl Masr: Saladin's castle at Taba, a fortress on the borders of four states",
+            "titleAr": "أهل مصر: قلعة صلاح الدين بطابا على حدود 4 دول",
+            "url": "https://ahlmasrnews.com/624607/%D9%82%D9%84%D8%B9%D8%A9-%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D8%A8%D8%B7%D8%A7%D8%A8%D8%A7-%D8%AD%D8%B5%D9%86-%D9%85%D9%86%D9%8A%D8%B9-%D8%B9%D9%84-%D8%AD%D8%AF%D9%88%D8%AF-4-%D8%AF%D9%88%D9%84-%D8%B5%D9%88%D8%B1"
+          }
+        ]
       },
       {
         "id": "famous.ras_mohammed",
         "text": "راس محمد",
         "english": "Ras Mohammed",
         "standard": "محمية راس محمد",
-        "noteAr": "محمية راس محمد عند ملتقى خليجي العقبة والسويس، من أجمل مواقع الغطس في العالم",
-        "note": "Ras Mohammed, where the gulfs of Aqaba and Suez meet, is among the world's finest dive sites",
-        "example": "الشعاب في راس محمد ألوانها خيال"
+        "noteAr": "راس محمد عند التقاء خليجي السويس والعقبة، أول محمية طبيعية تُعلن في مصر، سنة 1983",
+        "note": "Ras Mohammed, where the gulfs of Suez and Aqaba meet, was the first national park declared in Egypt, in 1983",
+        "example": "الشعاب في راس محمد ألوانها خيال",
+        "noteSources": [
+          {
+            "title": "Egyptian Environmental Affairs Agency: protected areas, Ras Mohammed",
+            "titleAr": "جهاز شئون البيئة: محمية رأس محمد",
+            "url": "https://www.eeaa.gov.eg/Topics/85/36/65/Details"
+          },
+          {
+            "title": "IUCN Green List: Ras Mohammed National Park",
+            "titleAr": "قائمة IUCN الخضراء: محمية رأس محمد",
+            "url": "https://iucngreenlist.org/sites/ras-mohammed-national-park/"
+          }
+        ]
       },
       {
         "id": "famous.nuweiba",
         "text": "نويبع",
         "english": "Nuweiba",
         "standard": "نويبع",
-        "noteAr": "نويبع، خليج هادئ على خليج العقبة بين دهب وطابا",
-        "note": "Nuweiba is a quiet bay on the Gulf of Aqaba between Dahab and Taba",
-        "example": "نويبع هدوء وبحر صافي"
+        "noteAr": "نويبع خليج هادئ على خليج العقبة بين دهب وطابا، وفيها ميناء نويبع البحري",
+        "note": "Nuweiba is a quiet bay on the Gulf of Aqaba between Dahab and Taba, with the Nuweiba sea port",
+        "example": "نويبع هدوء وبحر صافي",
+        "noteSources": [
+          {
+            "title": "Egypt Maritime Transport Sector: Nuweiba port",
+            "titleAr": "قطاع النقل البحري: ميناء نويبع",
+            "url": "https://www.mts.gov.eg/ar/port/%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D9%86%D9%88%D9%8A%D8%A8%D8%B9/"
+          },
+          {
+            "title": "Wikipedia (Arabic): Nuweiba port",
+            "titleAr": "ويكيبيديا: ميناء نويبع",
+            "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D9%86%D8%A7%D8%A1_%D9%86%D9%88%D9%8A%D8%A8%D8%B9"
+          }
+        ]
       },
       {
         "id": "famous.el_tor",
         "text": "الطور",
         "english": "El-Tor",
         "standard": "الطور",
-        "noteAr": "طور سيناء، عاصمة محافظة جنوب سيناء على خليج السويس",
-        "note": "El-Tor is the capital of South Sinai on the Gulf of Suez",
-        "example": "الطور بلد هادية على البحر"
+        "noteAr": "الطور، أو طور سيناء، عاصمة محافظة جنوب سيناء على خليج السويس",
+        "note": "El-Tor, or Tor Sinai, is the capital of South Sinai Governorate on the Gulf of Suez",
+        "example": "الطور بلد هادية على البحر",
+        "noteSources": [
+          {
+            "title": "South Sinai Governorate portal: about the governorate",
+            "titleAr": "البوابة الإلكترونية لمحافظة جنوب سيناء",
+            "url": "https://www.southsinai.gov.eg/StaticContent/TabContent?ParentId=5"
+          },
+          {
+            "title": "Wikipedia (Arabic): El-Tor",
+            "titleAr": "ويكيبيديا: الطور (مصر)",
+            "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B7%D9%88%D8%B1_(%D9%85%D8%B5%D8%B1)"
+          }
+        ]
       },
       {
         "id": "famous.ras_sedr",
         "text": "رأس سدر",
         "english": "Ras Sedr",
         "standard": "رأس سدر",
-        "noteAr": "رأس سدر، مصيف هادئ على خليج السويس، أقرب شواطئ سيناء للقاهرة",
-        "note": "Ras Sedr is a quiet resort on the Gulf of Suez, Sinai's nearest beaches to Cairo",
-        "example": "رأس سدر ساعتين من القاهرة"
+        "noteAr": "راس سدر أول مدن جنوب سيناء جاي من القاهرة، ومصيف على خليج السويس",
+        "note": "Ras Sedr is the first South Sinai town on the road from Cairo, a beach resort on the Gulf of Suez",
+        "example": "رأس سدر ساعتين من القاهرة",
+        "noteSources": [
+          {
+            "title": "Cairo24: Ras Sedr, the first town of South Sinai",
+            "titleAr": "القاهرة 24: رأس سدر أول مدن جنوب سيناء",
+            "url": "https://www.cairo24.com/1963810"
+          },
+          {
+            "title": "Youm7: the beaches of Ras Sedr on the Gulf of Suez",
+            "titleAr": "اليوم السابع: شواطئ رأس سدر على خليج السويس",
+            "url": "https://www.youm7.com/story/2024/7/2/%D8%B1%D8%A3%D8%B3-%D8%B3%D8%AF%D8%B1-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D8%AD%D8%B1-%D9%88%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%AE%D8%A7%D8%A1-%D8%B9%D9%84%D9%89-%D8%B4%D9%88%D8%A7%D8%B7%D8%A6-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1/6624038"
+          }
+        ]
       },
       {
         "id": "famous.wadi_feiran",
         "text": "وادي فيران",
         "english": "Wadi Feiran",
         "standard": "وادي فيران",
-        "noteAr": "وادي فيران، أكبر وديان جنوب سيناء، فيه نخيل وأديرة قديمة",
-        "note": "Wadi Feiran is the largest valley in South Sinai, with palm groves and old monasteries",
-        "example": "وادي فيران على طريق سانت كاترين"
+        "noteAr": "وادي فيران أكبر وأوسع وديان جنوب سيناء، بيبدأ من جبال حوالين دير سانت كاترين وينزل ناحية الساحل، وفيه نخيل",
+        "note": "Wadi Feiran is the largest and widest wadi of southern Sinai, running down from the mountains around St Catherine's to the coast, with palm groves",
+        "example": "وادي فيران على طريق سانت كاترين",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Wadi Feiran",
+            "titleAr": "ويكيبيديا: وادي فيران",
+            "url": "https://en.wikipedia.org/wiki/Wadi_Feiran"
+          },
+          {
+            "title": "Egyptians Abroad: Wadi Feiran, palms and travellers",
+            "titleAr": "المصريين بالخارج: وادي فيران نبع الخير",
+            "url": "https://www.egyptiansabroad.news/9107"
+          }
+        ]
       },
       {
         "id": "famous.hamam_pharaoh",
         "text": "حمام فرعون",
         "english": "Pharaoh's Bath (Sinai)",
         "standard": "حمام فرعون",
-        "noteAr": "حمام فرعون، عين ماء كبريتية سخنة على خليج السويس في جنوب سيناء",
-        "note": "Pharaoh's Bath is a hot sulfur spring on the Gulf of Suez in South Sinai",
-        "example": "حمام فرعون ميته سخنة طول السنة"
+        "noteAr": "حمام فرعون عين مياه كبريتية سخنة على خليج السويس عند أبو زنيمة، ومعروفة بالاستشفاء",
+        "note": "Pharaoh's Bath is a hot sulfur spring on the Gulf of Suez at Abu Zenima, long used for therapeutic bathing",
+        "example": "حمام فرعون ميته سخنة طول السنة",
+        "noteSources": [
+          {
+            "title": "Egypt State Information Service: the Pharaoh Bath, Sinai",
+            "titleAr": "الهيئة العامة للاستعلامات: حمام فرعون بسيناء",
+            "url": "https://beta.sis.gov.eg/en/egypt/tourism/theraupateic-tourism/the-pharaoh-bath-sinai/"
+          },
+          {
+            "title": "Cairo24: Pharaoh's Bath, the sulfur spring of South Sinai",
+            "titleAr": "القاهرة 24: حمام فرعون أشهر العيون الكبريتية",
+            "url": "https://www.cairo24.com/2389364"
+          }
+        ]
       }
     ],
     "dam": [
