@@ -2545,27 +2545,63 @@
         "text": "البلطي",
         "english": "Tilapia",
         "standard": "سمك البلطي",
-        "noteAr": "كفر الشيخ بلد السمك، والبلطي ملك السفرة",
-        "note": "Kafr El Sheikh is fish country, and tilapia rules the table",
-        "example": "النهاردة الغدا بلطي مشوي"
+        "noteAr": "كفر الشيخ أكبر محافظة في مصر إنتاجًا للأسماك، ومزارعها تتصدر البلطي",
+        "note": "Kafr El-Sheikh is Egypt's largest fish-producing governorate, and its farms lead in tilapia",
+        "example": "النهاردة الغدا بلطي مشوي",
+        "noteSources": [
+          {
+            "title": "Egyin: Egypt exports 67% of Africa's fish, Kafr El-Sheikh the largest producer",
+            "titleAr": "إيجي إن: كفر الشيخ أكبر منتج للأسماك",
+            "url": "https://www.egyin.com/article/109740/%D9%85%D8%B5%D8%B1-%D9%85%D8%B5%D8%AF%D8%B1-67-%D9%85%D9%86-%D8%A3%D8%B3%D9%85%D8%A7%D9%83-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7%D8%8C-%D9%88%D9%83%D9%81%D8%B1"
+          },
+          {
+            "title": "El-Watan: Kafr El-Sheikh fish farms lead in mullet, catfish and tilapia",
+            "titleAr": "الوطن: مزارع كفر الشيخ تتصدر إنتاج البوري والقراميط والبلطي",
+            "url": "https://www.elwatannews.com/news/details/5955901"
+          }
+        ]
       },
       {
         "id": "famous.el_borollos",
         "text": "بحيرة البرلس",
         "english": "Lake Burullus",
         "standard": "بحيرة البرلس",
-        "noteAr": "أشهر معالم كفر الشيخ ومصدر رزق الصيّادين",
-        "note": "Kafr El Sheikh's best-known landmark and the fishermen's living",
-        "example": "أبويا بيصطاد في البرلس من زمان"
+        "noteAr": "بحيرة البرلس ثاني أكبر بحيرات مصر الطبيعية، ومحمية رطبة يعيش منها صيادو كفر الشيخ",
+        "note": "Lake Burullus is Egypt's second-largest natural lake, a protected wetland the governorate's fishermen live from",
+        "example": "أبويا بيصطاد في البرلس من زمان",
+        "noteSources": [
+          {
+            "title": "El-Watan: the Burullus nature reserve, second-largest natural lake in Egypt",
+            "titleAr": "الوطن: محمية البرلس ثاني أكبر البحيرات الطبيعية",
+            "url": "https://www.elwatannews.com/news/details/8376971"
+          },
+          {
+            "title": "Al-Masry Al-Youm: Burullus, 28 islands and half of Egypt's fish catch",
+            "titleAr": "المصري اليوم: بحيرة البرلس محمية طبيعية تضم 28 جزيرة",
+            "url": "https://www.almasryalyoum.com/news/details/3208928"
+          }
+        ]
       },
       {
         "id": "famous.el_roz_el_me3ammar",
         "text": "الرز المعمّر",
         "english": "Baked rice",
         "standard": "الأرز المعمّر",
-        "noteAr": "أكلة ريفية بالرز واللبن في الفرن، وكفر الشيخ من أشهر بلاد الرز",
-        "note": "A country dish of rice and milk baked in the oven; Kafr El Sheikh is rice country",
-        "example": "أمّي عاملة رز معمّر النهاردة"
+        "noteAr": "أكلة ريفية بالرز واللبن في الفرن، وكفر الشيخ أكبر محافظات مصر زراعة للأرز",
+        "note": "A country dish of rice and milk baked in the oven; Kafr El-Sheikh grows more rice than any other governorate",
+        "example": "أمّي عاملة رز معمّر النهاردة",
+        "noteSources": [
+          {
+            "title": "Baladna El-Youm: Kafr El-Sheikh, Egypt's largest rice-growing governorate",
+            "titleAr": "بلدنا اليوم: كفر الشيخ أكبر محافظات مصر إنتاجًا للأرز",
+            "url": "https://baladnaelyoum.com/news/1085846"
+          },
+          {
+            "title": "Sada El-Balad: Kafr El-Sheikh plants the most rice in Egypt",
+            "titleAr": "صدى البلد: كفر الشيخ أكثر المحافظات زراعة للأرز",
+            "url": "https://www.elbalad.news/6389996"
+          }
+        ]
       },
       {
         "id": "famous.el_markeb",
@@ -2619,52 +2655,114 @@
       {
         "id": "famous.sidi_ibrahim_desouki",
         "text": "سيدي إبراهيم الدسوقي",
-        "english": "Sidi Ibrahim El-Desouki, the famous saint of Desouk in Kafr El-Sheikh",
-        "standard": "سيدي إبراهيم الدسوقي"
+        "english": "Sidi Ibrahim El-Desouki",
+        "standard": "سيدي إبراهيم الدسوقي",
+        "noteAr": "القطب الصوفي المدفون في دسوق، ومسجده من أكبر المزارات الصوفية في مصر",
+        "note": "The Sufi master buried at Desouk, whose mosque is one of Egypt's great Sufi shrines",
+        "noteSources": [
+          {
+            "title": "Egyptian Awqaf Ministry: the mosque of Sidi Ibrahim al-Dessouki",
+            "titleAr": "وزارة الأوقاف: مسجد سيدي إبراهيم الدسوقي",
+            "url": "https://awkafonline.gov.eg/about/mosques/51/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D8%B3%D9%88%D9%82%D9%8A"
+          },
+          {
+            "title": "Veto: Desouk on the Rosetta branch, a city of religious tourism",
+            "titleAr": "فيتو: دسوق على فرع رشيد ومدينة السياحة الدينية",
+            "url": "https://www.vetogate.com/5519536"
+          }
+        ]
       },
       {
         "id": "famous.baltim",
         "text": "مصيف بلطيم",
         "english": "Baltim beach resort",
         "standard": "مصيف بلطيم في كفر الشيخ",
-        "noteAr": "مصيف أهل كفر الشيخ والدلتا على البحر المتوسط",
-        "note": "The Mediterranean resort of Kafr El Sheikh and the Delta",
-        "example": "في الصيف كل العيلة بتنزل بلطيم."
+        "noteAr": "مصيف كفر الشيخ على البحر المتوسط، على نحو 80 كيلومترًا شمال مدينة كفر الشيخ",
+        "note": "Kafr El-Sheikh's Mediterranean beach resort, about 80 km north of the city",
+        "example": "في الصيف كل العيلة بتنزل بلطيم.",
+        "noteSources": [
+          {
+            "title": "El-Watan: Baltim resort, 80 km from Kafr El-Sheikh city",
+            "titleAr": "الوطن: مصيف بلطيم على ساحل المتوسط",
+            "url": "https://www.elwatannews.com/news/details/5596210"
+          },
+          {
+            "title": "HCSR: a survey of four northern coastal towns, Baltim",
+            "titleAr": "مركز الدراسات: مسح شواطئ بلطيم",
+            "url": "https://www.hcsr-eg.org/posts/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D9%85%D8%B3%D8%AD-%D8%B4%D9%88%D8%A7%D8%B7%D8%A6-%D8%A3%D8%B1%D8%A8%D8%B9-%D9%85%D8%AF%D9%86-%D8%B3%D8%A7%D8%AD%D9%84%D9%8A%D8%A9-%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-3"
+          }
+        ]
       },
       {
         "id": "famous.fuwa",
         "text": "فوة",
         "english": "Fuwa, city of minarets",
         "standard": "فوة",
-        "noteAr": "مدينة في كفر الشيخ مشهورة بكثرة مساجدها ومآذنها التاريخية",
-        "note": "Fuwa in Kafr El-Sheikh is known as the city of minarets for its many historic mosques",
-        "example": "فوة مليانة مساجد عمرها مئات السنين"
+        "noteAr": "فوة معروفة بمدينة المآذن لكثرة مساجدها الأثرية، وتأتي بعد القاهرة والإسكندرية في الآثار الإسلامية",
+        "note": "Fuwa is known as the city of minarets for its many historic mosques, and ranks third in Egypt for Islamic monuments",
+        "example": "فوة مليانة مساجد عمرها مئات السنين",
+        "noteSources": [
+          {
+            "title": "Kafr El-Sheikh Governorate: Fuwa",
+            "titleAr": "محافظة كفر الشيخ: فوة",
+            "url": "https://kfs.gov.eg/ar-fuwah/"
+          },
+          {
+            "title": "Al-Ahram: Fuwa, the city of minarets",
+            "titleAr": "الأهرام: فوة مدينة المآذن",
+            "url": "https://gate.ahram.org.eg/daily/news/202799/1171/675356/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%81%D9%88%D8%A9-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%A2%D8%B0%D9%86.aspx"
+          }
+        ]
       },
       {
         "id": "famous.sakha",
         "text": "سخا",
         "english": "Sakha",
         "standard": "سخا",
-        "noteAr": "القرية اللي فيها صخرة أثرية عليها أثر قدم، ومزار قبطي شهير",
-        "note": "Sakha in Kafr El-Sheikh holds a famous rock said to bear a sacred footprint and a renowned Coptic shrine",
-        "example": "سخا مزار بيجيلها ناس من كل حتة"
+        "noteAr": "في سخا كنيسة السيدة العذراء، وفيها حجر يُقال إن عليه أثر قدم الطفل يسوع في رحلة العائلة المقدسة",
+        "note": "Sakha holds the church of the Virgin and a rock said to bear the footprint of the infant Jesus from the Holy Family's flight",
+        "example": "سخا مزار بيجيلها ناس من كل حتة",
+        "noteSources": [
+          {
+            "title": "El-Watan: the footprint stone in the church of the Virgin at Sakha",
+            "titleAr": "الوطن: أثر قدم المسيح في كنيسة سخا",
+            "url": "https://www.elwatannews.com/news/details/7066081"
+          },
+          {
+            "title": "Al-Masry Al-Youm: Sakha, where the Holy Family stopped",
+            "titleAr": "المصري اليوم: سخا ومحطة العائلة المقدسة",
+            "url": "https://www.almasryalyoum.com/news/details/2907797"
+          }
+        ]
       },
       {
         "id": "famous.desouk",
         "text": "دسوق",
         "english": "Desouk",
         "standard": "دسوق",
-        "noteAr": "مدينة دسوق على فرع رشيد، مدينة الصوفية وبها مسجد سيدي إبراهيم الدسوقي",
-        "note": "Desouk on the Rosetta branch of the Nile is a city of Sufis, home to the shrine of Sidi Ibrahim al-Dessouki",
-        "example": "في المولد دسوق بتتملى زوار من كل مصر"
+        "noteAr": "دسوق على فرع رشيد من النيل، وفيها مسجد ومقام سيدي إبراهيم الدسوقي وقصده للحج الصوفي",
+        "note": "Desouk on the Rosetta branch of the Nile holds the mosque and shrine of Sidi Ibrahim al-Dessouki, a goal of Sufi pilgrimage",
+        "example": "في المولد دسوق بتتملى زوار من كل مصر",
+        "noteSources": [
+          {
+            "title": "Egyptian Awqaf Ministry: the mosque of Sidi Ibrahim al-Dessouki",
+            "titleAr": "وزارة الأوقاف: مسجد سيدي إبراهيم الدسوقي",
+            "url": "https://awkafonline.gov.eg/about/mosques/51/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D8%B3%D9%88%D9%82%D9%8A"
+          },
+          {
+            "title": "Veto: Desouk on the Rosetta branch, a city of religious tourism",
+            "titleAr": "فيتو: دسوق على فرع رشيد ومدينة السياحة الدينية",
+            "url": "https://www.vetogate.com/5519536"
+          }
+        ]
       },
       {
         "id": "famous.mutubas",
         "text": "مطوبس",
         "english": "Mutubas",
         "standard": "مطوبس",
-        "noteAr": "مطوبس على البحر المتوسط في كفر الشيخ، بلد صيادين ومزارع سمك",
-        "note": "Mutubas on the Mediterranean in Kafr El-Sheikh is a town of fishermen and fish farms",
+        "noteAr": "مطوبس مدينة في شمال غرب كفر الشيخ على فرع رشيد",
+        "note": "Mutubas is a town in north-western Kafr El-Sheikh, on the Rosetta branch of the Nile",
         "example": "مطوبس ع البحر، سمكها مشهور"
       },
       {
@@ -2672,27 +2770,63 @@
         "text": "تل الفراعين",
         "english": "Tell El-Fara'in (ancient Buto)",
         "standard": "تل الفراعين",
-        "noteAr": "تل الفراعين في كفر الشيخ، أطلال مدينة بوتو عاصمة الشمال في مصر القديمة",
-        "note": "Tell El-Fara'in in Kafr El-Sheikh holds the ruins of Buto, ancient capital of the north",
-        "example": "بوتو كانت عاصمة الدلتا من آلاف السنين"
+        "noteAr": "تل الفراعين موقع مدينة بوتو القديمة، عاصمة مصر السفلى، وفيه معبد بوتو وتمثال حورس الصقر",
+        "note": "Tell El-Fara'in is the site of ancient Buto, capital of Lower Egypt, with its temple and the falcon statue of Horus",
+        "example": "بوتو كانت عاصمة الدلتا من آلاف السنين",
+        "noteSources": [
+          {
+            "title": "Kafr El-Sheikh Governorate: the Tell El-Fara'in area",
+            "titleAr": "محافظة كفر الشيخ: منطقة تل الفراعين",
+            "url": "https://kfs.gov.eg/landmarks/019bd062-5091-7144-8a9d-318d5bc6fe47"
+          },
+          {
+            "title": "Dar El-Hilal: Buto, Tell El-Fara'in, capital of ancient Egypt",
+            "titleAr": "دار الهلال: بوتو تل الفراعين عاصمة مصر القديمة",
+            "url": "https://darelhilal.com/News/1525354.aspx"
+          }
+        ]
       },
       {
         "id": "famous.burg_el_burullus",
         "text": "برج البرلس",
         "english": "Burg El-Burullus",
         "standard": "برج البرلس",
-        "noteAr": "برج البرلس، مدينة حديثة على بحيرة البرلس، بلد الصيد والمراكب",
-        "note": "Burg El-Burullus is a new town on Lake Burullus, a place of fishing and boats",
-        "example": "سمك برج البرلس طازة من البحيرة"
+        "noteAr": "برج البرلس على بحيرة البرلس، وفيها ورش تبني مراكب الصيد واليخوت",
+        "note": "Burg El-Burullus on Lake Burullus is a boat-building town, its yards turning out fishing boats and yachts",
+        "example": "سمك برج البرلس طازة من البحيرة",
+        "noteSources": [
+          {
+            "title": "Youm7: Burg El-Burullus, stronghold of fishing-boat and yacht building",
+            "titleAr": "اليوم السابع: برج البرلس قلعة صناعة مراكب الصيد واليخوت",
+            "url": "https://www.youm7.com/story/2022/11/13/%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3-%D9%82%D9%84%D8%B9%D8%A9-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D9%85%D8%B1%D8%A7%D9%83%D8%A8-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF-%D9%88%D8%A7%D9%84%D9%8A%D8%AE%D9%88%D8%AA-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D9%86%D9%82%D9%8A%D8%A8/5975487"
+          },
+          {
+            "title": "Egypt Maritime Transport Sector: the new Burullus fishing port",
+            "titleAr": "قطاع النقل البحري: ميناء البرلس الجديد",
+            "url": "https://www.mts.gov.eg/ar/port/%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D8%B3-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF/"
+          }
+        ]
       },
       {
         "id": "famous.sidi_salem",
         "text": "سيدي سالم",
         "english": "Sidi Salem",
         "standard": "سيدي سالم",
-        "noteAr": "سيدي سالم، من أكبر مدن كفر الشيخ، على طريق المحلة، وسوقها معروف",
-        "note": "Sidi Salem is among Kafr El-Sheikh's largest towns, on the Mahalla road, with a known market",
-        "example": "سوق سيدي سالم يوم السبت"
+        "noteAr": "سيدي سالم مدينة ومركز بمحافظة كفر الشيخ",
+        "note": "Sidi Salem is a city and district in Kafr El-Sheikh Governorate",
+        "example": "سوق سيدي سالم يوم السبت",
+        "noteSources": [
+          {
+            "title": "UN-Habitat: Sidi Salem city profile",
+            "titleAr": "موئل الأمم المتحدة: ملف مدينة سيدي سالم",
+            "url": "https://unhabitat.org/sites/default/files/download-manager-files/Sidi%20Salem%20-%20City%20Profile%20-%20Egypt.pdf"
+          },
+          {
+            "title": "Wikipedia (Arabic): Sidi Salem",
+            "titleAr": "ويكيبيديا: سيدي سالم (مصر)",
+            "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%AF%D9%8A_%D8%B3%D8%A7%D9%84%D9%85_(%D9%85%D8%B5%D8%B1)"
+          }
+        ]
       },
       {
         "id": "famous.bila",
