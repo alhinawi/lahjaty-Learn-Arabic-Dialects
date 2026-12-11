@@ -4948,9 +4948,21 @@
         "text": "المنسف",
         "english": "Mansaf",
         "standard": "المنسف",
-        "noteAr": "الأكلة الوطنية الأردنية، لحم ورز وجميد",
-        "note": "Jordan's national dish of lamb, rice and jameed",
-        "example": "الجمعة عزايم على منسف عند سيدي"
+        "noteAr": "المنسف الأكلة الوطنية في الأردن: لحم ورز وجميد (لبن مجفف)، وعلى قائمة اليونسكو للتراث غير المادي من ٢٠٢٢",
+        "note": "Mansaf is Jordan's national dish: lamb and rice with jameed, dried yoghurt, on UNESCO's Intangible Cultural Heritage list since 2022",
+        "example": "الجمعة عزايم على منسف عند سيدي",
+        "noteSources": [
+          {
+            "title": "UNESCO ICH: Al-Mansaf in Jordan, a festive banquet and its social and cultural meanings",
+            "titleAr": "اليونسكو: المنسف في الأردن",
+            "url": "https://ich.unesco.org/en/RL/al-mansaf-in-jordan-a-festive-banquet-and-its-social-and-cultural-meanings-01849"
+          },
+          {
+            "title": "Jordan Times: Flavours of hospitality, tradition take Jordan's mansaf to world's table",
+            "titleAr": "جوردان تايمز: المنسف على قائمة اليونسكو",
+            "url": "https://jordantimes.com/news/local/flavours-hospitality-tradition-take-jordans-mansaf-worlds-table"
+          }
+        ]
       },
       {
         "id": "famous.ya_ghali",
@@ -5016,53 +5028,125 @@
         "text": "الشاي بالميرمية",
         "english": "sage tea",
         "standard": "شاي الميرمية",
-        "noteAr": "المشروب البيتي الأول في الأردن، ينقدم للضيوف بأي وقت",
-        "note": "Sage tea is the staple home drink in Jordan, offered to guests at any hour",
-        "example": "اعمليلنا شاي بالميرمية يا ماما"
+        "noteAr": "الشاي أكثر مشروب يومي في الأردن، والشاي بالميرمية من أشهر أنواعه، وبينقدم للضيف",
+        "note": "Tea is the most common everyday drink in Jordan; sage tea is a favourite version, and the one poured for guests",
+        "example": "اعمليلنا شاي بالميرمية يا ماما",
+        "noteSources": [
+          {
+            "title": "Our Jordan: Maramia Tea, Jordan's Sage Tea",
+            "titleAr": "أور جوردان: شاي الميرمية الأردني",
+            "url": "https://ourjordan.com/en/food/sage-tea/"
+          },
+          {
+            "title": "World of Street Food: Mramiyeh, sage tea of Wadi Rum and Petra",
+            "titleAr": "ورلد أوف ستريت فود: المريمية",
+            "url": "https://www.worldofstreetfood.com/dish/jordan-wadirumpetra-mramiyeh"
+          }
+        ]
       },
       {
         "id": "famous.petra",
         "text": "البترا",
         "english": "Petra",
         "standard": "البترا",
-        "noteAr": "المدينة الوردية المنحوتة في الصخر، من عجائب الدنيا السبع الجديدة",
-        "note": "Petra, the rose-red Nabataean city carved in rock, is one of the New Seven Wonders of the World",
-        "example": "أي زائر للأردن لازم يشوف البترا"
+        "noteAr": "البترا مدينة نبطية منحوتة في الصخر الأحمر في جنوب الأردن، ومن عجائب الدنيا السبع الجديدة من ٢٠٠٧",
+        "note": "Petra is a Nabataean city carved into red sandstone in southern Jordan, and one of the New Seven Wonders of the World since 2007",
+        "example": "أي زائر للأردن لازم يشوف البترا",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage: Petra",
+            "titleAr": "اليونسكو: البترا",
+            "url": "https://whc.unesco.org/en/list/326/"
+          },
+          {
+            "title": "New7Wonders: Petra",
+            "titleAr": "عجائب الدنيا السبع الجديدة: البترا",
+            "url": "https://world.new7wonders.com/wonders/petra-9-b-c-40-a-d-jordan/"
+          }
+        ]
       },
       {
         "id": "famous.jerash",
         "text": "جرش",
         "english": "Jerash",
         "standard": "جرش",
-        "noteAr": "جرش في شمال الأردن، وتضم آثار جراسا القديمة، منها شوارع ذات أعمدة ومسارح من العصر الروماني.",
-        "note": "Jerash is in northern Jordan and contains the remains of ancient Gerasa, including colonnaded streets and Roman-era theatres.",
-        "example": "مهرجان جرش بينعمل كل سنة وسط الآثار"
+        "noteAr": "جرش في شمال الأردن، وفيها آثار جراسا القديمة، من مدن الديكابوليس، بشوارعها المسقوفة بالأعمدة ومسارحها الرومانية",
+        "note": "Jerash in northern Jordan holds the ruins of ancient Gerasa, a Decapolis city, with its colonnaded streets and Roman theatres",
+        "example": "مهرجان جرش بينعمل بآخر تموز وأول آب",
+        "noteSources": [
+          {
+            "title": "Visit Jordan: Jerash",
+            "titleAr": "وزارة السياحة الأردنية: جرش",
+            "url": "https://international.visitjordan.com/wheretogo/jerash/"
+          },
+          {
+            "title": "The Princeton Encyclopedia of Classical Sites: Gerasa (Jerash)",
+            "titleAr": "موسوعة برينستون للمواقع الكلاسيكية: جراسا",
+            "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0006%3Aentry%3Dgerasa"
+          }
+        ]
       },
       {
         "id": "famous.wadi_rum",
         "text": "وادي رم",
         "english": "Wadi Rum",
         "standard": "وادي رم",
-        "noteAr": "وادي رم، وادي القمر، صحراء حمراء وسماء مليانة نجوم، وعشا بدوي تحت السما",
-        "note": "Wadi Rum, the Valley of the Moon, is red desert under a sky full of stars, with Bedouin dinners outdoors",
-        "example": "الليلة بنبات في وادي رم"
+        "noteAr": "وادي رم، وادي القمر: جبال حجر رملي وأودية ضيقة في جنوب الأردن، على لائحة اليونسكو من ٢٠١١، وفيها آلاف النقوش الصخرية",
+        "note": "Wadi Rum, the Valley of the Moon, is sandstone mountains and narrow gorges in southern Jordan, UNESCO-listed since 2011, with thousands of rock inscriptions",
+        "example": "الليلة بنبات في وادي رم",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage: Wadi Rum Protected Area",
+            "titleAr": "اليونسكو: محمية وادي رم",
+            "url": "https://whc.unesco.org/en/list/1377/"
+          },
+          {
+            "title": "Jordan Department of Antiquities: World Heritage Sites in Jordan",
+            "titleAr": "دائرة الآثار العامة الأردنية: مواقع التراث العالمي",
+            "url": "https://doa.gov.jo/EN/ListDetails/World_Heritage_Sites_in_Jordan/1158/7"
+          }
+        ]
       },
       {
         "id": "famous.ajloun_castle",
         "text": "قلعة عجلون",
         "english": "Ajloun Castle",
         "standard": "قلعة عجلون",
-        "noteAr": "قلعة عجلون بناها أحد قادة صلاح الدين، على جبل يطل على جبال الشمال الخضرة",
-        "note": "Ajloun Castle was built by one of Saladin's commanders, overlooking the green northern hills",
-        "example": "من عجلون تشوف كل الجبال الخضرة"
+        "noteAr": "قلعة عجلون بناها سنة ١١٨٤ عز الدين أسامة، أحد قادة صلاح الدين، على جبل بيطل على تلال الشمال الخضرة",
+        "note": "Ajloun Castle was built in 1184 by Izz al-Din Usama, one of Saladin's commanders, on a hill above the green hills of the north",
+        "example": "من عجلون تشوف كل الجبال الخضرة",
+        "noteSources": [
+          {
+            "title": "Jordan eTickets (Government of Jordan): Ajlun Castle",
+            "titleAr": "التذاكر الإلكترونية الأردنية: قلعة عجلون",
+            "url": "https://ticket.gov.jo/en/location/ajloun"
+          },
+          {
+            "title": "Visit Jordan: Ajloun",
+            "titleAr": "وزارة السياحة الأردنية: عجلون",
+            "url": "https://international.visitjordan.com/wheretogo/ajloun/"
+          }
+        ]
       },
       {
         "id": "famous.dead_sea_jo",
         "text": "البحر الميت",
         "english": "the Dead Sea",
         "standard": "البحر الميت",
-        "noteAr": "الطفو في البحر الميت لا يمنع خطر الغرق. اتبع تعليمات السلامة والمنقذين، ولا تغمر رأسك أو تبتلع الماء.",
-        "note": "Floating in the Dead Sea does not prevent drowning. Follow safety and lifeguard instructions; do not immerse your head or swallow the water."
+        "noteAr": "الطفو في البحر الميت لا يمنع خطر الغرق: اسبح على شاطئ فيه منقذ، ولا تغمر رأسك ولا تشرب من المي",
+        "note": "Floating in the Dead Sea does not prevent drowning: use a beach with a lifeguard, and do not immerse your head or drink the water",
+        "noteSources": [
+          {
+            "title": "Bein Harim: Can You Swim in the Dead Sea? A Practical Guide",
+            "titleAr": "بين حاريم: هل تسبح في البحر الميت؟",
+            "url": "https://www.beinharimtours.com/can-you-swim-in-the-dead-sea/"
+          },
+          {
+            "title": "DeadSea.com: How to Float in the Dead Sea Safely",
+            "titleAr": "ديد سي دوت كوم: كيف تطفو في البحر الميت بأمان",
+            "url": "https://deadsea.com/how-to-float-dead-sea/"
+          }
+        ]
       },
       {
         "id": "famous.amman_citadel",
@@ -5071,7 +5155,19 @@
         "standard": "جبل القلعة",
         "noteAr": "جبل القلعة في قلب عمّان، بآثاره من العمونيين والرومان للأمويين",
         "note": "The Amman Citadel hill holds remains from the Ammonites and Romans to the Umayyads",
-        "example": "من جبل القلعة تشوف المدرج الروماني تحت"
+        "example": "من جبل القلعة تشوف المدرج الروماني تحت",
+        "noteSources": [
+          {
+            "title": "Jordan Department of Antiquities: Jabal Al-Qal'a (Amman Citadel)",
+            "titleAr": "دائرة الآثار العامة الأردنية: جبل القلعة",
+            "url": "https://www.doa.gov.jo/EN/ListDetails/Archeological_Sites/1157/2"
+          },
+          {
+            "title": "ACOR Jordan: The Amman Citadel",
+            "titleAr": "المركز الأمريكي للأبحاث الشرقية: قلعة عمّان",
+            "url": "https://acorjordan.org/the-amman-citadel/"
+          }
+        ]
       },
       {
         "id": "famous.umm_qais",
@@ -5080,16 +5176,40 @@
         "standard": "أم قيس",
         "noteAr": "أم قيس، مدينة جدارا القديمة، تطل على بحيرة طبريا ومرتفعات الجولان",
         "note": "Umm Qais, ancient Gadara, overlooks the Sea of Galilee and the Golan Heights",
-        "example": "من أم قيس تشوف طبريا قدامك"
+        "example": "من أم قيس تشوف طبريا قدامك",
+        "noteSources": [
+          {
+            "title": "The Official Site of the Jordanian e-Government: Umm Qais",
+            "titleAr": "الموقع الرسمي للحكومة الأردنية: أم قيس",
+            "url": "https://jordan.gov.jo/En/Pages/Umm_Qais"
+          },
+          {
+            "title": "Lonely Planet: Gadara (Umm Qais)",
+            "titleAr": "لونلي بلانيت: جدارا (أم قيس)",
+            "url": "https://www.lonelyplanet.com/points-of-interest/gadara/1442957"
+          }
+        ]
       },
       {
         "id": "famous.karak_castle",
         "text": "قلعة الكرك",
         "english": "Karak Castle",
         "standard": "قلعة الكرك",
-        "noteAr": "قلعة الكرك، من أشهر القلاع الصليبية في المنطقة، تطل على الأودية حولها",
-        "note": "Karak Castle is one of the region's great Crusader castles, overlooking the surrounding wadis",
-        "example": "قلعة الكرك تبان من بعيد"
+        "noteAr": "قلعة الكرك بناها الفرنجة في القرن الثاني عشر، وبتشرف على المدينة القديمة من علو نحو ٩٠٠ متر",
+        "note": "Karak Castle was built by the Franks in the 12th century, and looks over the old town from about 900 m above sea level",
+        "example": "قلعة الكرك تبان من بعيد",
+        "noteSources": [
+          {
+            "title": "Visit Jordan: Karak",
+            "titleAr": "وزارة السياحة الأردنية: الكرك",
+            "url": "https://international.visitjordan.com/wheretogo/karak/"
+          },
+          {
+            "title": "Discover Islamic Art, Museum With No Frontiers: Karak Castle",
+            "titleAr": "متحف بلا حدود: قلعة الكرك",
+            "url": "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Bjo%3Bmon01%3B20%3Ben"
+          }
+        ]
       },
       {
         "id": "famous.aqaba",
@@ -5098,7 +5218,19 @@
         "standard": "العقبة",
         "noteAr": "العقبة، ميناء الأردن الوحيد على البحر الأحمر، وشعابها معروفة للغوص",
         "note": "Aqaba is Jordan's only Red Sea port, its reefs famous for diving",
-        "example": "العقبة أحلى مكان للغوص في الأردن"
+        "example": "العقبة أحلى مكان للغوص في الأردن",
+        "noteSources": [
+          {
+            "title": "7Wonders: Aqaba",
+            "titleAr": "سفن وندرز: العقبة",
+            "url": "https://7wonders.org/asia/jordan/aqaba/"
+          },
+          {
+            "title": "PADI: Diving Aqaba Governorate",
+            "titleAr": "بادي: الغوص في العقبة",
+            "url": "https://www.padi.com/diving-in/jordan/aqaba-governorate/"
+          }
+        ]
       }
     ],
     "bag": [
