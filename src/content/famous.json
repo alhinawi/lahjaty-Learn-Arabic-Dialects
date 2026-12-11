@@ -3839,17 +3839,29 @@
         "text": "صابون حلبي",
         "english": "Aleppo soap",
         "standard": "صابون حلبي",
-        "noteAr": "من أشهر حاجات حلب بالعالم، معمول من زيت الزيتون والغار",
-        "note": "One of Aleppo's best-known products, made from olive and laurel oil",
-        "example": "جبتلك صابون حلبي أصلي"
+        "noteAr": "صابون حلب من أشهر منتجات المدينة، معمول من زيت الزيتون وزيت الغار، واليونسكو سجّلت الحرفة سنة ٢٠٢٤",
+        "note": "Aleppo soap is one of the city's best-known products, made from olive oil and laurel oil; UNESCO listed the craft in 2024",
+        "example": "جبتلك صابون حلبي أصلي",
+        "noteSources": [
+          {
+            "title": "UNESCO: Craftsmanship of Aleppo Ghar soap",
+            "titleAr": "اليونسكو: حرفة صابون الغار الحلبي",
+            "url": "https://ich.unesco.org/en/RL/craftsmanship-of-aleppo-ghar-soap-02132"
+          },
+          {
+            "title": "Syrian Heritage Archive: the classic soap of Aleppo and its production",
+            "titleAr": "أرشيف التراث السوري: الصابون الحلبي التقليدي وصناعته",
+            "url": "https://syrian-heritage.org/the-classic-soap-of-aleppo-and-its-production/"
+          }
+        ]
       },
       {
         "id": "famous.kebbeh",
         "text": "الكبّة",
         "english": "Kibbeh",
         "standard": "الكبّة",
-        "noteAr": "حلب مشهورة بأنواع كتير من الكبّة، والأكل هناك فخر",
-        "note": "Aleppo is famous for many kinds of kibbeh; food there is a point of pride",
+        "noteAr": "حلب مشهورة بأنواع كتير من الكبّة",
+        "note": "Aleppo is famous for its many kinds of kibbeh",
         "example": "اليوم الغدا كبّة سفرجلية"
       },
       {
@@ -3907,90 +3919,210 @@
         "text": "قلعة حلب",
         "english": "Aleppo Citadel",
         "standard": "قلعة حلب",
-        "noteAr": "من أقدم وأكبر قلاع العالم، في قلب حلب القديمة",
-        "note": "The Citadel of Aleppo is one of the oldest and largest castles in the world, crowning the old city",
-        "example": "من قلعة حلب بتشوف المدينة كلها"
+        "noteAr": "قلعة حلب في قلب المدينة القديمة، وتُعدّ من أقدم قلاع العالم وأكبرها، والمدينة القديمة موقع تراث عالمي باليونسكو من ١٩٨٦",
+        "note": "The Citadel of Aleppo stands at the heart of the old city and is counted among the oldest and largest castles in the world; the old city has been a UNESCO World Heritage site since 1986",
+        "example": "زرنا قلعة حلب الصبح",
+        "noteSources": [
+          {
+            "title": "Archnet: Qal'a Halab, the Citadel of Aleppo",
+            "titleAr": "أركنت: قلعة حلب",
+            "url": "https://www.archnet.org/sites/2812"
+          },
+          {
+            "title": "History Hit: Aleppo Citadel",
+            "titleAr": "هيستوري هت: قلعة حلب",
+            "url": "https://www.historyhit.com/locations/aleppo-citadel/"
+          }
+        ]
       },
       {
         "id": "famous.kibbeh_halabiyeh",
         "text": "الكبة الحلبية",
         "english": "Aleppine kibbeh",
         "standard": "الكبة الحلبية",
-        "noteAr": "حلب عاصمة الكبة في العالم العربي، فيها أكتر من ٢٠ نوع",
-        "note": "Aleppo is the kibbeh capital of the Arab world with more than twenty local varieties",
-        "example": "الكبة الحلبية على الفطور ولا أحلى"
+        "noteAr": "حلب «أم المحاشي والكبب» متل ما بيقول المثل، وفيها أكتر من سبعين نوع كبّة، منها المشوية والمقلية والنيّة",
+        "note": "Aleppo is 'the mother of stuffed dishes and kibbeh', as the local saying goes, with more than seventy kinds of kibbeh, among them grilled, fried and raw",
+        "example": "الكبة الحلبية على الفطور ولا أحلى",
+        "noteSources": [
+          {
+            "title": "Asharq Al-Awsat: the kinds of Aleppine kibbeh",
+            "titleAr": "الشرق الأوسط: تعرّف على أنواع الكبة الحلبية",
+            "url": "https://aawsat.com/home/article/1476881/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D9%84%D9%83%D8%A8%D8%A9-%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D9%8A%D8%A9"
+          },
+          {
+            "title": "CNN Arabic: seventy kinds of kibbeh",
+            "titleAr": "سي إن إن عربية: هل تعلم أن هناك 70 نوعًا من الكبة؟",
+            "url": "https://arabic.cnn.com/travel/article/2019/03/12/asl-w-fasl-kobbeh"
+          }
+        ]
       },
       {
         "id": "famous.aleppo_great_mosque",
         "text": "الجامع الأموي بحلب",
         "english": "the Great Mosque of Aleppo",
         "standard": "الجامع الأموي بحلب",
-        "noteAr": "من أقدم جوامع الشام، فيه ضريح النبي زكريا حسب التقليد",
-        "note": "Aleppo's Umayyad Mosque is one of the oldest in the Levant, said to hold the tomb of Zechariah",
-        "example": "الجامع الأموي في قلب حلب القديمة"
+        "noteAr": "الجامع الأموي الكبير في حلب، بدأه الوليد بن عبد الملك حوالي ٧١٥ وأكمله سليمان، وفيه ضريح النبي زكريا حسب الرواية",
+        "note": "Aleppo's Great Umayyad Mosque was begun by Caliph al-Walid I around 715 and completed by his successor Sulayman; by tradition it holds the shrine of Zechariah",
+        "example": "الجامع الأموي في قلب حلب القديمة",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Great Mosque of Aleppo",
+            "titleAr": "ويكيبيديا: الجامع الكبير بحلب",
+            "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Aleppo"
+          },
+          {
+            "title": "Sacred Destinations: Great Mosque of Aleppo",
+            "titleAr": "ساكرد دستنيشنز: الجامع الأموي بحلب",
+            "url": "https://www.sacred-destinations.com/syria/aleppo-umayyad-mosque"
+          }
+        ]
       },
       {
         "id": "famous.souk_al_madina",
         "text": "سوق المدينة",
         "english": "Souk al-Madina",
         "standard": "سوق المدينة",
-        "noteAr": "سوق المدينة في حلب، من أكبر الأسواق المسقوفة القديمة في العالم",
-        "note": "Aleppo's Souk al-Madina is one of the largest covered markets of the old world",
-        "example": "سوق حلب المسقوف عمره مئات السنين"
+        "noteAr": "سوق المدينة في حلب أكبر سوق مسقوف تاريخي بالعالم، وأزقته المسقوفة تمتد نحو ١٣ كيلومتر في المدينة القديمة",
+        "note": "Aleppo's Souk al-Madina is the largest covered historic market in the world; its covered alleys run about 13 km through the old city",
+        "example": "سوق حلب المسقوف عمره مئات السنين",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Al-Madina Souq",
+            "titleAr": "ويكيبيديا: سوق المدينة بحلب",
+            "url": "https://en.wikipedia.org/wiki/Al-Madina_Souq"
+          },
+          {
+            "title": "Xinhua: Aleppo's ancient souqs stir back to life",
+            "titleAr": "شينخوا: أسواق حلب القديمة تعود للحياة",
+            "url": "https://english.news.cn/20260418/0fd1b91c42484300aeffa9526958bccf/c.html"
+          }
+        ]
       },
       {
         "id": "famous.aleppo_houses",
         "text": "البيوت الحلبية",
         "english": "old Aleppo courtyard houses",
         "standard": "البيوت الحلبية القديمة",
-        "noteAr": "البيوت الحلبية القديمة بأحوشتها وقاعاتها وقبابها، تحفة العمارة الشامية",
-        "note": "Old Aleppo houses with their courtyards, halls and domes are masterpieces of Levantine architecture",
-        "example": "البيوت الحلبية حوشها في نص البيت"
+        "noteAr": "البيوت الحلبية القديمة مبنية حول حوش بالوسط وقاعة (إيوان) بتطل عليه، والنسيج العمراني للمدينة القديمة قائم على هالبيوت",
+        "note": "Old Aleppo houses are built around a courtyard with an iwan opening onto it; the fabric of the old city is made up of these courtyard houses",
+        "example": "البيوت الحلبية حوشها في نص البيت",
+        "noteSources": [
+          {
+            "title": "Archnet: courtyard houses of Aleppo",
+            "titleAr": "أركنت: البيوت الحوش في حلب",
+            "url": "https://www.archnet.org/collections/1210"
+          },
+          {
+            "title": "Aleppo Heritage Catalogue: architectural and historical relevance",
+            "titleAr": "دليل تراث حلب: الأهمية المعمارية والتاريخية",
+            "url": "https://edit.gerda-henkel-stiftung.de/aleppo-heritage-catalogue/english/architectural-and-historical-relevance_148581.html"
+          }
+        ]
       },
       {
         "id": "famous.bab_al_faraj",
         "text": "باب الفرج",
         "english": "Bab al-Faraj",
         "standard": "باب الفرج",
-        "noteAr": "باب الفرج، من أبواب حلب القديمة على نهر قويق",
-        "note": "Bab al-Faraj is one of old Aleppo's gates on the Quweiq river",
-        "example": "باب الفرج من أبواب حلب التسعة"
+        "noteAr": "باب الفرج من أبواب حلب التسعة، بشمال المدينة القديمة، انهدم سنة ١٩٠٤ وصار الاسم لساحة ومفترق طرق مكانه",
+        "note": "Bab al-Faraj was one of Aleppo's nine gates, on the north side of the old city; it was torn down in 1904 and the name passed to the square and junction there",
+        "example": "باب الفرج من أبواب حلب التسعة",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Bab al-Faraj (Aleppo)",
+            "titleAr": "ويكيبيديا: باب الفرج (حلب)",
+            "url": "https://en.wikipedia.org/wiki/Bab_al-Faraj_(Aleppo)"
+          },
+          {
+            "title": "Archnet: Bab al-Faraj",
+            "titleAr": "أركنت: باب الفرج",
+            "url": "https://www.archnet.org/sites/2875"
+          }
+        ]
       },
       {
         "id": "famous.quweiq",
         "text": "نهر قويق",
         "english": "the Quweiq river",
         "standard": "نهر قويق",
-        "noteAr": "نهر قويق، نهر حلب، يعبر المدينة من الشمال إلى الجنوب",
-        "note": "The Quweiq is Aleppo's river, crossing the city from north to south",
-        "example": "بيوت حلب القديمة كثير منها على قويق"
+        "noteAr": "نهر قويق نهر حلب، بينبع بتركيا وبيعدي بالمدينة وبينتهي بحوض مغلق جنوبها، وكان مصدر مياهها الرئيسي قبل الخمسينات",
+        "note": "The Quweiq is Aleppo's river: it rises in Turkey, runs through the city and ends in a closed basin south of it; before the 1950s it was the city's main source of freshwater",
+        "example": "مشينا جنب قويق عالمغرب",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Queiq",
+            "titleAr": "ويكيبيديا: نهر قويق",
+            "url": "https://en.wikipedia.org/wiki/Queiq"
+          },
+          {
+            "title": "UN-ESCWA and BGR: Inventory of Shared Water Resources in Western Asia, Qweik River Basin",
+            "titleAr": "الإسكوا: حصر الموارد المائية المشتركة في غرب آسيا، حوض نهر قويق",
+            "url": "https://waterinventory.org/sites/waterinventory.org/files/chapters/Chapter-09-Qweik-River-Basin-web_0.pdf"
+          }
+        ]
       },
       {
         "id": "famous.bab_al_hadid",
         "text": "باب الحديد",
         "english": "Bab al-Hadid (Aleppo)",
         "standard": "باب الحديد",
-        "noteAr": "باب الحديد، من أبواب حلب القديمة، جنب نهر قويق",
-        "note": "Bab al-Hadid is one of old Aleppo's gates, by the Quweiq river",
-        "example": "باب الحديد بناه السلطان الظاهر بيبرس"
+        "noteAr": "باب الحديد من أبواب حلب التسعة، رمّمه السلطان المملوكي قانصوه الغوري سنة ١٥٠٩، وكان اسمه قبلها باب القناة",
+        "note": "Bab al-Hadid, the Iron Gate, is one of Aleppo's nine gates; the Mamluk sultan Qansuh al-Ghawri rebuilt it in 1509, before which it was called Bab al-Qanat",
+        "example": "مشينا من باب الحديد عالسوق",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Bab al-Hadid",
+            "titleAr": "ويكيبيديا: باب الحديد",
+            "url": "https://en.wikipedia.org/wiki/Bab_al-Hadid"
+          },
+          {
+            "title": "Archnet: Bab al-Hadid",
+            "titleAr": "أركنت: باب الحديد",
+            "url": "https://www.archnet.org/sites/2873"
+          }
+        ]
       },
       {
         "id": "famous.saadallah_square",
         "text": "ساحة سعد الله الجابري",
         "english": "Saadallah al-Jabiri Square",
         "standard": "ساحة سعد الله الجابري",
-        "noteAr": "ساحة سعد الله الجابري، الساحة الرئيسية في وسط حلب",
-        "note": "Saadallah al-Jabiri Square is the main square in central Aleppo",
-        "example": "الساحة قلب حلب"
+        "noteAr": "ساحة سعد الله الجابري من ساحات وسط حلب الرئيسية، افتُتحت سنة ١٩٤٧ وبتوصل المدينة القديمة بالأحياء الجديدة غربًا",
+        "note": "Saadallah al-Jabiri Square is one of central Aleppo's main squares; opened in 1947, it links the old city with the newer quarters to the west",
+        "example": "الساحة قلب حلب",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Saadallah al-Jabiri Square",
+            "titleAr": "ويكيبيديا: ساحة سعد الله الجابري",
+            "url": "https://en.wikipedia.org/wiki/Saadallah_al-Jabiri_Square"
+          },
+          {
+            "title": "Archnet: Saha Sa'd-Allah al-Jabiri",
+            "titleAr": "أركنت: ساحة سعد الله الجابري",
+            "url": "https://www.archnet.org/sites/19721"
+          }
+        ]
       },
       {
         "id": "famous.bab_al_nasr_aleppo",
         "text": "باب النصر",
         "english": "Bab al-Nasr (Aleppo)",
         "standard": "باب النصر",
-        "noteAr": "باب النصر في حلب، من أبواب السور القديم، جنب نهر قويق",
-        "note": "Bab al-Nasr in Aleppo is one of the old wall's gates, by the Quweiq river",
-        "example": "باب النصر يفتح على حي باب النصر الشعبي"
+        "noteAr": "باب النصر، «باب الظفر»، من أبواب حلب الشمالية، جدّده الملك الظاهر غازي سنة ١٢١٢، وكان اسمه قبلها باب اليهود",
+        "note": "Bab al-Nasr, the Gate of Victory, is one of Aleppo's northern gates; al-Zahir Ghazi rebuilt and renamed it in 1212, before which it was Bab al-Yahud",
+        "example": "باب النصر قريب من هون؟",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Bab al-Nasr (Aleppo)",
+            "titleAr": "ويكيبيديا: باب النصر (حلب)",
+            "url": "https://en.wikipedia.org/wiki/Bab_al-Nasr_(Aleppo)"
+          },
+          {
+            "title": "Syrian Treasures: Bab al-Nasr",
+            "titleAr": "الكنوز السورية: باب النصر",
+            "url": "https://syrian-treasures.com/en/bab-al-nasr/"
+          }
+        ]
       }
     ],
     "leb": [
