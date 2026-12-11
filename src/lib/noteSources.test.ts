@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the one hundred and forty-eight scoped context notes at two sources each', () => {
+  it('keeps the one hundred and fifty-seven scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], 
@@ -47,7 +47,10 @@ describe('note source metadata', () => {
       ['jor', 'famous.jerash'], ['jor', 'famous.wadi_rum'], ['jor', 'famous.ajloun_castle'],
       ['jor', 'famous.dead_sea_jo'], ['jor', 'famous.amman_citadel'], ['jor', 'famous.umm_qais'],
       ['jor', 'famous.karak_castle'], ['jor', 'famous.aqaba'],
-      ['bag', 'famous.chai'], ['shm', 'famous.jubbah'],
+      ['bag', 'famous.chai'], ['bag', 'famous.istikan'], ['bag', 'famous.shari3_al_mutanabbi'],
+      ['bag', 'famous.al_kadhimiya'], ['bag', 'famous.al_zawraa'], ['bag', 'famous.abu_nuwas_street'],
+      ['bag', 'famous.taq_kisra'], ['bag', 'famous.tahrir_square_iq'], ['bag', 'famous.rashid_street'],
+      ['bag', 'famous.karrada'], ['shm', 'famous.jubbah'],
       ['kuw', 'famous.chetheh'], ['kuw', 'famous.abraj_al_kuwait'], ['kuw', 'famous.failaka'], ['kuw', 'famous.kuwait_grand_mosque'], ['kuw', 'famous.jahra'],
       ['emi', 'famous.al_ain'], ['emi', 'famous.fujairah'], ['qat', 'famous.zubarah'], ['bah', 'famous.bahrain_fort'], ['bah', 'famous.muharraq'], ['oma', 'famous.bahla_fort'], ['dho', 'famous.ubar'], ['dho', 'famous.al_baleed'], ['dho', 'famous.jabal_samhan'],
       ['san', 'famous.qishr'], ['san', 'famous.bint_al_sahn'], ['san', 'famous.bab_al_yemen'], ['san', 'famous.souk_al_milh'], ['san', 'famous.sanaa_great_mosque'],
