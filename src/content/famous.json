@@ -4249,81 +4249,189 @@
         "text": "صخرة الروشة",
         "english": "the Raouche Rock",
         "standard": "صخرة الروشة",
-        "noteAr": "أشهر معلم طبيعي في بيروت، صخرتان في البحر عند الكورنيش",
-        "note": "The Raouche (Pigeon) Rocks off Beirut's corniche are the city's most famous natural landmark",
-        "example": "غروب الشمس عند الروشة من أحلى مناظر بيروت"
+        "noteAr": "صخرة الروشة صخرتان كلسيتان في البحر عند الطرف الغربي من كورنيش بيروت، ومن معالم المدينة المشهورة",
+        "note": "The Raouche rocks are two limestone outcrops just off Beirut's western corniche, one of the city's best-known landmarks",
+        "example": "غروب الشمس عند الروشة من أحلى مناظر بيروت",
+        "noteSources": [
+          {
+            "title": "Beirut.com: Pigeon Rocks (Raouche Rocks)",
+            "titleAr": "بيروت.كوم: صخرة الروشة",
+            "url": "https://www.beirut.com/en/directory/pigeon-rocks-raouche-rocks/"
+          },
+          {
+            "title": "Lonely Planet: Pigeon Rocks",
+            "titleAr": "لونلي بلانيت: صخرة الروشة",
+            "url": "https://www.lonelyplanet.com/points-of-interest/pigeon-rocks/1574639"
+          }
+        ]
       },
       {
         "id": "famous.baalbek",
         "text": "بعلبك",
         "english": "Baalbek",
         "standard": "بعلبك",
-        "noteAr": "مدينة الشمس الرومانية في البقاع، فيها أضخم معابد رومانية بالعالم، تراث عالمي",
-        "note": "Baalbek in the Beqaa holds the largest Roman temples in the world and hosts Lebanon's oldest festival",
-        "example": "معبد باخوس في بعلبك أكبر من البارثينون"
+        "noteAr": "بعلبك في البقاع، عُرفت قديمًا بهليوبوليس «مدينة الشمس»، وفيها من أكبر معابد الرومان وأحفظها، ومعبد باخوس فيها أكبر من البارثينون",
+        "note": "Baalbek in the Beqaa, known in antiquity as Heliopolis, holds some of the largest and best-preserved Roman temples ever built; its Temple of Bacchus is larger than the Parthenon",
+        "example": "معبد باخوس في بعلبك أكبر من البارثينون",
+        "noteSources": [
+          {
+            "title": "UNESCO: Baalbek",
+            "titleAr": "اليونسكو: بعلبك",
+            "url": "https://whc.unesco.org/en/list/294/"
+          },
+          {
+            "title": "Livius: Baalbek, the Temple of Bacchus",
+            "titleAr": "ليفيوس: معبد باخوس في بعلبك",
+            "url": "https://www.livius.org/articles/place/heliopolis-baalbek/baalbek-photos/baalbek-temple-of-bacchus/"
+          }
+        ]
       },
       {
         "id": "famous.lebanon_cedar",
         "text": "أرز لبنان",
         "english": "the cedars of Lebanon",
         "standard": "أرز لبنان",
-        "noteAr": "أرز الرب في بشري من أقدم أشجار الأرز، والأرزة رمز على علم لبنان",
-        "note": "The Cedars of God in Bsharri are among the oldest cedar trees, and the cedar is on Lebanon's flag",
-        "example": "الأرزة على العلم وفي قلب كل لبناني"
+        "noteAr": "أرز الرب في بشري بقية غابة أرز لبنان القديمة المسجلة باليونسكو مع وادي قاديشا، والأرزة الخضراء على علم لبنان",
+        "note": "The Cedars of God at Bsharri are the remnant of Lebanon's ancient cedar forest, inscribed by UNESCO with the Qadisha valley; a green cedar stands on Lebanon's flag",
+        "example": "الأرزة على العلم وفي قلب كل لبناني",
+        "noteSources": [
+          {
+            "title": "UNESCO: Ouadi Qadisha and the Forest of the Cedars of God",
+            "titleAr": "اليونسكو: وادي قاديشا وغابة أرز الرب",
+            "url": "https://whc.unesco.org/en/list/850/"
+          },
+          {
+            "title": "Wikipedia: Flag of Lebanon",
+            "titleAr": "ويكيبيديا: علم لبنان",
+            "url": "https://en.wikipedia.org/wiki/Flag_of_Lebanon"
+          }
+        ]
       },
       {
         "id": "famous.byblos",
         "text": "جبيل",
         "english": "Byblos (Jbeil)",
         "standard": "جبيل",
-        "noteAr": "جبيل (بيبلوس)، من أقدم مدن العالم المأهولة، ومنها انتشرت حروف الأبجدية",
-        "note": "Byblos is among the oldest inhabited cities in the world, where the alphabet spread from",
-        "example": "جبيل أقدم من التاريخ نفسه"
+        "noteAr": "جبيل من أقدم المدن المأهولة في العالم، ومنها انتشرت الأبجدية الفينيقية، وهي على لائحة اليونسكو",
+        "note": "Byblos is one of the oldest continuously inhabited cities in the world and the place where the Phoenician alphabet was born; it is a UNESCO World Heritage site",
+        "example": "جبيل أقدم من التاريخ نفسه",
+        "noteSources": [
+          {
+            "title": "UNESCO: Byblos",
+            "titleAr": "اليونسكو: جبيل",
+            "url": "https://whc.unesco.org/en/list/295/"
+          },
+          {
+            "title": "ICOMOS Lebanon: Byblos",
+            "titleAr": "إيكوموس لبنان: جبيل",
+            "url": "https://lebanon.icomos.org/byblos_lb/"
+          }
+        ]
       },
       {
         "id": "famous.jeita",
         "text": "مغارة جعيتا",
         "english": "Jeita Grotto",
         "standard": "مغارة جعيتا",
-        "noteAr": "مغارة جعيتا في لبنان، كهوف كلسية ببحيرة جوفية، من أجمل مغاور العالم",
-        "note": "Jeita Grotto in Lebanon is a limestone cave system with an underground lake, among the world's finest",
-        "example": "مغارة جعيتا بالقارب جوا الكهف"
+        "noteAr": "مغارة جعيتا كهفان كلسيان متصلان بطول نحو ٩ كيلومترات، والجزء السفلي منها نهر جوفي يُزار بالقارب",
+        "note": "Jeita Grotto is a pair of connected limestone caves running nearly 9 km; its lower part is an underground river visited by boat",
+        "example": "مغارة جعيتا بالقارب جوا الكهف",
+        "noteSources": [
+          {
+            "title": "New7Wonders of Nature: Jeita Grotto",
+            "titleAr": "عجائب الطبيعة السبع الجديدة: مغارة جعيتا",
+            "url": "https://nature.new7wonders.com/wonders/jeita-grotto-lebanon/"
+          },
+          {
+            "title": "Wikipedia: Jeita Grotto",
+            "titleAr": "ويكيبيديا: مغارة جعيتا",
+            "url": "https://en.wikipedia.org/wiki/Jeita_Grotto"
+          }
+        ]
       },
       {
         "id": "famous.saida",
         "text": "صيدا",
         "english": "Saida (Sidon)",
         "standard": "صيدا",
-        "noteAr": "صيدا، مدينة الجنوب القديمة، وقلعتها البحرية على الميناء من زمن الصليبيين",
-        "note": "Saida is an old southern city whose sea castle on the harbor dates to the Crusaders",
-        "example": "قلعة صيدا البحرية في قلب البحر"
+        "noteAr": "قلعة صيدا البحرية بناها الصليبيون حوالي ١٢٢٨ على صخرة في البحر نحو ٨٠ متر من الشاطئ، لتحمي الميناء",
+        "note": "Sidon's sea castle was built by the Crusaders around 1228 on a rock about 80 m offshore, to guard the harbour",
+        "example": "قلعة صيدا البحرية في قلب البحر",
+        "noteSources": [
+          {
+            "title": "Archnet: Qala'at Saida al-Bahriyya",
+            "titleAr": "أركنت: قلعة صيدا البحرية",
+            "url": "https://www.archnet.org/sites/4220"
+          },
+          {
+            "title": "History Hit: Sidon Castle",
+            "titleAr": "هيستوري هت: قلعة صيدا",
+            "url": "https://www.historyhit.com/locations/sidon-castle/"
+          }
+        ]
       },
       {
         "id": "famous.tripoli_lb",
         "text": "طرابلس",
         "english": "Tripoli (Lebanon)",
         "standard": "طرابلس",
-        "noteAr": "طرابلس لبنان، مدينة الشمال، بقلعتها وأسواقها المملوكية",
-        "note": "Lebanon's Tripoli is the northern city with a citadel and Mamluk souks",
-        "example": "حلويات طرابلس معروفة بكل لبنان"
+        "noteAr": "طرابلس تاني أكبر مدينة بلبنان وعاصمة الشمال، ومدينتها القديمة مملوكية حوالين قلعة سان جيل",
+        "note": "Tripoli is Lebanon's second-largest city and the capital of the North; its old city is Mamluk work around the Citadel of Saint-Gilles",
+        "example": "حلويات طرابلس معروفة بكل لبنان",
+        "noteSources": [
+          {
+            "title": "ICOMOS Lebanon: the ancient city of Tripoli",
+            "titleAr": "إيكوموس لبنان: مدينة طرابلس القديمة",
+            "url": "https://lebanon.icomos.org/ancient-city-of-tripoli/"
+          },
+          {
+            "title": "UNESCO tentative list: the ancient city of Tripoli",
+            "titleAr": "اليونسكو، اللائحة التمهيدية: مدينة طرابلس القديمة",
+            "url": "https://whc.unesco.org/en/tentativelists/6436/"
+          }
+        ]
       },
       {
         "id": "famous.jounieh",
         "text": "جونيه",
         "english": "Jounieh",
         "standard": "جونيه",
-        "noteAr": "جونيه، مدينة ساحلية شمال بيروت، معروفة بخليجها والتلفريك",
-        "note": "Jounieh is a coastal city north of Beirut, known for its bay and cable car",
-        "example": "تلفريك جونيه يطلعك لحريصا"
+        "noteAr": "جونيه مدينة ساحلية على ١٦ كم شمال بيروت، وتلفريكها بيطلع لحريصا في نحو ٩ دقايق",
+        "note": "Jounieh is a coastal city 16 km north of Beirut; its cable car climbs to Harissa in about nine minutes",
+        "example": "تلفريك جونيه يطلعك لحريصا",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Telepherique (Jounieh)",
+            "titleAr": "ويكيبيديا: تلفريك جونيه",
+            "url": "https://en.wikipedia.org/wiki/T%C3%A9l%C3%A9ph%C3%A9rique_(Jounieh)"
+          },
+          {
+            "title": "Telepherique: official site",
+            "titleAr": "تلفريك جونيه: الموقع الرسمي",
+            "url": "https://www.teleferiquelb.com/"
+          }
+        ]
       },
       {
         "id": "famous.tyre",
         "text": "صور",
         "english": "Tyre",
         "standard": "صور",
-        "noteAr": "صور، مدينة فينيقية قديمة في الجنوب، آثارها مسجلة في اليونسكو",
-        "note": "Tyre is an ancient Phoenician city in the South, its ruins UNESCO-listed",
-        "example": "ميناء صور من أقدم مواني العالم"
+        "noteAr": "صور مدينة فينيقية قديمة في الجنوب حكمت البحر وأسست مستعمرات مثل قرطاج وقادس، وآثارها على لائحة اليونسكو من ١٩٨٤",
+        "note": "Tyre is an ancient Phoenician city in the south that ruled the seas and founded colonies such as Carthage and Cadiz; its ruins have been on the UNESCO list since 1984",
+        "example": "زرنا آثار صور عالميناء القديم",
+        "noteSources": [
+          {
+            "title": "UNESCO: Tyre",
+            "titleAr": "اليونسكو: صور",
+            "url": "https://whc.unesco.org/en/list/299/"
+          },
+          {
+            "title": "Wikipedia: Tyre, Lebanon",
+            "titleAr": "ويكيبيديا: صور (لبنان)",
+            "url": "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+          }
+        ]
       }
     ],
     "psu": [
