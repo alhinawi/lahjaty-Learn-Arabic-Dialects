@@ -5239,8 +5239,8 @@
         "text": "شلونك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "أشهر سؤال عراقي، أصله «شنو لونك»",
-        "note": "The famous Iraqi greeting, from 'what's your colour'",
+        "noteAr": "أشهر سؤال عراقي للتحية",
+        "note": "The best-known Iraqi greeting",
         "example": "شلونك عيني؟ شلون الأهل؟",
         "concept": "how_are_you"
       },
@@ -5361,81 +5361,189 @@
         "text": "شاي الاستكان",
         "english": "Istikan tea",
         "standard": "الشاي في كوب الاستكان الزجاجي",
-        "noteAr": "الچاي العراقي في الكاسة الزجاجية الصغيرة، ما يكمل يوم بغدادي بدونه",
-        "note": "Iraqi tea in the small glass cup; no Baghdadi day is complete without it",
-        "example": "گعدة وشاي استكان، ماكو أحلى."
+        "noteAr": "الشاي العراقي بينقدم في كاسة زجاجية صغيرة اسمها استكان",
+        "note": "Iraqi tea is served in a small glass cup called an istikan",
+        "example": "گعدة وشاي استكان، ماكو أحلى.",
+        "noteSources": [
+          {
+            "title": "The National: 'Istikan', Arabic word for tea cup",
+            "titleAr": "ذا ناشونال: استكان، كلمة عربية للكاسة",
+            "url": "https://www.thenationalnews.com/weekend/2022/11/18/istikan-arabic-word-for-tea-cup-has-a-surprising-origin/"
+          },
+          {
+            "title": "Chaldean News: Chai al-Iraqi",
+            "titleAr": "تشالديان نيوز: چاي العراقي",
+            "url": "https://www.chaldeannews.com/2023-content/2023/2/1/chai-al-iraqi"
+          }
+        ]
       },
       {
         "id": "famous.shari3_al_mutanabbi",
         "text": "شارع المتنبي",
         "english": "Al-Mutanabbi Street",
         "standard": "شارع المتنبي",
-        "noteAr": "شارع الكتب والمكتبات القديمة في قلب بغداد، ملتقى المثقفين كل جمعة",
-        "note": "Al-Mutanabbi Street is Baghdad's historic book market and the weekly meeting place of Iraqi intellectuals",
-        "example": "يوم الجمعة نروح لشارع المتنبي نشتري كتب"
+        "noteAr": "شارع المتنبي سوق الكتب في بغداد القديمة، وفيه مقهى الشابندر من ١٩١٧، وبيكون ملتقى المثقفين يوم الجمعة",
+        "note": "Al-Mutanabbi Street is old Baghdad's book market, home of the Shabandar Café since 1917, and a Friday meeting place for writers and readers",
+        "example": "يوم الجمعة نروح لشارع المتنبي نشتري كتب",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Mutanabbi Street",
+            "titleAr": "ويكيبيديا: شارع المتنبي",
+            "url": "https://en.wikipedia.org/wiki/Mutanabbi_Street"
+          },
+          {
+            "title": "Bayt al-Fann: the Book Market of Baghdad, Al-Mutanabbi Street",
+            "titleAr": "بيت الفن: سوق الكتاب في بغداد، شارع المتنبي",
+            "url": "https://www.baytalfann.com/post/the-book-market-of-baghdad-al-mutanabbi-street"
+          }
+        ]
       },
       {
         "id": "famous.al_kadhimiya",
         "text": "الكاظمية",
         "english": "Kadhimiya",
         "standard": "الكاظمية",
-        "noteAr": "الحي القديم على الكاظم شمال بغداد، فيه أشهر مرقد في العراق وسوق تراثي",
-        "note": "Kadhimiya is Baghdad's historic shrine district on the river, with one of Iraq's most visited sanctuaries and an old bazaar",
-        "example": "الكاظمية في الزيارات بتتعمر بالناس"
+        "noteAr": "الكاظمية حي في شمال غرب بغداد على الضفة الغربية لدجلة، فيه مرقد الإمامين موسى الكاظم ومحمد الجواد",
+        "note": "Kadhimiya is a district in north-west Baghdad on the west bank of the Tigris, with the shrine of the two imams, Musa al-Kadhim and Muhammad al-Jawad",
+        "example": "الكاظمية في الزيارات بتتعمر بالناس",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Kadhimiya",
+            "titleAr": "ويكيبيديا: الكاظمية",
+            "url": "https://en.wikipedia.org/wiki/Kadhimiya"
+          },
+          {
+            "title": "Ard al-Hani: the shrine of Imam al-Kadhim and Imam al-Jawad",
+            "titleAr": "أرض الهاني: مرقد الإمام الكاظم والإمام الجواد",
+            "url": "https://ardalhani.com/ar/destinations/imam-al-kazim-imam-al-jawad-shrine"
+          }
+        ]
       },
       {
         "id": "famous.al_zawraa",
         "text": "الزوراء",
         "english": "al-Zawraa (Baghdad)",
         "standard": "الزوراء",
-        "noteAr": "لقب بغداد، سموها الزوراء لأن دجلة يزور (ينحني) عندها",
-        "note": "Baghdad's nickname al-Zawraa comes from the Tigris bending (yazurru) at the city",
-        "example": "بغداد الزوراء، دار السلام"
+        "noteAr": "الزوراء لقب بغداد، من الأزور يعني المائل، لأن دجلة ينعطف عندها",
+        "note": "Al-Zawraa is a name for Baghdad, from the Arabic for 'the slanting one', because the Tigris bends there",
+        "example": "بغداد الزوراء، دار السلام",
+        "noteSources": [
+          {
+            "title": "Al-Jumhara: zawra (Arabic lexicon)",
+            "titleAr": "الجمهرة: زوراء",
+            "url": "https://islamic-content.com/location/5540"
+          },
+          {
+            "title": "Riyadh Dictionary, King Salman Global Academy for Arabic Language: al-Zawraa",
+            "titleAr": "معجم الرياض، مجمع الملك سلمان العالمي للغة العربية: الزوراء",
+            "url": "https://dictionary.ksaa.gov.sa/result/%D8%A7%D9%8E%D9%84%D8%B2%D9%91%D9%8E%D9%88%D9%92%D8%B1%D9%8E%D8%A7%D8%A1"
+          }
+        ]
       },
       {
         "id": "famous.abu_nuwas_street",
         "text": "شارع أبو نؤاس",
         "english": "Abu Nuwas street",
         "standard": "شارع أبو نؤاس",
-        "noteAr": "شارع أبو نؤاس على دجلة، سمك مسقوف وكورنيش ومقاهي على النهر",
-        "note": "Abu Nuwas street runs along the Tigris with masgouf restaurants, a corniche and riverside cafes",
-        "example": "المسقوف على أبو نؤاس غير"
+        "noteAr": "شارع أبو نؤاس على الضفة الشرقية لدجلة، بكورنيشه ومطاعم المسكوف ومقاهي الشاي على النهر",
+        "note": "Abu Nuwas Street runs along the east bank of the Tigris, with its corniche, masgouf restaurants and riverside tea stalls",
+        "example": "المسقوف على أبو نؤاس غير",
+        "noteSources": [
+          {
+            "title": "Ri7lati: Abu Nuwas Street",
+            "titleAr": "رحلاتي: شارع أبو نؤاس",
+            "url": "https://ri7lati.com/en/place/abu-nuwas-street"
+          },
+          {
+            "title": "Visit Iraq: evening walks along Abu Nuwas, Baghdad's Tigris corniche",
+            "titleAr": "فزت العراق: مشي المساء على كورنيش أبو نؤاس",
+            "url": "https://visit-iraq.com/en/blog/evening-walks-along-abu-nuwas-baghdad-s-tigris-corniche-and-riverfront-tea-stall"
+          }
+        ]
       },
       {
         "id": "famous.taq_kisra",
         "text": "طاق كسرى",
         "english": "Taq Kisra (Arch of Ctesiphon)",
         "standard": "طاق كسرى",
-        "noteAr": "طاق كسرى في المدائن جنوب بغداد، أعلى قوس طيني باقٍ من العالم القديم",
-        "note": "Taq Kisra at Ctesiphon south of Baghdad is the tallest surviving mud-brick arch of the ancient world",
-        "example": "طاق كسرى من زمن الساسانيين"
+        "noteAr": "طاق كسرى في المدائن جنوب بغداد، أكبر قوس طوبي غير مسلّح في العالم، عرضه نحو ٢٥ متر وارتفاعه نحو ٣٥",
+        "note": "Taq Kisra at Ctesiphon, south of Baghdad, is the largest single-span vault of unreinforced brickwork in the world, about 25 m wide and 35 m high",
+        "example": "طاق كسرى من زمن الساسانيين",
+        "noteSources": [
+          {
+            "title": "World History Encyclopedia: Ctesiphon",
+            "titleAr": "الموسوعة العالمية للتاريخ: قطسيفون",
+            "url": "https://www.worldhistory.org/ctesiphon/"
+          },
+          {
+            "title": "Encyclopaedia Iranica: Ayvan-e Kesra",
+            "titleAr": "الموسوعة الإيرانية: إيوان كسرى",
+            "url": "https://www.iranicaonline.org/articles/ayvan-e-kesra-palace-of-kosrow-at-ctesiphon/"
+          }
+        ]
       },
       {
         "id": "famous.tahrir_square_iq",
         "text": "ساحة التحرير",
         "english": "Tahrir Square",
         "standard": "ساحة التحرير",
-        "noteAr": "ساحة التحرير، قلب بغداد، وفيها نصب الحرية للفنان جواد سليم",
-        "note": "Tahrir Square is the heart of Baghdad and holds Jawad Saleem's Freedom Monument",
-        "example": "نصب الحرية في ساحة التحرير من رموز بغداد"
+        "noteAr": "ساحة التحرير في وسط بغداد، وفيها نصب الحرية اللي صممه جواد سليم واكتمل سنة ١٩٦١",
+        "note": "Tahrir Square in central Baghdad holds the Freedom Monument, designed by Jawad Saleem and completed in 1961",
+        "example": "نصب الحرية في ساحة التحرير من رموز بغداد",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Freedom Monument (Baghdad)",
+            "titleAr": "ويكيبيديا: نصب الحرية (بغداد)",
+            "url": "https://en.wikipedia.org/wiki/Freedom_Monument_%28Baghdad%29"
+          },
+          {
+            "title": "Al Jazeera: the story of the Freedom Monument",
+            "titleAr": "الجزيرة نت: قصة نصب الحرية ببغداد",
+            "url": "https://www.aljazeera.net/arts/2021/7/16/%d9%81%d9%8a-%d8%a7%d9%84%d8%b0%d9%83%d8%b1%d9%89-60-%d9%84%d8%a5%d9%82%d8%a7%d9%85%d8%aa%d9%87-%d9%85%d8%a7-%d9%82%d8%b5%d8%a9-%d9%86%d8%b5%d8%a8-%d8%a7%d9%84%d8%ad%d8%b1%d9%8a%d8%a9"
+          }
+        ]
       },
       {
         "id": "famous.rashid_street",
         "text": "شارع الرشيد",
         "english": "Al-Rashid Street",
         "standard": "شارع الرشيد",
-        "noteAr": "شارع الرشيد، من أقدم شوارع بغداد التجارية، من أيام العهد العثماني",
-        "note": "Al-Rashid Street is among Baghdad's oldest commercial streets, dating to the Ottoman era",
-        "example": "شارع الرشيد قلب بغداد القديمة"
+        "noteAr": "شارع الرشيد من شوارع بغداد التجارية القديمة، شُقّ في أواخر العهد العثماني وكان مركز التجارة في العاصمة",
+        "note": "Al-Rashid Street is one of Baghdad's old commercial streets, laid out in the late Ottoman period, and was the trading heart of the capital",
+        "example": "شارع الرشيد قلب بغداد القديمة",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Al-Rashid Street, Baghdad",
+            "titleAr": "ويكيبيديا: شارع الرشيد ببغداد",
+            "url": "https://en.wikipedia.org/wiki/Al-Rashid_Street,_Baghdad"
+          },
+          {
+            "title": "Baghdad Cultural Centre: Al-Rashid Street in Iraqi national memory",
+            "titleAr": "المركز الثقافي البغدادي: شارع الرشيد في الذاكرة الوطنية",
+            "url": "https://babaghdad.com/%d8%b4%d8%a7%d8%b1%d8%b9-%d8%a7%d9%84%d8%b1%d8%b4%d9%8a%d8%af-%d9%81%d9%8a-%d8%a7%d9%84%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82/"
+          }
+        ]
       },
       {
         "id": "famous.karrada",
         "text": "الكرادة",
         "english": "Karrada",
         "standard": "الكرادة",
-        "noteAr": "الكرادة، من أشهر مناطق بغداد، فيها الأسواق والمطاعم على نهر دجلة",
-        "note": "Karrada is one of Baghdad's best-known districts, with markets and restaurants on the Tigris",
-        "example": "الكرادة داخل زحمة بالليل"
+        "noteAr": "الكرادة منطقة تجارية وسكنية على الجانب الشرقي من دجلة، فيها شوارع أسواق ومطاعم",
+        "note": "Karrada is a commercial and residential district on the east side of the Tigris, known for its shopping streets and restaurants",
+        "example": "الكرادة داخل زحمة بالليل",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Karrada",
+            "titleAr": "ويكيبيديا: الكرادة",
+            "url": "https://en.wikipedia.org/wiki/Karrada"
+          },
+          {
+            "title": "Muunie: Karrada District audio guide",
+            "titleAr": "ميوني: دليل حي الكرادة",
+            "url": "https://app.muunie.com/explore/baghdad-iq-karrada-district"
+          }
+        ]
       },
       {
         "id": "famous.mansour_baghdad",
