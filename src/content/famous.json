@@ -6214,8 +6214,8 @@
         "text": "وش لونك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "أشهر سؤال نجدي، حرفيًّا «ما لونك؟»",
-        "note": "The famous Najdi greeting, literally 'what's your colour?'",
+        "noteAr": "سؤال نجدي متداول، حرفيًّا «ما لونك؟»",
+        "note": "A common Najdi greeting, literally 'what's your colour?'",
         "example": "السلام عليكم، وش لونك؟ عساك طيب",
         "concept": "how_are_you"
       },
@@ -6234,8 +6234,8 @@
         "text": "أبشر",
         "english": "Consider it done",
         "standard": "سيتمّ ذلك",
-        "noteAr": "أشهر ردّ سعودي على أي طلب، وعد من غير تردّد",
-        "note": "The famous Saudi reply to any request, a promise with no hesitation",
+        "noteAr": "ردّ سعودي معروف على أي طلب، وعد من غير تردّد",
+        "note": "A well-known Saudi reply to any request, a promise with no hesitation",
         "example": "أبشر، بكرة توصلك",
         "concept": "with_pleasure"
       },
@@ -6324,8 +6324,8 @@
         "text": "يا طويل العمر",
         "english": "O long-lived one (respectful address)",
         "standard": "يا صاحب العمر الطويل",
-        "noteAr": "النداء النجدي الأصيل للاحترام، يُقال للكبير والضيف",
-        "note": "The classic Najdi respectful address, for elders and guests",
+        "noteAr": "نداء نجدي للاحترام، يُقال للكبير والضيف",
+        "note": "A Najdi respectful address, for elders and guests",
         "example": "يا طويل العمر، تفضل القهوة جاهزة."
       },
       {
@@ -6335,25 +6335,61 @@
         "standard": "حي الطريف بالدرعية",
         "noteAr": "المباني الطينية القديمة في الدرعية، أول عاصمة للدولة السعودية، تراث عالمي",
         "note": "At-Turaif in Diriyah, the mudbrick quarter of the first Saudi capital, is a UNESCO World Heritage site",
-        "example": "حي الطريف من أجمل الأماكن التراثية في الرياض"
+        "example": "حي الطريف من الأماكن التراثية في الدرعية",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage: At-Turaif District in ad-Dir'iyah",
+            "titleAr": "اليونسكو: حي الطريف في الدرعية",
+            "url": "https://whc.unesco.org/en/list/1329/"
+          },
+          {
+            "title": "Wikipedia: Diriyah",
+            "titleAr": "ويكيبيديا: الدرعية",
+            "url": "https://en.wikipedia.org/wiki/Diriyah"
+          }
+        ]
       },
       {
         "id": "famous.kingdom_tower",
         "text": "برج المملكة",
         "english": "Kingdom Centre Tower",
         "standard": "برج المملكة",
-        "noteAr": "أشهر برج في الرياض، شكله فاتورة مفتوحة من فوق، فيه جسر مشاهدة على ارتفاع ٣٠٠ متر",
-        "note": "The Kingdom Centre is Riyadh's most famous tower, with its open inverted arch and 300-metre sky bridge",
-        "example": "برج المملكة من علامات الرياض الحديثة"
+        "noteAr": "من أشهر معالم الرياض، شكله فاتورة مفتوحة من فوق، وفيه جسر مشاهدة في أعلى البرج",
+        "note": "One of Riyadh's best-known landmarks, with its inverted arch and a sky bridge at the top",
+        "example": "برج المملكة من علامات الرياض الحديثة",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Kingdom Centre",
+            "titleAr": "ويكيبيديا: برج المملكة",
+            "url": "https://en.wikipedia.org/wiki/Kingdom_Centre"
+          },
+          {
+            "title": "Visit Saudi: Kingdom Centre",
+            "titleAr": "روح السعودية: برج المملكة",
+            "url": "https://www.visitsaudi.com/en/riyadh/attractions/kingdom-centre"
+          }
+        ]
       },
       {
         "id": "famous.wadi_hanifa",
         "text": "وادي حنيفة",
         "english": "Wadi Hanifa",
         "standard": "وادي حنيفة",
-        "noteAr": "وادي حنيفة الوادي التاريخي اللي يخترق الرياض، متنفس أهلها في الويكند",
-        "note": "Wadi Hanifa is the historic valley running through Riyadh, where families walk on weekends",
-        "example": "الجمعة العوائل تمشي في وادي حنيفة"
+        "noteAr": "وادي حنيفة الوادي التاريخي اللي يخترق الرياض، وأكبر متنزه مفتوح في السعودية",
+        "note": "Wadi Hanifa is the historic valley running through Riyadh, and the largest open park in Saudi Arabia",
+        "example": "العوائل تتنزه في وادي حنيفة",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Wadi Hanifa",
+            "titleAr": "ويكيبيديا: وادي حنيفة",
+            "url": "https://en.wikipedia.org/wiki/Wadi_Hanifa"
+          },
+          {
+            "title": "Saudipedia: Wadi Hanifa",
+            "titleAr": "سعوديبيديا: وادي حنيفة",
+            "url": "https://saudipedia.com/%D9%88%D8%A7%D8%AF%D9%8A-%D8%AD%D9%86%D9%8A%D9%81%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.souk_al_zal",
@@ -6362,16 +6398,40 @@
         "standard": "سوق الزل",
         "noteAr": "سوق الزل في الرياض القديمة، سوق البشت والعود والتراث من 1901",
         "note": "Souk al-Zal in old Riyadh has sold bishts, oud and heritage goods since 1901",
-        "example": "البشت من سوق الزل"
+        "example": "البشت من سوق الزل",
+        "noteSources": [
+          {
+            "title": "Wikipedia (ar): Souq al-Zal",
+            "titleAr": "ويكيبيديا: سوق الزل",
+            "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%82_%D8%A7%D9%84%D8%B2%D9%84"
+          },
+          {
+            "title": "Asharq Al-Awsat: Souq al-Zal, a Saudi destination",
+            "titleAr": "الشرق الأوسط: سوق الزل وجهة سعودية للتبضع",
+            "url": "https://aawsat.com/home/article/3590516/%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B2%D9%84-%D9%88%D8%AC%D9%87%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D8%A8%D8%B6%D8%B9-%D8%A8%D9%8A%D9%86-%D8%AC%D9%86%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE"
+          }
+        ]
       },
       {
         "id": "famous.edge_of_world",
         "text": "حافة العالم",
         "english": "the Edge of the World (Jebel Fihrayn)",
         "standard": "حافة العالم",
-        "noteAr": "حافة العالم، مطل صخري قريب من الرياض، يطل على سهول لا نهائية",
-        "note": "The Edge of the World is a cliff near Riyadh overlooking endless plains",
-        "example": "الغروب من حافة العالم منظر ما يتنسى"
+        "noteAr": "حافة العالم، مطل صخري على جبل طويق قريب من الرياض، يطل على وادٍ عميق وصحراء واسعة",
+        "note": "The Edge of the World is a cliff on the Tuwaiq escarpment near Riyadh, overlooking a deep valley and open desert",
+        "example": "الغروب من حافة العالم منظر ما يتنسى",
+        "noteSources": [
+          {
+            "title": "Visit Saudi: Edge of the World",
+            "titleAr": "روح السعودية: حافة العالم",
+            "url": "https://www.visitsaudi.com/en/riyadh/attractions/edge-of-the-world"
+          },
+          {
+            "title": "Saudi Ministry of Culture (Dalil al-Durr): Edge of the World",
+            "titleAr": "دليل الدر: حافة العالم",
+            "url": "https://aldalila.moc.gov.sa/en/route-detail/96864ce0-51cc-11ec-ba66-072272338dab/grid"
+          }
+        ]
       },
       {
         "id": "famous.diriyah",
@@ -6380,7 +6440,19 @@
         "standard": "الدرعية",
         "noteAr": "الدرعية، عاصمة الدولة السعودية الأولى، وحي الطريف فيها مسجل في اليونسكو",
         "note": "Diriyah was the first Saudi state's capital, and its At-Turaif district is UNESCO-listed",
-        "example": "الدرعية على ضفة وادي حنيفة"
+        "example": "الدرعية على ضفة وادي حنيفة",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Diriyah",
+            "titleAr": "ويكيبيديا: الدرعية",
+            "url": "https://en.wikipedia.org/wiki/Diriyah"
+          },
+          {
+            "title": "UNESCO World Heritage: At-Turaif District in ad-Dir'iyah",
+            "titleAr": "اليونسكو: حي الطريف في الدرعية",
+            "url": "https://whc.unesco.org/en/list/1329/"
+          }
+        ]
       },
       {
         "id": "famous.buraidah",
@@ -6389,16 +6461,40 @@
         "standard": "بريدة",
         "noteAr": "بريدة، عاصمة القصيم، ومهرجان تمورها من أكبر أسواق التمور في العالم",
         "note": "Buraidah is Qassim's capital, and its dates festival among the world's largest date markets",
-        "example": "موسم تمور بريدة يجمع الناس من كل مكان"
+        "example": "موسم تمور بريدة يجمع الناس من كل مكان",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Buraydah",
+            "titleAr": "ويكيبيديا: بريدة",
+            "url": "https://en.wikipedia.org/wiki/Buraydah"
+          },
+          {
+            "title": "Saudipedia: Buraidah Dates Carnival",
+            "titleAr": "سعوديبيديا: كرنفال بريدة للتمور",
+            "url": "https://saudipedia.com/%D9%83%D8%B1%D9%86%D9%81%D8%A7%D9%84-%D8%A8%D8%B1%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%AA%D9%85%D9%88%D8%B1"
+          }
+        ]
       },
       {
         "id": "famous.kharj",
         "text": "الخرج",
         "english": "Al-Kharj",
         "standard": "الخرج",
-        "noteAr": "الخرج، محافظة جنوب الرياض، مشهورة بمزارعها وعيونها القديمة",
-        "note": "Al-Kharj, south of Riyadh, is known for its farms and old springs",
-        "example": "الخرج تشتهر بمزارع الألبان"
+        "noteAr": "الخرج، محافظة جنوب شرق الرياض، مشهورة بمزارعها وعيونها",
+        "note": "Al-Kharj, southeast of Riyadh, is known for its farms and springs",
+        "example": "الخرج تشتهر بمزارع الألبان",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Al-Kharj",
+            "titleAr": "ويكيبيديا: الخرج",
+            "url": "https://en.wikipedia.org/wiki/Al-Kharj"
+          },
+          {
+            "title": "Saudipedia: Al-Kharj Governorate",
+            "titleAr": "سعوديبيديا: محافظة الخرج",
+            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%AE%D8%B1%D8%AC"
+          }
+        ]
       },
       {
         "id": "famous.unaizah",
@@ -6407,7 +6503,19 @@
         "standard": "عنيزة",
         "noteAr": "عنيزة، ثاني مدن القصيم، مشهورة بمهرجان التمور",
         "note": "Unaizah, Qassim's second city, is known for its dates festival",
-        "example": "تمور عنيزة من أفضل التمور"
+        "example": "عنيزة فيها مهرجان تمور كل سنة",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Unaizah",
+            "titleAr": "ويكيبيديا: عنيزة",
+            "url": "https://en.wikipedia.org/wiki/Unaizah"
+          },
+          {
+            "title": "Saudipedia: Unaizah Governorate",
+            "titleAr": "سعوديبيديا: محافظة عنيزة",
+            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B9%D9%86%D9%8A%D8%B2%D8%A9"
+          }
+        ]
       }
     ],
     "hij": [
