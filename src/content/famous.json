@@ -5934,9 +5934,21 @@
         "text": "شطّ العرب",
         "english": "Shatt al-Arab",
         "standard": "شطّ العرب",
-        "noteAr": "النهر اللي بيتكوّن من دجلة والفرات، قلب البصرة",
-        "note": "The river formed by the Tigris and Euphrates, the heart of Basra",
-        "example": "عالمغرب نتمشّى على شطّ العرب"
+        "noteAr": "النهر اللي بيتكوّن عند القرنة من التقاء دجلة والفرات، وطول الجزء اللي منه شط العرب حوالي ٢٠٠ كم، وهو شريان البصرة",
+        "note": "The river formed at Al-Qurnah where the Tigris meets the Euphrates, about 200 km long, the waterway Basra sits on",
+        "example": "عالمغرب نتمشّى على شطّ العرب",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Shatt al-Arab",
+            "titleAr": "ويكيبيديا: شط العرب",
+            "url": "https://en.wikipedia.org/wiki/Shatt_al-Arab"
+          },
+          {
+            "title": "Inventory of Shared Water Resources in Western Asia, ch. 5: Shatt al-Arab",
+            "titleAr": "سجل الموارد المائية المشتركة في غرب آسيا، الفصل الخامس",
+            "url": "https://waterinventory.org/sites/waterinventory.org/files/chapters/Chapter-05-Shatt-al-Arab-Karkheh-and-Karun-Rivers-web_0.pdf"
+          }
+        ]
       },
       {
         "id": "famous.hech",
@@ -5963,8 +5975,8 @@
         "text": "ماكو",
         "english": "There isn't",
         "standard": "لا يوجد",
-        "noteAr": "كلمة عراقية شهيرة للنفي",
-        "note": "A famous Iraqi word for 'none'",
+        "noteAr": "كلمة عراقية للنفي",
+        "note": "The Iraqi word for 'none'",
         "example": "ماكو مشكلة، باچر نسوّيها",
         "concept": "none"
       },
@@ -5973,8 +5985,8 @@
         "text": "أكو",
         "english": "There is",
         "standard": "يوجد",
-        "noteAr": "العكس المشهور ل«ماكو»",
-        "note": "The famous opposite of 'maku'",
+        "noteAr": "عكس «ماكو»",
+        "note": "The opposite of 'maku'",
         "example": "أكو سمك مسكوف اليوم؟",
         "concept": "there_is"
       },
@@ -6002,35 +6014,71 @@
         "text": "المسقوف",
         "english": "Iraqi grilled fish",
         "standard": "السمك المشوي العراقي",
-        "noteAr": "أشهر أكلة عراقية، والبصرة أهل السمك أول ناس تعرفه",
-        "note": "Iraq's most famous dish, and Basra's fish people know it best",
-        "example": "البصرة بلا مسقوف على شط العرب؟ ما تصير!"
+        "noteAr": "كرب نهري متبّل ومشوي على نار مكشوفة، ويعتبرونه الطبق الوطني في العراق، والبصرة من مدنه",
+        "note": "Freshwater carp seasoned and grilled over an open fire, widely considered Iraq's national dish, and Basra is one of its home cities",
+        "example": "البصرة بلا مسقوف على شط العرب؟ ما تصير!",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Masgouf",
+            "titleAr": "ويكيبيديا: المسكوف",
+            "url": "https://en.wikipedia.org/wiki/Masgouf"
+          },
+          {
+            "title": "NPR: The Slow Destruction of Masgouf, an Iraqi National Dish (2017)",
+            "titleAr": "NPR: المسكوف الطبق الوطني العراقي (٢٠١٧)",
+            "url": "https://www.npr.org/sections/thesalt/2017/11/06/559839815/the-slow-destruction-of-much-loved-masgouf-an-iraqi-national-dish"
+          }
+        ]
       },
       {
         "id": "famous.basra_dates",
         "text": "تمور البصرة",
         "english": "Basra dates",
         "standard": "تمور البصرة",
-        "noteAr": "البصرة كانت أكبر بستان نخيل في العالم، والتمر البصري من أفخر الأنواع",
-        "note": "Basra was once home to the world's largest date-palm groves, and its dates are among the finest",
-        "example": "الحلو البصري ما يتعوض"
+        "noteAr": "منطقة شط العرب كان فيها أكبر غابة نخيل في العالم، ١٧-١٨ مليون نخلة في السبعينات، وتمور البصرة أنواعها معروفة مثل الحلاوي والخضراوي والبرحي",
+        "note": "The Shatt al-Arab region held the largest date-palm forest in the world, 17-18 million palms in the mid-1970s, and Basra's dates include well-known varieties such as Hillawi, Khadrawi and Barhee",
+        "example": "الحلو البصري ما يتعوض",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Shatt al-Arab",
+            "titleAr": "ويكيبيديا: شط العرب",
+            "url": "https://en.wikipedia.org/wiki/Shatt_al-Arab"
+          },
+          {
+            "title": "Middle East Eye: Date growing crisis in Iraq's 'black land' (2021)",
+            "titleAr": "ميدل إيست آي: أزمة النخيل في البصرة (٢٠٢١)",
+            "url": "https://www.middleeasteye.net/discover/date-growing-persists-iraqs-basra-despite-war-and-environmental-crisis"
+          }
+        ]
       },
       {
         "id": "famous.al_ahwar",
         "text": "الأهوار",
         "english": "the Mesopotamian Marshes",
         "standard": "الأهوار",
-        "noteAr": "جنات الماء والبردي جنوب العراق قرب البصرة، بيوت القصب والمشحوف، تراث عالمي",
-        "note": "The Ahwar marshes south of Basra, with their reed houses and mashoof canoes, are a UNESCO World Heritage site",
-        "example": "أهل الأهوار عايشين على الصيد والجاموس"
+        "noteAr": "الأهوار جنوب العراق، واحدة من أكبر الدلتات الداخلية في العالم، وعلى لائحة اليونسكو، وبيوت القصب والبردي فيها «المضيف» تراث عالمي كمان",
+        "note": "The Ahwar marshes of southern Iraq, one of the world's largest inland deltas, are UNESCO-listed, and the reed-and-papyrus mudhif built there is UNESCO intangible heritage",
+        "example": "أهل الأهوار عايشين على الصيد والجاموس",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage: The Ahwar of Southern Iraq",
+            "titleAr": "اليونسكو: أهوار جنوب العراق",
+            "url": "https://whc.unesco.org/en/list/1481/"
+          },
+          {
+            "title": "UNESCO Intangible Heritage: Traditional craft skills and arts of Al-Mudhif building",
+            "titleAr": "اليونسكو: فنون بناء المضيف",
+            "url": "https://ich.unesco.org/en/RL/traditional-craft-skills-and-arts-of-al-mudhif-building-01950"
+          }
+        ]
       },
       {
         "id": "famous.basra_corniche",
         "text": "كورنيش البصرة",
         "english": "the Basra corniche",
         "standard": "كورنيش البصرة",
-        "noteAr": "كورنيش البصرة على شط العرب، سهرات العوائل البصرية كل ليلة",
-        "note": "The Basra corniche runs along Shatt al-Arab, where Basrawi families spend their evenings",
+        "noteAr": "كورنيش البصرة على شط العرب، وفيه يمشي أهل البصرة بالليل",
+        "note": "The Basra corniche runs along the Shatt al-Arab, where Basrawis walk in the evening",
         "example": "بالليل الكورنيش يتعب عالم"
       },
       {
@@ -6038,54 +6086,126 @@
         "text": "الزبير",
         "english": "Zubair",
         "standard": "الزبير",
-        "noteAr": "الزبير غرب البصرة، مدينة قديمة بأسوار وآثار، من أقدم مدن العراق الإسلامية",
-        "note": "Zubair west of Basra is a walled old town, one of Iraq's earliest Islamic cities",
-        "example": "الزبير أقدم مدن العراق الإسلامية"
+        "noteAr": "الزبير جنوب البصرة، أسسها مهاجرون نجديون سنة ١٠٠٣ هـ، وفيها قبر الزبير بن العوام، وصارت جزء من البصرة الكبيرة",
+        "note": "Az Zubair, just south of Basra, was founded in 1003 AH as a Najdi settlement, holds the grave of Zubair ibn al-Awwam, and has merged into greater Basra",
+        "example": "الزبير صارت جزء من البصرة الكبيرة",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Az Zubayr",
+            "titleAr": "ويكيبيديا: الزبير",
+            "url": "https://en.wikipedia.org/wiki/Az_Zubayr"
+          },
+          {
+            "title": "The Old City of Al Zubair, 1571-1882 (Bulletin of Geography)",
+            "titleAr": "المدينة القديمة في الزبير ١٥٧١-١٨٨٢",
+            "url": "https://bazhum.muzhp.pl/media/texts/bulletin-of-geography-socio-economic-series/2015-numer-27/greg02_firas_NWSe7fi.pdf"
+          }
+        ]
       },
       {
         "id": "famous.abu_al_khaseeb",
         "text": "أبو الخصيب",
         "english": "Abu Al-Khaseeb",
         "standard": "أبو الخصيب",
-        "noteAr": "أبو الخصيب، قضاء النخيل والتمور على شط العرب جنوب البصرة",
-        "note": "Abu Al-Khaseeb is the palm and date district on Shatt Al-Arab south of Basra",
-        "example": "نخيل أبو الخصيب على طول الشط"
+        "noteAr": "أبو الخصيب، قضاء النخيل والتمور على شط العرب جنوب البصرة، وكان مركز تقليدي لصناعة المشحوف",
+        "note": "Abu Al-Khaseeb, the palm and date district on the Shatt al-Arab south of Basra, long a traditional center for building mashoof canoes",
+        "example": "نخيل أبو الخصيب على طول الشط",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Abu Al-Khaseeb",
+            "titleAr": "ويكيبيديا: أبو الخصيب",
+            "url": "https://en.wikipedia.org/wiki/Abu_Al-Khaseeb"
+          },
+          {
+            "title": "Middle East Eye: Date growing crisis in Iraq's 'black land' (2021)",
+            "titleAr": "ميدل إيست آي: أزمة النخيل في البصرة (٢٠٢١)",
+            "url": "https://www.middleeasteye.net/discover/date-growing-persists-iraqs-basra-despite-war-and-environmental-crisis"
+          }
+        ]
       },
       {
         "id": "famous.qurna",
         "text": "القرنة",
         "english": "Al-Qurna",
         "standard": "القرنة",
-        "noteAr": "القرنة، ملتقى دجلة والفرات، وفيها شجرة آدم المشهورة",
-        "note": "Al-Qurna is where the Tigris and Euphrates meet, home of the famous Adam's Tree",
-        "example": "عند القرنة يصير شط العرب"
+        "noteAr": "القرنة على ٧٤ كم شمال غرب البصرة، وعندها يلتقي دجلة والفرات فيصير شط العرب، وفيها «شجرة آدم» اللي بيحكون إنها شجرة المعرفة",
+        "note": "Al-Qurnah, about 74 km northwest of Basra, is where the Tigris and Euphrates meet to form the Shatt al-Arab; its 'Adam's Tree' is shown to visitors as the Tree of Knowledge",
+        "example": "عند القرنة يصير شط العرب",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Al-Qurnah",
+            "titleAr": "ويكيبيديا: القرنة",
+            "url": "https://en.wikipedia.org/wiki/Al-Qurnah"
+          },
+          {
+            "title": "Atlas Obscura: The Tree of Knowledge in Qurna",
+            "titleAr": "أطلس أوبسكورا: شجرة المعرفة في القرنة",
+            "url": "https://www.atlasobscura.com/places/tree-knowledge"
+          }
+        ]
       },
       {
         "id": "famous.fao",
         "text": "الفاو",
         "english": "Al-Faw",
         "standard": "الفاو",
-        "noteAr": "الفاو، آخر مدن العراق على الخليج، عند مصب شط العرب",
-        "note": "Al-Faw is Iraq's last town on the Gulf, at the mouth of Shatt Al-Arab",
-        "example": "من الفاو يبدأ الخليج"
+        "noteAr": "الفاو، مدينة ميناء على شبه جزيرة الفاو عند مصب شط العرب على الخليج، على نحو ١٠٠ كم جنوب شرق البصرة",
+        "note": "Al-Faw, a port town on the Al-Faw peninsula where the Shatt al-Arab reaches the Gulf, about 100 km southeast of Basra",
+        "example": "من الفاو يبدأ الخليج",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Al-Faw",
+            "titleAr": "ويكيبيديا: الفاو",
+            "url": "https://en.wikipedia.org/wiki/Al-Faw"
+          },
+          {
+            "title": "Arab News: Al-Faw peninsula, 30 years on (2018)",
+            "titleAr": "عرب نيوز: شبه جزيرة الفاو (٢٠١٨)",
+            "url": "https://www.arabnews.com/middle-east/al-faw-peninsula-30-years-on-and-ghosts-of-the-iraq-iran-war-remain-1358996"
+          }
+        ]
       },
       {
         "id": "famous.al_hartha",
         "text": "الهارثة",
         "english": "Al-Hartha",
         "standard": "الهارثة",
-        "noteAr": "الهارثة، قضاء شمال البصرة على شط العرب، أرض النخيل",
-        "note": "Al-Hartha is a district north of Basra on the Shatt al-Arab, land of date palms",
-        "example": "الهارثة كلها بساتين نخيل"
+        "noteAr": "الهارثة، قضاء شمال البصرة على شط العرب، وبساتين النخيل والفواكه على الضفاف",
+        "note": "Al-Hartha, a district just north of Basra on the Shatt al-Arab, with palm and fruit orchards along the banks",
+        "example": "الهارثة كلها بساتين نخيل",
+        "noteSources": [
+          {
+            "title": "Basrawi Encyclopedia: Al-Hartha district",
+            "titleAr": "موسوعة بصراوي: قضاء الهارثة",
+            "url": "https://wiki.basrawe.com/index.php/%D9%82%D8%B6%D8%A7%D8%A1_%D8%A7%D9%84%D9%87%D8%A7%D8%B1%D8%AB%D8%A9"
+          },
+          {
+            "title": "Lughat al-Arab magazine (1911), Basra province survey",
+            "titleAr": "مجلة لغة العرب (١٩١١): لواء البصرة",
+            "url": "https://ftp.shamela.ws/book/36540/4802"
+          }
+        ]
       },
       {
         "id": "famous.al_ashar",
         "text": "العشار",
         "english": "Al-Ashar",
         "standard": "العشار",
-        "noteAr": "العشار، قلب البصرة التجاري القديم على شط العرب",
-        "note": "Al-Ashar is the old commercial heart of Basra on the Shatt al-Arab",
-        "example": "سوق العشار من أقدم أسواق البصرة"
+        "noteAr": "العشار، المركز التجاري التاريخي للبصرة، على نهر العشار اللي يصب في شط العرب",
+        "note": "Al-Ashar, Basra's historic commercial center, on the Ashar creek where it meets the Shatt al-Arab",
+        "example": "سوق العشار من أقدم أسواق البصرة",
+        "noteSources": [
+          {
+            "title": "Basrawi Encyclopedia: Al-Ashar",
+            "titleAr": "موسوعة بصراوي: العشار",
+            "url": "https://wiki.basrawe.com/index.php/%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%B1"
+          },
+          {
+            "title": "VisitBasra: Ashar souks and canals",
+            "titleAr": "فيزيت بصرة: أسواق العشار",
+            "url": "https://visitbasra.com/city/ashar-souks-and-canals/"
+          }
+        ]
       }
     ],
     "naj": [
