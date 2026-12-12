@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the one hundred and sixty-nine scoped context notes at two sources each', () => {
+  it('keeps the one hundred and seventy-nine scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], 
@@ -55,6 +55,10 @@ describe('note source metadata', () => {
       ['mos', 'famous.nineveh'], ['mos', 'famous.nabi_yunus'], ['mos', 'famous.bashtabiya'],
       ['mos', 'famous.mar_behnam'], ['mos', 'famous.telafar'], ['mos', 'famous.hatra'],
       ['mos', 'famous.bashiqa'], ['mos', 'famous.sinjar'], ['mos', 'famous.hammam_al_alil'],
+      ['bas', 'famous.shatt_el_3arab'], ['bas', 'famous.masgouf'], ['bas', 'famous.basra_dates'],
+      ['bas', 'famous.al_ahwar'], ['bas', 'famous.zubair'], ['bas', 'famous.abu_al_khaseeb'],
+      ['bas', 'famous.qurna'], ['bas', 'famous.fao'], ['bas', 'famous.al_hartha'],
+      ['bas', 'famous.al_ashar'],
       ['shm', 'famous.jubbah'],
       ['kuw', 'famous.chetheh'], ['kuw', 'famous.abraj_al_kuwait'], ['kuw', 'famous.failaka'], ['kuw', 'famous.kuwait_grand_mosque'], ['kuw', 'famous.jahra'],
       ['emi', 'famous.al_ain'], ['emi', 'famous.fujairah'], ['qat', 'famous.zubarah'], ['bah', 'famous.bahrain_fort'], ['bah', 'famous.muharraq'], ['oma', 'famous.bahla_fort'], ['dho', 'famous.ubar'], ['dho', 'famous.al_baleed'], ['dho', 'famous.jabal_samhan'],
