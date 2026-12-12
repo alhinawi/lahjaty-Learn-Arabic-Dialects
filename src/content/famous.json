@@ -5571,17 +5571,29 @@
         "text": "قُلتو",
         "english": "I said",
         "standard": "قلتُ",
-        "noteAr": "الموصلية من لهجات «قِلتو»، وبتحافظ على القاف",
-        "note": "Mosul is a 'qeltu' dialect that keeps the Q",
-        "example": "قُلتو لك تعال بكرة"
+        "noteAr": "الموصلية من لهجات «قِلتو» اللي تحافظ على القاف، و«قُلتو» نفسها معناها قلت",
+        "note": "Mosul Arabic is a 'qeltu' dialect that keeps the q; qeltu itself means 'I said'",
+        "example": "قُلتو لك تعال بكرة",
+        "noteSources": [
+          {
+            "title": "Accent levelling and maintenance in Maslawi Arabic (Newcastle ARECLS)",
+            "titleAr": "المستوى اللهجي في العربية الموصلية (نيوكاسل)",
+            "url": "https://research.ncl.ac.uk/media/sites/researchwebsites/arecls/Accent%20levelling%20and%20maintenance%20in%20maslawi%20Arabic%20A%20preliminary%20investigation.pdf"
+          },
+          {
+            "title": "Arabic Dialects of Mesopotamia (survey, Blanc/Jastrow)",
+            "titleAr": "لهجات العربية في بلاد النهرين (مسح)",
+            "url": "https://skriftarv.no/aratale/52_Mesopotamia.pdf"
+          }
+        ]
       },
       {
         "id": "famous.ghah",
         "text": "غاح",
         "english": "He went (Mosul R)",
         "standard": "ذهب",
-        "noteAr": "الموصلي بينطق الراء قريبة من الغين، فـ«راح» تبقى «غاح»، ودي أشهر علاماته",
-        "note": "Mosulis say R close to a French R, so \"rah\" sounds like \"ghah\", their best-known mark",
+        "noteAr": "الموصلي بينطق الراء قريبة من الغين، فـ«راح» تبقى «غاح»",
+        "note": "Mosulis say R close to a French R, so \"rah\" sounds like \"ghah\"",
         "example": "غاح للسوق وغجع بسُرعة"
       },
       {
@@ -5599,9 +5611,21 @@
         "text": "كُبّة الموصل",
         "english": "Mosul kibbeh",
         "standard": "كبّة الموصل",
-        "noteAr": "كبّة مدوّرة وكبيرة، من أشهر أكلات العراق",
-        "note": "Big round kibbeh, one of Iraq's best-known dishes",
-        "example": "ما أطيب من كُبّة الموصل بالشتا"
+        "noteAr": "قرص كبير مدوّر مفلطح من البرغل واللحم، من أشهر أكلات العراق، ومسماة على الموصل",
+        "note": "A large, flat round bulgur-and-meat pie, one of Iraq's best-known dishes, named after Mosul",
+        "example": "ما أطيب من كُبّة الموصل بالشتا",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Kibbeh",
+            "titleAr": "ويكيبيديا: الكبة",
+            "url": "https://en.wikipedia.org/wiki/Kibbeh"
+          },
+          {
+            "title": "Foodish, ANU Museum: Kubba Mosul",
+            "titleAr": "متحف الشعب اليهودي: كبة موصل",
+            "url": "https://foodish.anumuseum.org.il/en/recipe/iraqi-kubba-mosul/"
+          }
+        ]
       },
       {
         "id": "famous.kullish",
@@ -5618,8 +5642,8 @@
         "text": "شلونك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "التحية العراقية المشهورة",
-        "note": "The famous Iraqi greeting",
+        "noteAr": "التحية العراقية",
+        "note": "The Iraqi greeting",
         "example": "شلونك يا خوي، شلون الشغل؟",
         "concept": "how_are_you"
       },
@@ -5648,8 +5672,8 @@
         "text": "خوش",
         "english": "Good",
         "standard": "جيّد",
-        "noteAr": "مدح عراقي مشهور",
-        "note": "Famous Iraqi praise",
+        "noteAr": "مدح عراقي",
+        "note": "Iraqi praise",
         "example": "خوش شغل، الله يعطيك العافية",
         "concept": "good"
       },
@@ -5658,8 +5682,8 @@
         "text": "أكو ماكو",
         "english": "There is / there isn't",
         "standard": "يوجد / لا يوجد",
-        "noteAr": "الثنائية الموصلية الأشهر: أكو للوجود وماكو للعدم",
-        "note": "The classic Mosuli pair: aku for there is, maku for there isn't",
+        "noteAr": "أكو للوجود وماكو للعدم",
+        "note": "aku for there is, maku for there isn't",
         "example": "أكو چاي بالبيت؟ ماكو، خلص.",
         "concept": "there_is"
       },
@@ -5668,90 +5692,210 @@
         "text": "المنارة الحدباء",
         "english": "Al-Hadba Minaret",
         "standard": "منارة الجامع النوري",
-        "noteAr": "مئذنة الجامع النوري المايلة، أشهر معلم في الموصل من ٨٠٠ سنة",
-        "note": "The leaning Al-Hadba minaret of the Al-Nuri Mosque has been Mosul's most famous landmark for 800 years",
-        "example": "الحدباء كانت على صدر العملة العراقية زمان"
+        "noteAr": "منارة الجامع النوري المايلة، بناها نور الدين سنة ١١٧٢ وطولها ٤٥ متر، وكانت مايلة من القرن الرابع عشر فسمّوها «الحدباء»، وهدّمها داعش سنة ٢٠١٧",
+        "note": "The leaning minaret of the Al-Nuri Mosque, built by Nur al-Din in 1172 and 45 m tall. It was already leaning by the 14th century, which earned it the name 'the hunchback'; ISIL destroyed it in 2017",
+        "example": "الحدباء كانت على صدر العملة العراقية زمان",
+        "noteSources": [
+          {
+            "title": "UNESCO: Al-Hadba minaret",
+            "titleAr": "يونسكو: منارة الحدباء",
+            "url": "https://www.unesco.org/en/revive-mosul/al-hadba-minaret"
+          },
+          {
+            "title": "Wikipedia: Great Mosque of al-Nuri, Mosul",
+            "titleAr": "ويكيبيديا: الجامع النوري الكبير في الموصل",
+            "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_al-Nuri,_Mosul"
+          }
+        ]
       },
       {
         "id": "famous.nineveh",
         "text": "نينوى",
         "english": "ancient Nineveh",
         "standard": "نينوى",
-        "noteAr": "عاصمة الإمبراطورية الآشورية، أطلالها على الضفة الشرقية للموصل",
-        "note": "The ruins of Nineveh, capital of the Assyrian Empire, lie on Mosul's eastern bank",
-        "example": "الموصل مدينة على أرض نينوى"
+        "noteAr": "أطلال نينوى، عاصمة الإمبراطورية الآشورية، على الضفة الشرقية لدجلة مقابل الموصل",
+        "note": "The ruins of Nineveh, capital of the Assyrian Empire, lie on the east bank of the Tigris opposite Mosul",
+        "example": "الموصل مدينة على أرض نينوى",
+        "noteSources": [
+          {
+            "title": "Mosul Cultural Museum: Nineveh",
+            "titleAr": "متحف الموصل الحضاري: نينوى",
+            "url": "https://archeologie.culture.gouv.fr/mossoul-museum/en/nineveh-1"
+          },
+          {
+            "title": "Heidelberg University: Nineveh History",
+            "titleAr": "جامعة هايدلبرغ: تاريخ نينوى",
+            "url": "https://ninive.uni-heidelberg.de/nin_history_en.html"
+          }
+        ]
       },
       {
         "id": "famous.nabi_yunus",
         "text": "جامع النبي يونس",
         "english": "the Nabi Yunus shrine",
         "standard": "جامع النبي يونس",
-        "noteAr": "مرقد النبي يونس على تل التوبة في الموصل، معلم إسلامي ومسيحي ويهودي مع بعض",
-        "note": "The Nabi Yunus shrine on Tell al-Tawba in Mosul was a sacred site for Muslims, Christians and Jews alike",
-        "example": "النبي يونس من رموز الموصل عبر التاريخ"
+        "noteAr": "مرقد النبي يونس على تل النبي يونس بالموصل، كان مقدّس عند المسلمين والمسيحيين واليهود، وهدّمه داعش سنة ٢٠١٤",
+        "note": "The Nabi Yunus shrine on Tell Nabi Yunus in Mosul was sacred to Muslims, Christians and Jews alike; ISIL destroyed it in 2014",
+        "example": "النبي يونس من رموز الموصل عبر التاريخ",
+        "noteSources": [
+          {
+            "title": "Chaldean News: Jewish Shrines in Iraq, A Shared Heritage (2025)",
+            "titleAr": "كلدان نيوز: المزارات اليهودية في العراق (٢٠٢٥)",
+            "url": "https://www.chaldeannews.com/2025-content/2025/8/30/jewish-shrines-in-iraq-a-shared-heritage"
+          },
+          {
+            "title": "Our Christian Heritage: Traditional Grave of the Prophet Jonah",
+            "titleAr": "تراثنا المسيحي: القبر التقليدي للنبي يونس",
+            "url": "https://christianheritage.info/places/iraq/nineveh-governorate/qaryat-ash-shahid-yunis-as-sabawi/grave-1/traditional-grave-of-the-prophet-jonah/"
+          }
+        ]
       },
       {
         "id": "famous.bashtabiya",
         "text": "قلعة باشطابيا",
         "english": "Bashtabiya Castle",
         "standard": "قلعة باشطابيا",
-        "noteAr": "قلعة باشطابيا على دجلة في الموصل القديمة، من حصون المدينة التاريخية",
-        "note": "Bashtabiya Castle stands on the Tigris in old Mosul, one of the city's historic forts",
-        "example": "باشطابيا واقفة على النهر من مئات السنين"
+        "noteAr": "قلعة من القرن الثاني عشر على الضفة اليمنى لدجلة، من سور الموصل وواحدة من سبع قلاع فيه، فجّرها داعش سنة ٢٠١٥",
+        "note": "A 12th-century castle on the right bank of the Tigris, part of Mosul's city wall and one of seven castles in it; ISIL blew it up in 2015",
+        "example": "باشطابيا واقفة على النهر من مئات السنين",
+        "noteSources": [
+          {
+            "title": "Heritage Portal: Pashtabiya Castle",
+            "titleAr": "بوابة التراث: قلعة باشطابيا",
+            "url": "https://iwh.icesco.org/pashtabiya-castle/"
+          },
+          {
+            "title": "Wikipedia: Bash Tapia Castle",
+            "titleAr": "ويكيبيديا: قلعة باشطابيا",
+            "url": "https://en.wikipedia.org/wiki/Bash_Tapia_Castle"
+          }
+        ]
       },
       {
         "id": "famous.mar_behnam",
         "text": "دير مار بهنام",
         "english": "Mar Behnam monastery",
         "standard": "دير مار بهنام",
-        "noteAr": "دير مار بهنام قرب الموصل، من أقدم أديرة العراق، من القرن الرابع",
-        "note": "Mar Behnam monastery near Mosul is among Iraq's oldest, dating to the fourth century",
-        "example": "مار بهنام من زمن المسيحية الأولى"
+        "noteAr": "دير سرياني على ٣٥ كم جنوب شرق الموصل، ويرجع تأسيسه بحسب التقليد لاستشهاد مار بهنام وأخته سارة بنص القرن الرابع",
+        "note": "A Syriac monastery 35 km southeast of Mosul; by tradition it was founded after the martyrdom of Mar Behnam and his sister Sarah in the second half of the fourth century",
+        "example": "مار بهنام من زمن المسيحية الأولى",
+        "noteSources": [
+          {
+            "title": "Mesopotamia Heritage: Mar Behnam and Sarah's convent",
+            "titleAr": "تراث بلاد النهرين: دير مار بهنام وسارة",
+            "url": "https://www.mesopotamiaheritage.org/en/monuments/mar-behnam-sarahs-convent/"
+          },
+          {
+            "title": "Wikipedia: Mar Behnam Monastery",
+            "titleAr": "ويكيبيديا: دير مار بهنام",
+            "url": "https://en.wikipedia.org/wiki/Mar_Behnam_Monastery"
+          }
+        ]
       },
       {
         "id": "famous.telafar",
         "text": "تلعفر",
         "english": "Tal Afar",
         "standard": "تلعفر",
-        "noteAr": "تلعفر، مدينة قديمة غرب الموصل، وقلعتها على تل وسط المدينة",
-        "note": "Tal Afar is an old town west of Mosul, its citadel on a hill in the city center",
-        "example": "قلعة تلعفر تطل على كل المدينة"
+        "noteAr": "مدينة غرب الموصل يغلب عليها التركمان، وقلعتها العثمانية على تل وسط المدينة",
+        "note": "A mainly Turkmen city west of Mosul, with an Ottoman citadel on a hill in the city center",
+        "example": "قلعة تلعفر تطل على كل المدينة",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Tal Afar",
+            "titleAr": "ويكيبيديا: تلعفر",
+            "url": "https://en.wikipedia.org/wiki/Tal_Afar"
+          },
+          {
+            "title": "ASOR CHI: Tal Afar Citadel",
+            "titleAr": "الجمعية الأمريكية لأبحاث الشرق الأوسط: قلعة تلعفر",
+            "url": "https://www.asor.org/chi/reports/incident-report-feature/Tal-Afar-Citadel"
+          }
+        ]
       },
       {
         "id": "famous.hatra",
         "text": "الحضر",
         "english": "Hatra",
         "standard": "الحضر",
-        "noteAr": "الحضر، مدينة عربية قديمة محصنة جنوب الموصل، مسجلة في اليونسكو",
-        "note": "Hatra is an ancient fortified Arab city south of Mosul, UNESCO-listed",
-        "example": "الحضر صمدت قدام الرومان مرتين"
+        "noteAr": "الحضر، مدينة محصّنة على ١١٠ كم جنوب غرب الموصل، كانت عاصمة المملكة العربية، وعلى لائحة اليونسكو من ١٩٨٥",
+        "note": "Hatra, a fortified city 110 km southwest of Mosul, was the capital of the Arab Kingdom and has been UNESCO-listed since 1985",
+        "example": "الحضر صمدت قدام الرومان مرتين",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage: Hatra",
+            "titleAr": "اليونسكو: الحضر",
+            "url": "https://whc.unesco.org/en/list/277/"
+          },
+          {
+            "title": "Wikipedia: Hatra",
+            "titleAr": "ويكيبيديا: الحضر",
+            "url": "https://en.wikipedia.org/wiki/Hatra"
+          }
+        ]
       },
       {
         "id": "famous.bashiqa",
         "text": "بعشيقة",
         "english": "Bashiqa",
         "standard": "بعشيقة",
-        "noteAr": "بعشيقة، بلدة قديمة شمال شرق الموصل، مشهورة بمعاصر الزيتون",
-        "note": "Bashiqa is an old town northeast of Mosul, known for its olive presses",
-        "example": "زيتون بعشيقة من أحسن زيتون المنطقة"
+        "noteAr": "ناحية على ١٢ كم شرق الموصل، مشهورة بالزيتون وزيت الزيتون",
+        "note": "A sub-district 12 km east of Mosul, known for its olives and olive oil",
+        "example": "زيتون بعشيقة من أحسن زيتون المنطقة",
+        "noteSources": [
+          {
+            "title": "CREID: COVID-19 reduces demand for olives produced by minority communities in Bashiqa (2020)",
+            "titleAr": "معهد CREID: الزيتون في بعشيقة (٢٠٢٠)",
+            "url": "https://creid.ac/blog/2020/06/27/covid-19-reduces-demand-for-olives-produced-by-minority-communities-in-bashiqa/"
+          },
+          {
+            "title": "World Food Programme: WFP and partners revive olive production in Iraq (2021)",
+            "titleAr": "برنامج الأغذية العالمي: إحياء إنتاج الزيتون في العراق (٢٠٢١)",
+            "url": "https://www.wfp.org/news/wfp-and-partners-revive-olive-production-iraq"
+          }
+        ]
       },
       {
         "id": "famous.sinjar",
         "text": "سنجار",
         "english": "Sinjar",
         "standard": "سنجار",
-        "noteAr": "سنجار، جبل ومدينة غرب الموصل، دار الإيزيديين من قرون",
-        "note": "Sinjar, mountain and town west of Mosul, has been home to the Yazidis for centuries",
-        "example": "جبل سنجار يبان من بعيد في السهل"
+        "noteAr": "مدينة غرب نينوى عند سفح جبل سنجار، وقلب الحياة الإيزيدية في المنطقة",
+        "note": "A town in western Nineveh at the foot of the Sinjar Mountains, the heartland of Yazidi life in the area",
+        "example": "جبل سنجار يبان من بعيد في السهل",
+        "noteSources": [
+          {
+            "title": "Yazidis.info: Sinjar (Shingal)",
+            "titleAr": "يزيديس.إنفو: سنجار",
+            "url": "https://yazidis.info/tools/sacred-sites/sinjar-city/"
+          },
+          {
+            "title": "Wikipedia: Sinjar",
+            "titleAr": "ويكيبيديا: سنجار",
+            "url": "https://en.wikipedia.org/wiki/Sinjar"
+          }
+        ]
       },
       {
         "id": "famous.hammam_al_alil",
         "text": "حمام العليل",
         "english": "Hammam al-Alil",
         "standard": "حمام العليل",
-        "noteAr": "حمام العليل، ناحية جنوب الموصل، مشهورة بعيونها المعدنية الحارة",
-        "note": "Hammam al-Alil, south of Mosul, is known for its hot mineral springs",
-        "example": "ناس الموصل يمشون لحمام العليل للاستشفاء"
+        "noteAr": "ناحية على ٢٧ كم جنوب الموصل على الضفة الغربية لدجلة، مشهورة بعيونها المعدنية الكبريتية الحارة",
+        "note": "A town about 27 km south of Mosul on the west bank of the Tigris, known for its hot sulfur-rich mineral springs",
+        "example": "ناس الموصل يمشون لحمام العليل للاستشفاء",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Hamam al-Alil",
+            "titleAr": "ويكيبيديا: حمام العليل",
+            "url": "https://en.wikipedia.org/wiki/Hamam_al-Alil"
+          },
+          {
+            "title": "964media: Hamam Al-Alil spa town reopens (2024)",
+            "titleAr": "964 ميديا: إعادة افتتاح حمام العليل (٢٠٢٤)",
+            "url": "https://en.964media.com/21778/"
+          }
+        ]
       }
     ],
     "bas": [
