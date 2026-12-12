@@ -6534,8 +6534,8 @@
         "text": "دحين",
         "english": "Now",
         "standard": "الآن",
-        "noteAr": "أشهر كلمة حجازية للوقت الحالي",
-        "note": "The best-known Hejazi word for right now",
+        "noteAr": "كلمة حجازية للوقت الحالي",
+        "note": "The Hejazi word for right now",
         "example": "دحين أجيك، لا تمشي",
         "concept": "now"
       },
@@ -6613,9 +6613,21 @@
         "text": "المطبّق",
         "english": "Mutabbaq",
         "standard": "المطبّق",
-        "noteAr": "أكلة شارع حجازية مشهورة، عجينة محشية",
-        "note": "A famous Hejazi street food, stuffed folded dough",
-        "example": "خلّينا ناخذ مطبّق من البلد"
+        "noteAr": "طبق شعبي حجازي، عجينة رقيقة محشية تُطوى وتُقلى",
+        "note": "A popular Hejazi dish: thin dough stuffed, folded and fried",
+        "example": "خلّينا ناخذ مطبّق من البلد",
+        "noteSources": [
+          {
+            "title": "Arabica (Doha Institute): al-Mutabbaq",
+            "titleAr": "عربيَّة (المعهد الدوحة): المطبَّق (طبق شعبي)",
+            "url": "https://arabica.dohainstitute.org/pages/almtbaq.aspx"
+          },
+          {
+            "title": "Al-Jazirah: al-Mutabbaq, the cheap meal Jeddah loves",
+            "titleAr": "الجزيرة: (المطبق) الوجبة الاقتصادية التي يعشقها الأغنياء قبل الفقراء",
+            "url": "https://www.al-jazirah.com/2009/20091016/as2.htm"
+          }
+        ]
       },
       {
         "id": "famous.wallah",
@@ -6632,8 +6644,8 @@
         "text": "ولا يهمك",
         "english": "Don't worry about it",
         "standard": "لا تقلق",
-        "noteAr": "كلمة الطمأنينة الحجازية الأولى، تسمعها في جدة ومكة كل يوم",
-        "note": "Hijaz's number one reassurance, heard daily in Jeddah and Makkah",
+        "noteAr": "كلمة الطمأنينة الحجازية",
+        "note": "Hijaz's reassurance",
         "example": "ولا يهمك، أنا أتصرف في الموضوع."
       },
       {
@@ -6643,15 +6655,27 @@
         "standard": "جدة التاريخية",
         "noteAr": "حي جدة القديمة ببيوتها ذات الرواشين، تراث عالمي",
         "note": "Al-Balad, historic Jeddah with its coral-stone houses and wooden rawasheen balconies, is UNESCO-listed",
-        "example": "البلد في رمضان غير شكل"
+        "example": "البلد في رمضان غير شكل",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage: Historic Jeddah, the Gate to Makkah",
+            "titleAr": "اليونسكو: جدة التاريخية، بوابة مكة المكرمة",
+            "url": "https://whc.unesco.org/en/list/1361/"
+          },
+          {
+            "title": "Wikipedia: Historic Jeddah",
+            "titleAr": "ويكيبيديا: جدة التاريخية",
+            "url": "https://en.wikipedia.org/wiki/Historic_Jeddah"
+          }
+        ]
       },
       {
         "id": "famous.al_haram_al_makki",
         "text": "المسجد الحرام",
         "english": "the Grand Mosque of Makkah",
         "standard": "المسجد الحرام",
-        "noteAr": "أعظم مسجد في العالم وفيه الكعبة، في قلب مكة في الحجاز",
-        "note": "The Grand Mosque in Makkah, home of the Kaaba, is the holiest site in Islam and the heart of the Hijaz",
+        "noteAr": "المسجد الحرام في قلب مكة، وفيه الكعبة",
+        "note": "The Grand Mosque in the heart of Makkah, home of the Kaaba",
         "example": "المسجد الحرام بيسع ملايين المصلين"
       },
       {
@@ -6661,25 +6685,61 @@
         "standard": "كورنيش جدة",
         "noteAr": "كورنيش جدة على البحر الأحمر، وفيه نافورة الملك فهد أعلى نافورة في العالم",
         "note": "Jeddah's corniche on the Red Sea holds King Fahd's Fountain, the tallest in the world",
-        "example": "العصرية على كورنيش جدة ما تتفوت"
+        "example": "العصرية على كورنيش جدة ما تتفوت",
+        "noteSources": [
+          {
+            "title": "Wikipedia: King Fahd's Fountain",
+            "titleAr": "ويكيبيديا: نافورة الملك فهد",
+            "url": "https://en.wikipedia.org/wiki/King_Fahd%27s_Fountain"
+          },
+          {
+            "title": "Arab News: King Fahd's Fountain in Jeddah, the tallest in the world",
+            "titleAr": "عرب نيوز: نافورة الملك فهد في جدة، الأعلى في العالم",
+            "url": "https://www.arabnews.com/saudi-arabia/theplace-king-fahds-fountain-in-jeddah-the-tallest-in-the-world-1541131"
+          }
+        ]
       },
       {
         "id": "famous.taif_roses",
         "text": "ورد الطائف",
         "english": "Taif roses",
         "standard": "ورد الطائف",
-        "noteAr": "ورد الطائف أغلى ورد في الجزيرة، منه يتصنع دهن الورد المشهور",
-        "note": "Taif roses are the most prized in the peninsula, distilled into famous rose oil",
-        "example": "موسم الورد في الطائف ريحته توصل لجدة"
+        "noteAr": "من ورد الطائف يُقطَّر دهن الورد، وهو أغلى دهن ورد في العالم",
+        "note": "Taif roses are distilled into rose attar, the most expensive in the world",
+        "example": "موسم الورد في الطائف ريحته توصل لجدة",
+        "noteSources": [
+          {
+            "title": "UNESCO Intangible Heritage: Cultural practices related to Taif roses",
+            "titleAr": "اليونسكو للتراث غير المادي: الممارسات الثقافية المرتبطة بوردة الطائف",
+            "url": "https://ich.unesco.org/en/RL/cultural-practices-related-to-taif-roses-02089"
+          },
+          {
+            "title": "Arab News: Blooming once a year, Taif's roses embody region's heritage",
+            "titleAr": "عرب نيوز: ورد الطائف يزهر مرة في السنة ويحمل تراث المنطقة",
+            "url": "https://www.arabnews.com/saudi-arabia/blooming-once-a-year-taifs-roses-embody-regions-heritage-2458111"
+          }
+        ]
       },
       {
         "id": "famous.makkah_clock",
         "text": "ساعة مكة",
         "english": "the Makkah Clock Tower",
         "standard": "ساعة مكة",
-        "noteAr": "ساعة مكة في أبراج البيت قبالة الحرم، من أكبر ساعات العالم",
-        "note": "The Makkah Clock Tower faces the Haram and holds one of the world's largest clock faces",
-        "example": "ساعة مكة تبان من بعيد"
+        "noteAr": "ساعة مكة في أبراج البيت قبالة الحرم، وفيها أكبر واجهة ساعة في العالم",
+        "note": "The Makkah Clock Tower faces the Haram and carries the world's largest clock face",
+        "example": "ساعة مكة تبان من بعيد",
+        "noteSources": [
+          {
+            "title": "Guinness World Records: Largest clock face",
+            "titleAr": "غينيس للأرقام القياسية: أكبر واجهة ساعة",
+            "url": "https://www.guinnessworldrecords.com/world-records/105132-largest-clock-face"
+          },
+          {
+            "title": "Wikipedia: Abraj Al Bait",
+            "titleAr": "ويكيبيديا: أبراج البيت",
+            "url": "https://en.wikipedia.org/wiki/Abraj_Al_Bait"
+          }
+        ]
       },
       {
         "id": "famous.madinah",
@@ -6697,7 +6757,19 @@
         "standard": "العلا",
         "noteAr": "العلا، وفيها مدائن صالح، أول موقع سعودي مسجل في اليونسكو",
         "note": "AlUla holds Hegra (Mada'in Salih), Saudi Arabia's first UNESCO World Heritage site",
-        "example": "مدائن صالح في العلا من زمن الأنباط"
+        "example": "مدائن صالح في العلا من زمن الأنباط",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage: Hegra Archaeological Site (al-Hijr / Mada’in Salih)",
+            "titleAr": "اليونسكو: موقع الحجر الأثري (مدائن صالح)",
+            "url": "https://whc.unesco.org/en/list/1293/"
+          },
+          {
+            "title": "Wikipedia: Hegra",
+            "titleAr": "ويكيبيديا: الحِجر",
+            "url": "https://en.wikipedia.org/wiki/Hegra"
+          }
+        ]
       },
       {
         "id": "famous.yanbu",
@@ -6713,8 +6785,8 @@
         "text": "رابغ",
         "english": "Rabigh",
         "standard": "رابغ",
-        "noteAr": "رابغ، مدينة على البحر الأحمر بين جدة وينبع، وفيها جامعة الملك عبد الله فرع",
-        "note": "Rabigh is a Red Sea town between Jeddah and Yanbu",
+        "noteAr": "رابغ، مدينة على البحر الأحمر بين جدة وينبع، وفيها مصفاة بترو رابغ",
+        "note": "Rabigh is a Red Sea town between Jeddah and Yanbu, home to the Petro Rabigh refinery",
         "example": "رابغ على طريق جدة المدينة الساحلي"
       }
     ],
