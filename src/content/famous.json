@@ -6895,8 +6895,8 @@
         "text": "فيفا",
         "english": "Jabal Fayfa",
         "standard": "جبل فيفا في جازان",
-        "noteAr": "الجبل الأخضر المعلّق في السحاب، فخر أهل جازان",
-        "note": "The green mountain hanging in the clouds, the pride of Jazan",
+        "noteAr": "جبال فيفاء المدرّجة في جنوب جازان، من جبال تهامة",
+        "note": "Fayfa's terraced mountains in southern Jizan belong to the Tihama range",
         "example": "فيفا ما تتفوت، خضرة طول السنة."
       },
       {
@@ -6906,16 +6906,40 @@
         "standard": "جزر فرسان",
         "noteAr": "أرخبيل مرجاني في البحر الأحمر قدام جيزان، محمية طبيعية",
         "note": "The Farasan Islands off Jizan are a Red Sea coral archipelago and a protected marine sanctuary",
-        "example": "في فرسان تشوف الغزلان والغوص حلو"
+        "example": "في فرسان تشوف الغزلان والغوص حلو",
+        "noteSources": [
+          {
+            "title": "Wikipedia (ar): Farasan Islands",
+            "titleAr": "ويكيبيديا: جزر فرسان",
+            "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D8%B1_%D9%81%D8%B1%D8%B3%D8%A7%D9%86"
+          },
+          {
+            "title": "Independent Arabia: rare gazelles in the Farasan Islands reserve (2020)",
+            "titleAr": "اندبندنت عربية: غزلان نادرة في محمية جزر فرسان (2020)",
+            "url": "https://www.independentarabia.com/node/87756/%D8%BA%D8%B2%D9%84%D8%A7%D9%86-%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D8%AD%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D9%82%D8%B1%D8%A7%D8%B6-%D9%81%D9%8A-%D9%85%D8%AD%D9%85%D9%8A%D8%A9-%D8%AC%D8%B2%D8%B1-%D9%81%D8%B1%D8%B3%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.dosariyah_castle",
         "text": "قلعة الدوسرية",
         "english": "Al-Dosariyah Castle",
         "standard": "قلعة الدوسرية",
-        "noteAr": "القلعة العثمانية على الجبل في وسط جيزان، شايفة المدينة والبحر",
-        "note": "Al-Dosariyah Castle is an Ottoman-era fort on a hill overlooking Jizan city and the sea",
-        "example": "من قلعة الدوسرية تشوف جيزان كلها"
+        "noteAr": "قلعة أثرية على قمة جبل في وسط جازان، تطل على المدينة والبحر",
+        "note": "Al-Dosariyah Castle is a historic fort on a hilltop in central Jizan, overlooking the city and the sea",
+        "example": "من قلعة الدوسرية تشوف جيزان كلها",
+        "noteSources": [
+          {
+            "title": "Wikipedia (ar): al-Dosariyah Castle",
+            "titleAr": "ويكيبيديا: قلعة الدوسرية",
+            "url": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D8%B3%D8%B1%D9%8A%D8%A9"
+          },
+          {
+            "title": "Asharq Al-Awsat: Jazan, al-Dosariyah Castle, an archaeological site awaiting attention (2009)",
+            "titleAr": "الشرق الأوسط: جازان: قلعة الدوسرية.. موقع أثري ينتظر الاهتمام (2009)",
+            "url": "https://archive.aawsat.com/details.asp?article=511241&feature=&issueno=11067&section=43"
+          }
+        ]
       },
       {
         "id": "famous.wadi_lajab",
@@ -6924,15 +6948,27 @@
         "standard": "وادي لجب",
         "noteAr": "وادي لجب في جازان، شق جبلي بمياه جارية وخضرة دائمة، من عجائب الجنوب",
         "note": "Wadi Lajab in Jizan is a mountain canyon with running water and year-round green, a wonder of the south",
-        "example": "الناس تروح وادي لجب تتسبح وتتفسح"
+        "example": "الناس تروح وادي لجب تتسبح وتتفسح",
+        "noteSources": [
+          {
+            "title": "Wikipedia (ar): Wadi Lajab",
+            "titleAr": "ويكيبيديا: وادي لجب",
+            "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D9%84%D8%AC%D8%A8"
+          },
+          {
+            "title": "CNN Arabic: Wadi Lajab in Saudi Arabia (2023)",
+            "titleAr": "CNN بالعربية: وادي لجب في السعودية (2023)",
+            "url": "https://arabic.cnn.com/travel/article/2023/06/28/wadi-lajab-saudi-photography"
+          }
+        ]
       },
       {
         "id": "famous.jabal_al_qahar",
         "text": "جبل القهر",
         "english": "Jabal al-Qahar",
         "standard": "جبل القهر",
-        "noteAr": "جبل القهر في الريث شرق جازان، من أعلى قمم الجنوب الغربي، وإطلالته على تهامة",
-        "note": "Jabal al-Qahar in al-Raith east of Jizan is among the southwest's highest peaks, overlooking Tihama",
+        "noteAr": "جبل القهر في الريث شرق جازان، من جبال تهامة، وارتفاعه ٢١٠٠ متر",
+        "note": "Jabal al-Qahar in al-Raith east of Jizan is a 2,100 m peak of the Tihama range",
         "example": "من قمة القهر تشوف تهامة كلها"
       },
       {
@@ -6940,26 +6976,38 @@
         "text": "أبو عريش",
         "english": "Abu Arish",
         "standard": "أبو عريش",
-        "noteAr": "أبو عريش، من أقدم مدن جازان، وسوقها الشعبي من أشهر أسواق المنطقة",
-        "note": "Abu Arish is among Jizan's oldest towns, with one of the region's best-known markets",
-        "example": "سوق أبو عريش يوم الثلاثاء"
+        "noteAr": "أبو عريش، محافظة في سهل جازان",
+        "note": "Abu Arish is a governorate in the Jizan plain",
+        "example": "سوق أبو عريش الشعبي فيه كل شي"
       },
       {
         "id": "famous.bish_jizan",
         "text": "وادي بيش",
         "english": "Wadi Bish",
         "standard": "وادي بيش",
-        "noteAr": "وادي بيش، من أخصب أودية جازان، وسده من أكبر سدود السعودية",
-        "note": "Wadi Bish is among Jizan's most fertile valleys, and its dam among Saudi Arabia's largest",
-        "example": "سد وادي بيش يسقي مزارع المنطقة"
+        "noteAr": "وادي بيش في جازان، وسده ثالث أكبر مخزون مائي استراتيجي في السعودية",
+        "note": "Wadi Bish in Jizan, whose dam is Saudi Arabia's third-largest strategic water reserve",
+        "example": "سد وادي بيش يمد جازان بالمياه",
+        "noteSources": [
+          {
+            "title": "Wikipedia (ar): Wadi Bish Dam",
+            "titleAr": "ويكيبيديا: سد وادي بيش",
+            "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AF_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A8%D9%8A%D8%B4"
+          },
+          {
+            "title": "Ministry of Environment, Water and Agriculture: gates of Wadi Bish dam opened (2020)",
+            "titleAr": "وزارة البيئة والمياه والزراعة: فتح بوابات سد وادي بيش (2020)",
+            "url": "https://www.mewa.gov.sa/ar/MediaCenter/News/Pages/News512020.aspx"
+          }
+        ]
       },
       {
         "id": "famous.samta",
         "text": "صامطة",
         "english": "Samtah",
         "standard": "صامطة",
-        "noteAr": "صامطة، من كبرى مدن جازان الجنوبية، وسوقها من أقدم أسواق المنطقة",
-        "note": "Samtah is among Jizan's largest southern towns, its market among the region's oldest",
+        "noteAr": "صامطة، محافظة في جنوب جازان",
+        "note": "Samtah is a governorate in southern Jizan",
         "example": "سوق صامطة يجمع أهل القرى"
       },
       {
@@ -6967,18 +7015,18 @@
         "text": "صبيا",
         "english": "Sabya",
         "standard": "صبيا",
-        "noteAr": "صبيا، من أكبر محافظات جازان، وسوقها من أقدم أسواق المنطقة",
-        "note": "Sabya is among Jazan's largest towns, with one of the region's oldest markets",
-        "example": "سوق صبيا من أقدم الأسواق في جازان"
+        "noteAr": "صبيا، محافظة في جازان",
+        "note": "Sabya is a governorate in Jizan",
+        "example": "سوق صبيا فيه كل الأغراض"
       },
       {
         "id": "famous.al_aridhah",
         "text": "العارضة",
         "english": "Al-Aridhah",
         "standard": "العارضة",
-        "noteAr": "العارضة، محافظة في جبال جازان الشرقية، عندها تراث قديم",
-        "note": "Al-Aridhah is a governorate in Jazan's eastern mountains with old heritage",
-        "example": "العارضة تشتهر بقلاعها القديمة"
+        "noteAr": "العارضة، محافظة في منطقة جازان",
+        "note": "Al-Aridhah is a governorate in the Jizan region",
+        "example": "العارضة في منطقة جازان"
       }
     ],
     "shm": [
