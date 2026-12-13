@@ -7584,8 +7584,8 @@
         "text": "شحالك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "أشهر سؤال إماراتي، أصله «شو حالك»",
-        "note": "The famous Emirati greeting, from 'shu halak'",
+        "noteAr": "سؤال الحال الإماراتي، أصله «شو حالك»",
+        "note": "The Emirati greeting, from 'shu halak'",
         "example": "شحالك؟ عساك بخير",
         "concept": "how_are_you"
       },
@@ -7594,8 +7594,8 @@
         "text": "وايد",
         "english": "Very / A lot",
         "standard": "كثيرًا",
-        "noteAr": "كلمة خليجية مشهورة للكمية وللتأكيد",
-        "note": "A famous Gulf word for 'a lot' and 'very'",
+        "noteAr": "كلمة خليجية للكمية وللتأكيد",
+        "note": "A Gulf word for 'a lot' and 'very'",
         "example": "المول زحمة وايد",
         "concept": "alot"
       },
@@ -7634,8 +7634,8 @@
         "text": "هيه",
         "english": "Yes",
         "standard": "نعم",
-        "noteAr": "أشهر «أيوه» إماراتية",
-        "note": "The famous Emirati 'yes'",
+        "noteAr": "«أيوه» الإماراتية",
+        "note": "The Emirati 'yes'",
         "example": "هيه، أنا جاي معاك",
         "concept": "yes"
       },
@@ -7644,8 +7644,8 @@
         "text": "مب",
         "english": "Not",
         "standard": "ليس",
-        "noteAr": "أداة النفي الإماراتية المشهورة",
-        "note": "The well-known Emirati 'not'",
+        "noteAr": "أداة النفي الإماراتية",
+        "note": "The Emirati 'not'",
         "example": "هذا مب صحّ، خلنا نشوف",
         "concept": "not"
       },
@@ -7654,8 +7654,8 @@
         "text": "كرك",
         "english": "Karak tea",
         "standard": "شاي بالحليب",
-        "noteAr": "شاي بالحليب والهيل، مشروب الشارع الأشهر في الإمارات",
-        "note": "Milk tea with cardamom, the Emirates' favorite street drink",
+        "noteAr": "شاي بالحليب والهيل، مشروب شائع في الإمارات",
+        "note": "Milk tea with cardamom, a popular drink in the Emirates",
         "example": "خلنا نمرّ ناخذ كرك",
         "concept": "tea"
       },
@@ -7684,8 +7684,8 @@
         "text": "خذ راحتك",
         "english": "Make yourself at home",
         "standard": "تفضل براحتك",
-        "noteAr": "جملة الكرم الإماراتية الأولى لأي ضيف",
-        "note": "The first line of Emirati hospitality for any guest",
+        "noteAr": "جملة كرم إماراتية للضيف",
+        "note": "An Emirati hospitality line for a guest",
         "example": "خذ راحتك، البيت بيتك.",
         "concept": "no_problem"
       },
@@ -7694,54 +7694,126 @@
         "text": "برج خليفة",
         "english": "Burj Khalifa",
         "standard": "برج خليفة",
-        "noteAr": "أطول بناية في العالم، ٨٢٨ متر في قلب دبي",
-        "note": "Burj Khalifa in Dubai is the tallest building in the world at 828 metres",
-        "example": "بالعيد نشوف الألعاب النارية عند برج خليفة"
+        "noteAr": "برج خليفة في دبي، أطول بناية في العالم بارتفاع ٨٢٨ مترًا",
+        "note": "Burj Khalifa in Dubai is the world's tallest building at 828 metres",
+        "example": "بالعيد نشوف الألعاب النارية عند برج خليفة",
+        "noteSources": [
+          {
+            "title": "Burj Khalifa: facts and figures",
+            "titleAr": "برج خليفة: الحقائق والأرقام",
+            "url": "https://burjkhalifa.ae/en/the-tower/factsandfigures.aspx"
+          },
+          {
+            "title": "Council on Tall Buildings and Urban Habitat: Burj Khalifa",
+            "titleAr": "مجلس المباني الشاهقة والمساكن الحضرية: برج خليفة",
+            "url": "https://www.skyscrapercenter.com/building/building/3"
+          }
+        ]
       },
       {
         "id": "famous.palm_jumeirah",
         "text": "نخلة جميرا",
         "english": "Palm Jumeirah",
         "standard": "نخلة جميرا",
-        "noteAr": "الجزيرة الصناعية على شكل نخلة في دبي، تشوفها من الفضاء",
-        "note": "Palm Jumeirah, Dubai's palm-shaped artificial island, is visible from space",
-        "example": "نخلة جميرا من أشهر صور دبي في العالم"
+        "noteAr": "نخلة جميرا، جزيرة صناعية على شكل نخلة تمتد في الخليج قبالة دبي",
+        "note": "Palm Jumeirah is a palm-shaped artificial island off Dubai",
+        "example": "نخلة جميرا من أشهر صور دبي في العالم",
+        "noteSources": [
+          {
+            "title": "Nakheel: Palm Jumeirah",
+            "titleAr": "نخيل: نخلة جميرا",
+            "url": "https://www.nakheel.com/en/developments/nakheel-collections/palmjumeirah"
+          },
+          {
+            "title": "Wikipedia: Palm Jumeirah",
+            "titleAr": "ويكيبيديا: نخلة جميرا",
+            "url": "https://en.wikipedia.org/wiki/Palm_Jumeirah"
+          }
+        ]
       },
       {
         "id": "famous.museum_of_the_future",
         "text": "متحف المستقبل",
         "english": "the Museum of the Future",
         "standard": "متحف المستقبل",
-        "noteAr": "المتحف البيضاوي المكتوب عليه بالخط العربي، من أجدد علامات دبي",
-        "note": "The Museum of the Future, its torus covered in Arabic calligraphy, is Dubai's newest landmark",
-        "example": "متحف المستقبل على شارع الشيخ زايد"
+        "noteAr": "متحف المستقبل في دبي، واجهته مغطاة بالخط العربي، وارتفاعه ٧٧ مترًا",
+        "note": "Dubai's Museum of the Future: its facade is covered in Arabic calligraphy, and it stands 77 m tall",
+        "example": "متحف المستقبل على شارع الشيخ زايد",
+        "noteSources": [
+          {
+            "title": "Museum of the Future: the building",
+            "titleAr": "متحف المستقبل: المبنى",
+            "url": "https://museumofthefuture.ae/en/the-building"
+          },
+          {
+            "title": "Killa Design: Museum of the Future",
+            "titleAr": "كيلا ديزاين: متحف المستقبل",
+            "url": "https://www.killadesign.com/portfolio/museum-of-the-future/"
+          }
+        ]
       },
       {
         "id": "famous.sheikh_zayed_mosque",
         "text": "جامع الشيخ زايد",
         "english": "Sheikh Zayed Grand Mosque",
         "standard": "جامع الشيخ زايد الكبير",
-        "noteAr": "جامع الشيخ زايد الكبير في أبوظبي، من أكبر وأجمل مساجد العالم",
-        "note": "Sheikh Zayed Grand Mosque in Abu Dhabi is among the largest and most beautiful mosques in the world",
-        "example": "جامع الشيخ زايد يبهر الكل"
+        "noteAr": "جامع الشيخ زايد الكبير في أبوظبي، اكتمل سنة ٢٠٠٧، ومن أكبر مساجد العالم",
+        "note": "Sheikh Zayed Grand Mosque in Abu Dhabi was completed in 2007 and is one of the world's largest mosques",
+        "example": "جامع الشيخ زايد يبهر الكل",
+        "noteSources": [
+          {
+            "title": "Sheikh Zayed Grand Mosque Centre: the mosque and the founder",
+            "titleAr": "مركز جامع الشيخ زايد الكبير: الجامع والمؤسس",
+            "url": "https://www.szgmc.gov.ae/en/about/the-mosque-and-the-founder"
+          },
+          {
+            "title": "Wikipedia: Sheikh Zayed Grand Mosque",
+            "titleAr": "ويكيبيديا: جامع الشيخ زايد الكبير",
+            "url": "https://en.wikipedia.org/wiki/Sheikh_Zayed_Grand_Mosque"
+          }
+        ]
       },
       {
         "id": "famous.louvre_abudhabi",
         "text": "اللوفر أبوظبي",
         "english": "Louvre Abu Dhabi",
         "standard": "اللوفر أبوظبي",
-        "noteAr": "اللوفر أبوظبي في جزيرة السعديات، متحف عالمي تحت قبة كأنها بتمطر ضوء",
-        "note": "Louvre Abu Dhabi on Saadiyat Island sits under a dome that seems to rain light",
-        "example": "قبة اللوفر أبوظبي تحتها ضوء المطر"
+        "noteAr": "اللوفر أبوظبي في جزيرة السعديات، وقبته تصنع ما سماه نول «مطر الضوء»",
+        "note": "Louvre Abu Dhabi on Saadiyat Island: its dome creates what Jean Nouvel called a 'rain of light'",
+        "example": "قبة اللوفر أبوظبي تحتها ضوء المطر",
+        "noteSources": [
+          {
+            "title": "Louvre Abu Dhabi: architecture",
+            "titleAr": "اللوفر أبوظبي: العمارة",
+            "url": "https://www.louvreabudhabi.ae/about-us/architecture"
+          },
+          {
+            "title": "Visit Abu Dhabi: Louvre Abu Dhabi",
+            "titleAr": "زر أبوظبي: اللوفر أبوظبي",
+            "url": "https://www.visitabudhabi.ae/en/things-to-do/culture/museums-and-art/louvre-abu-dhabi"
+          }
+        ]
       },
       {
         "id": "famous.dubai_creek",
         "text": "خور دبي",
         "english": "Dubai Creek",
         "standard": "خور دبي",
-        "noteAr": "خور دبي، قلب دبي القديم، والعبرات تشتغل فيه من زمان",
-        "note": "Dubai Creek is the old heart of the city, and its abras have run there for generations",
-        "example": "العبارة على الخور بدرهم"
+        "noteAr": "خور دبي، قلب دبي القديم، والعبرات تنقل الناس بين ضفتيه من عشرات السنين",
+        "note": "Dubai Creek is the old heart of the city, and abras have carried people across it for decades",
+        "example": "العبارة على الخور بدرهم",
+        "noteSources": [
+          {
+            "title": "RTA: marine transport and abra",
+            "titleAr": "هيئة الطرق والمواصلات: النقل البحري والعبرة",
+            "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/marine/about-marine"
+          },
+          {
+            "title": "The National: abras on Dubai Creek hark back to a simpler past",
+            "titleAr": "ذا ناشونال: العبرات في خور دبي تعود إلى ماضٍ أبسط",
+            "url": "https://www.thenationalnews.com/weekend/2022/12/02/abras-on-dubai-creek-hark-back-to-a-simpler-past/"
+          }
+        ]
       },
       {
         "id": "famous.al_ain",
@@ -7769,9 +7841,21 @@
         "text": "الشارقة",
         "english": "Sharjah",
         "standard": "الشارقة",
-        "noteAr": "الشارقة، عاصمة الثقافة في الإمارات، ومتاحفها وأسواقها القديمة معروفة",
-        "note": "Sharjah is the UAE's culture capital, known for its museums and old souqs",
-        "example": "سوق الشارقة المركزي على الخور"
+        "noteAr": "الشارقة، اختارتها اليونسكو عاصمة للثقافة العربية سنة ١٩٩٨، وفيها متاحف وأسواق قديمة",
+        "note": "Sharjah was named Arab Cultural Capital by UNESCO in 1998 and is known for its museums and old souqs",
+        "example": "سوق الشارقة المركزي على الخور",
+        "noteSources": [
+          {
+            "title": "Sharjah.com: culture",
+            "titleAr": "الشارقة.كوم: الثقافة",
+            "url": "https://www.sharjah.com/v/culture/"
+          },
+          {
+            "title": "Inter Press Service, 1998: little Sharjah big on culture",
+            "titleAr": "إنتر برس سيرفس ١٩٩٨: الشارقة الصغيرة كبيرة في الثقافة",
+            "url": "https://www.ipsnews.net/1998/03/culture-little-sharjah-big-on-culture/"
+          }
+        ]
       },
       {
         "id": "famous.fujairah",
@@ -7799,9 +7883,21 @@
         "text": "رأس الخيمة",
         "english": "Ras Al Khaimah",
         "standard": "رأس الخيمة",
-        "noteAr": "رأس الخيمة، إمارة الجبال، فيها جبل جيس أعلى قمة في الإمارات",
-        "note": "Ras Al Khaimah is the emirate of mountains, home to Jebel Jais, the UAE's highest peak",
-        "example": "جبل جيس في رأس الخيمة فيه أطول زيبلاين في العالم"
+        "noteAr": "رأس الخيمة، إمارة الجبال، وفيها جبل جيس أعلى قمة في الإمارات (١٬٩٣٤ مترًا)",
+        "note": "Ras Al Khaimah is the emirate of mountains, home to Jebel Jais, the UAE's highest peak at 1,934 m",
+        "example": "نطلع جبل جيس في رأس الخيمة",
+        "noteSources": [
+          {
+            "title": "Visit Ras Al Khaimah: Jebel Jais",
+            "titleAr": "زوروا رأس الخيمة: جبل جيس",
+            "url": "https://visitrasalkhaimah.com/location/place/jebel-jais/"
+          },
+          {
+            "title": "UAE Government: topography and ecosystems",
+            "titleAr": "حكومة الإمارات: التضاريس والنظم البيئية",
+            "url": "https://u.ae/en/information-and-services/environment-and-energy/Nature-and-wildlife/topography-and-ecosystems"
+          }
+        ]
       }
     ],
     "qat": [
