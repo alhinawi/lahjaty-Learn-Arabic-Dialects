@@ -7365,17 +7365,29 @@
         "text": "الديوانية",
         "english": "The diwaniya (men's gathering)",
         "standard": "مجلس الرجال",
-        "noteAr": "مكان اللمّة والسوالف في الكويت، جزء من الحياة اليومية",
-        "note": "Kuwait's evening gathering place for chat, part of daily life",
-        "example": "نشوفك بالديوانية الليلة"
+        "noteAr": "الديوانية غرفة أو ساحة منفصلة في البيت الكويتي لاستقبال الضيوف والسوالف، أُدرجت سنة ٢٠٢٥ في قائمة اليونسكو للتراث الثقافي غير المادي",
+        "note": "A diwaniyya is a separate room or courtyard in a Kuwaiti house for receiving guests and talking; UNESCO listed the practice as intangible heritage in 2025",
+        "example": "نشوفك بالديوانية الليلة",
+        "noteSources": [
+          {
+            "title": "UNESCO Intangible Cultural Heritage: The Diwaniya, a unifying cultural practice in Kuwait",
+            "titleAr": "اليونسكو: الديوانية، ممارسة ثقافية جامعة في الكويت",
+            "url": "https://ich.unesco.org/en/RL/the-diwaniya-a-unifying-cultural-practice-in-kuwait-02281"
+          },
+          {
+            "title": "Kuwait Government Online: customs and traditions in Kuwait",
+            "titleAr": "بوابة الكويت الرسمية: العادات والتقاليد في دولة الكويت",
+            "url": "https://e.gov.kw/sites/kgoarabic/Pages/Visitors/AboutKuwait/CultureAndHeritageCustomsAndTraditions.aspx"
+          }
+        ]
       },
       {
         "id": "famous.zain",
         "text": "زين",
         "english": "Good / okay",
         "standard": "جيد / حسنًا",
-        "noteAr": "أشهر كلمة كويتية للرضا والموافقة",
-        "note": "The classic Kuwaiti word for being fine with something",
+        "noteAr": "كلمة كويتية للرضا والموافقة",
+        "note": "The Kuwaiti word for being fine with something",
         "example": "زين، نتفق على باجر الساعة أربع.",
         "concept": "good"
       },
@@ -7384,8 +7396,8 @@
         "text": "المچبوس",
         "english": "machboos (spiced rice dish)",
         "standard": "الأرز المتبل باللحم أو الدجاج",
-        "noteAr": "الطبق الوطني الكويتي، رز متبل بالبهارات واللومي مع لحم أو دياي أو سمج",
-        "note": "Machboos is Kuwait's national rice dish, spiced with baharat and loomi (dried lime), served with meat, chicken or fish",
+        "noteAr": "مجبوس: رز متبل بالبهارات واللومي، مع لحم أو دياي أو سمج",
+        "note": "Machboos: rice spiced with baharat and loomi (dried lime), served with meat, chicken or fish",
         "example": "اليوم الغدا مچبوس دياي"
       },
       {
@@ -7414,9 +7426,21 @@
         "text": "سوق المباركية",
         "english": "Souk Al-Mubarakiya",
         "standard": "سوق المباركية",
-        "noteAr": "السوق الشعبي القديم في قلب مدينة الكويت، بحرين وبن وحلا وقعدة شاي",
-        "note": "Souk Al-Mubarakiya is Kuwait City's historic market, famous for its baharat, dates and traditional teahouses",
-        "example": "سوق المباركية ريحته هيل وبخور"
+        "noteAr": "سوق المباركية، سوق قديم في وسط مدينة الكويت، سمي على اسم الشيخ مبارك الصباح، وفيه محلات التمور والبخور والذهب",
+        "note": "Souk Al-Mubarakiya is an old market in central Kuwait City, named after Sheikh Mubarak Al-Sabah, with shops selling dates, incense and gold",
+        "example": "سوق المباركية ريحته هيل وبخور",
+        "noteSources": [
+          {
+            "title": "KUNA: Kuwait's Al-Mubarakiya market, a traditional souk with modern appeal",
+            "titleAr": "كونا: سوق المباركية.. سوق تقليدي بلمسة عصرية",
+            "url": "https://www.kuna.net.kw/ArticlePrintPage.aspx?id=2775857"
+          },
+          {
+            "title": "Al Jazeera: Kuwait's Al-Mubarakiya market, 125 years of stories",
+            "titleAr": "الجزيرة: سوق المباركية الكويتي يروي قصصا على امتداد 125 عاما",
+            "url": "https://www.aljazeera.net/lifestyle/2022/5/6/%d8%aa%d8%aa%d9%84%d8%a7%d8%b4%d9%89-%d8%a7%d9%84%d9%81%d8%b1%d9%88%d9%82-%d8%a7%d9%84%d8%a7%d8%ac%d8%aa%d9%85%d8%a7%d8%b9%d9%8a%d8%a9-%d8%a8%d9%85%d8%ac%d8%b1%d8%af-%d8%af%d8%ae%d9%88%d9%84%d9%87"
+          }
+        ]
       },
       {
         "id": "famous.failaka",
@@ -7465,9 +7489,21 @@
         "text": "برج التحرير",
         "english": "the Liberation Tower",
         "standard": "برج التحرير",
-        "noteAr": "برج التحرير في مدينة الكويت، من أطول أبراج البلد، وسمي بعد تحرير الكويت",
-        "note": "Kuwait City's Liberation Tower is among the country's tallest, named after the liberation",
-        "example": "برج التحرير من معالم العاصمة"
+        "noteAr": "برج التحرير في مدينة الكويت، ثاني أطول برج في الكويت بارتفاع ٣٧٢ مترًا، افتُتح سنة ١٩٩٦، وسمي تيمنًا بتحرير الكويت",
+        "note": "Kuwait City's Liberation Tower, the country's second-tallest tower at 372 m, opened in 1996 and was named after Kuwait's liberation",
+        "example": "برج التحرير من معالم العاصمة",
+        "noteSources": [
+          {
+            "title": "Embassy of the State of Kuwait in Azerbaijan: The Liberation Tower",
+            "titleAr": "سفارة دولة الكويت في أذربيجان: برج التحرير",
+            "url": "https://www.kuwaitembassy.az/index.php/travel-and-culture/why-visit-kuwait/31-the-liberation-tower"
+          },
+          {
+            "title": "Council on Tall Buildings and Urban Habitat: Liberation Tower",
+            "titleAr": "مجلس المباني الشاهقة والمساكن الحضرية: برج التحرير",
+            "url": "https://www.skyscrapercenter.com/building/liberation-tower/9396"
+          }
+        ]
       },
       {
         "id": "famous.jahra",
@@ -7495,26 +7531,50 @@
         "text": "السالمية",
         "english": "Salmiya",
         "standard": "السالمية",
-        "noteAr": "السالمية، منطقة التسوق والبحر في الكويت، ومركزها العلمي معروف",
-        "note": "Salmiya is Kuwait's shopping and seafront district, known for its science center",
-        "example": "السالمية زحمة الويكند"
+        "noteAr": "السالمية، منطقة في محافظة حولي على ساحل الخليج، فيها مركز العلوم ومجمعات تجارية",
+        "note": "Salmiya is a district in Hawalli Governorate on the Gulf coast, home to the Scientific Center and shopping malls",
+        "example": "السالمية زحمة الويكند",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Salmiya",
+            "titleAr": "ويكيبيديا: السالمية",
+            "url": "https://en.wikipedia.org/wiki/Salmiya"
+          },
+          {
+            "title": "Kuwait Government Online: tourist spots in Kuwait",
+            "titleAr": "بوابة الكويت الرسمية: الأماكن السياحية في الكويت",
+            "url": "https://e.gov.kw/sites/kgoenglish/Pages/Visitors/TourismInKuwait/ActivitiesInKuwaitAttractiveSpots.aspx"
+          }
+        ]
       },
       {
         "id": "famous.ahmadi",
         "text": "الأحمدي",
         "english": "Ahmadi",
         "standard": "الأحمدي",
-        "noteAr": "الأحمدي، مدينة النفط في جنوب الكويت، بناها شركة النفط الكويتية",
-        "note": "Ahmadi is Kuwait's oil town in the south, built by the Kuwait Oil Company",
-        "example": "الأحمدي مدينة النفط الأولى في الكويت"
+        "noteAr": "الأحمدي مدينة نفطية في جنوب الكويت، أنشأتها شركة نفط الكويت سنة ١٩٤٦ لمساكن العاملين فيها",
+        "note": "Ahmadi is an oil town in southern Kuwait, founded in 1946 by the Kuwait Oil Company to house its workers",
+        "example": "الأحمدي مدينة النفط في الكويت",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage Centre: Ahmadi Company Town",
+            "titleAr": "اليونسكو: مدينة الأحمدي",
+            "url": "https://whc.unesco.org/en/tentativelists/6944/"
+          },
+          {
+            "title": "KUNA: Al-Ahmadi, mother of good and cradle of Kuwait's oil renaissance",
+            "titleAr": "كونا: مدينة الأحمدي.. أم الخير ومنطلق نهضة الكويت",
+            "url": "https://www.kuna.net.kw/ArticlePrintPage.aspx?id=2478332&language=ar"
+          }
+        ]
       },
       {
         "id": "famous.hawally",
         "text": "حولي",
         "english": "Hawally",
         "standard": "حولي",
-        "noteAr": "حولي، من أكثر مناطق الكويت زحمة، فيها محلات الكمبيوتر والموبايلات",
-        "note": "Hawally is one of Kuwait's busiest districts, known for electronics shops",
+        "noteAr": "حولي، منطقة في محافظة حولي، فيها محلات الكمبيوتر والموبايلات",
+        "note": "Hawally is a district in Hawalli Governorate with many computer and phone shops",
         "example": "حولي زحمة كل يوم"
       }
     ],
