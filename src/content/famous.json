@@ -7135,8 +7135,8 @@
         "text": "يا هلا بأهل حايل",
         "english": "Welcome, people of Hail",
         "standard": "أهلًا بأهل حائل",
-        "noteAr": "تحية الكرم الشمري، حايل قلب شمر ودار الجود",
-        "note": "The Shammari hospitality greeting; Hail is the heart of Shammar and generosity",
+        "noteAr": "تحية الكرم الشمري، وحايل دار شمر",
+        "note": "The Shammari hospitality greeting; Hail is the home of Shammar",
         "example": "يا هلا بأهل حايل، كرام من زمان."
       },
       {
@@ -7153,8 +7153,8 @@
         "text": "قلعة أعيرف",
         "english": "A'arif Fort",
         "standard": "قلعة أعيرف",
-        "noteAr": "القلعة الطينية على الجبل في وسط حايل، من أقدم معالم الشمال",
-        "note": "A'arif Fort is the mudbrick citadel on a hill in the centre of Hail, one of the north's oldest landmarks",
+        "noteAr": "قلعة طينية على قمة جبل عيرف في قلب حايل، تشرف على المدينة",
+        "note": "A'arif Fort is a mudbrick castle on Jabal Ayrif in the heart of Ha'il, looking out over the city",
         "example": "قلعة أعيرف من رموز حايل"
       },
       {
@@ -7183,54 +7183,78 @@
         "text": "جبل سلمى",
         "english": "Jabal Salma",
         "standard": "جبل سلمى",
-        "noteAr": "جبل سلمى في حائل، جبل أحمر ونقوش قديمة، ومقصد أهل المنطقة في الكشتات",
-        "note": "Jabal Salma in Ha'il is a red mountain with ancient carvings, a favorite camping spot for locals",
-        "example": "الشتاء في سلمى غير"
+        "noteAr": "جبل سلمى، أحد جبلي طيء شرق حايل، أعلى قمة فيه ١٢٠٠ متر",
+        "note": "Jabal Salma, one of the two Tayy mountains southeast of Ha'il, rises to 1,200 m",
+        "example": "الشتاء في سلمى غير",
+        "noteSources": [
+          {
+            "title": "Wikipedia (ar): Aja and Salma",
+            "titleAr": "ويكيبيديا: أجا وسلمى",
+            "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AC%D8%A7_%D9%88%D8%B3%D9%84%D9%85%D9%89"
+          },
+          {
+            "title": "Maaleam: the Aja and Salma mountains",
+            "titleAr": "معالم: جبال أجا وسلمى",
+            "url": "https://maaleam.com/ar/sa/hail/jabal-aja"
+          }
+        ]
       },
       {
         "id": "famous.faid",
         "text": "فيد",
         "english": "Faid",
         "standard": "فيد",
-        "noteAr": "فيد، بلدة تاريخية جنوب حايل، كانت محطة على طريق زبيدة للحج",
-        "note": "Faid is a historic town south of Ha'il, once a stop on the Zubaydah pilgrimage road",
-        "example": "فيد على درب زبيدة"
+        "noteAr": "فيد، بلدة أثرية شرق حايل، كانت محطة على طريق الحج بين الكوفة ومكة (درب زبيدة)",
+        "note": "Faid is a historic town east of Ha'il, a stop on the pilgrimage road between Kufa and Makkah (Darb Zubaydah)",
+        "example": "فيد على درب زبيدة",
+        "noteSources": [
+          {
+            "title": "Wikipedia (ar): Faid",
+            "titleAr": "ويكيبيديا: فيد",
+            "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%AF"
+          },
+          {
+            "title": "Asharq Al-Awsat: the archaeological site of Faid",
+            "titleAr": "الشرق الأوسط: موقع فيد الأثري",
+            "url": "https://aawsat.com/home/article/3953696/%D8%B2%D8%A7%D9%87%D9%8A-%D8%AD%D9%88%D8%A7%D8%B3/%D9%85%D9%88%D9%82%D8%B9-%D9%81%D9%8A%D8%AF-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A"
+          }
+        ]
       },
       {
         "id": "famous.baqaa",
         "text": "بقعاء",
         "english": "Baqa'a",
         "standard": "بقعاء",
-        "noteAr": "بقعاء، ثاني مدن منطقة حايل، مشهورة بسوقها وقلعتها",
-        "note": "Baqa'a is the Ha'il region's second city, known for its market and fort",
-        "example": "سوق بقعاء من أقدم أسواق الشمال"
+        "noteAr": "بقعاء، محافظة في منطقة حايل",
+        "note": "Baqa'a is a governorate in the Ha'il region",
+        "example": "سوق بقعاء فيه كل شي"
       },
       {
         "id": "famous.al_shinan",
         "text": "الشنان",
         "english": "Al-Shinan",
         "standard": "الشنان",
-        "noteAr": "الشنان، بلدة جنوب حايل، وبرجها الطيني من أعلى الأبراج الطينية في السعودية",
-        "note": "Al-Shinan is a town south of Ha'il whose mud-brick tower is among Saudi Arabia's tallest",
-        "example": "برج الشنان باقي من مئات السنين"
+        "noteAr": "الشنان، بلدة في منطقة حايل",
+        "note": "Al-Shinan is a town in the Ha'il region",
+        "example": "وصلنا الشنان قبل المغرب"
       },
       {
         "id": "famous.al_hait",
         "text": "الحائط",
         "english": "Al-Ha'it",
         "standard": "الحائط",
-        "noteAr": "الحائط، محافظة جنوب حائل، عندها إرث طويل في الزراعة والتجارة",
-        "note": "Al-Ha'it is a governorate south of Ha'il with a long farming and trading heritage",
-        "example": "الحائط تشتهر بتمورها"
+        "noteAr": "الحائط، محافظة في منطقة حايل",
+        "note": "Al-Ha'it is a governorate in the Ha'il region",
+        "example": "الحائط بلدة هادية"
       },
       {
         "id": "famous.mawqaq",
         "text": "موقق",
         "english": "Mawqaq",
         "standard": "موقق",
-        "noteAr": "موقق، بلدة قديمة غرب حائل، ذُكرت في الشعر الجاهلي",
-        "note": "Mawqaq is an old town west of Ha'il, mentioned in pre-Islamic poetry",
-        "example": "موقق بلدة عريقة من أيام امرئ القيس"
+        "noteAr": "موقق، بلدة في منطقة حايل",
+        "note": "Mawqaq is a town in the Ha'il region",
+        "example": "موقق بلدة صغيرة هادية"
       }
     ],
     "kuw": [
