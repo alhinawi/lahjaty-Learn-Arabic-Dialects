@@ -8928,9 +8928,21 @@
         "text": "الخريف",
         "english": "The Khareef (monsoon season)",
         "standard": "موسم الخريف",
-        "noteAr": "موسم الضباب والمطر الخفيف في صلالة، الناس بتيجي له من كل الخليج",
-        "note": "Salalah's season of mist and drizzle that draws visitors from across the Gulf",
-        "example": "نشوفك بالخريف، الجبال خضرا"
+        "noteAr": "موسم الضباب والمطر الخفيف في صلالة من يونيو لسبتمبر، والزوار بيجوا له من الخليج",
+        "note": "Salalah's season of mist and light rain, June to September, when visitors come from across the Gulf",
+        "example": "نشوفك بالخريف، الجبال خضرا",
+        "noteSources": [
+          {
+            "title": "Experience Oman: Dhofar",
+            "titleAr": "تجربة عمان: ظفار",
+            "url": "https://experienceoman.om/en/destinations/dhofar"
+          },
+          {
+            "title": "Oman Observer: Dhofar comes alive as early Khareef visitors arrive (4 Jul 2026)",
+            "titleAr": "عمان أوبزرفر: ظفار تنبض بوصول زوار الخريف المبكرين (٤ يوليو ٢٠٢٦)",
+            "url": "https://www.omanobserver.om/article/1192291/oman/dhofar-comes-alive-as-early-khareef-visitors-arrive"
+          }
+        ]
       },
       {
         "id": "famous.wajid",
@@ -8977,9 +8989,21 @@
         "text": "اللبان",
         "english": "Frankincense",
         "standard": "اللبان",
-        "noteAr": "ظفار أرض اللبان من آلاف السنين، وريحته في كل بيت",
-        "note": "Dhofar has been the land of frankincense for thousands of years; its scent is in every home",
-        "example": "بخّر البيت باللبان قبل ما يوصلون الضيوف"
+        "noteAr": "ظفار أرض اللبان، وفيها مواقع أرض اللبان المسجلة في اليونسكو",
+        "note": "Dhofar is the Land of Frankincense, with the UNESCO-listed Land of Frankincense sites",
+        "example": "بخّر البيت باللبان قبل ما يوصلون الضيوف",
+        "noteSources": [
+          {
+            "title": "UNESCO: Land of Frankincense",
+            "titleAr": "اليونسكو: أرض اللبان",
+            "url": "https://whc.unesco.org/en/list/1010/"
+          },
+          {
+            "title": "Experience Oman: Dhofar",
+            "titleAr": "تجربة عمان: ظفار",
+            "url": "https://experienceoman.om/en/destinations/dhofar"
+          }
+        ]
       },
       {
         "id": "famous.al_7een",
@@ -9016,63 +9040,147 @@
         "text": "مشكاك",
         "english": "Grilled meat skewers",
         "standard": "أسياخ اللحم المشوي",
-        "noteAr": "أشهر أكلة شارع عمانية، تلقاها في كل سوق في ظفار",
-        "note": "Oman's favorite street food, found in every Dhofar market",
-        "example": "العشا الليلة مشكاك من السوق."
+        "noteAr": "أكلة شارع عمانية مشهورة، بتتباع على الشوارع والشواطئ",
+        "note": "A popular Omani street food, sold at roadsides and beaches",
+        "example": "العشا الليلة مشكاك من السوق.",
+        "noteSources": [
+          {
+            "title": "Oman Observer: Mishkak, Omanis' favourite snack (4 Feb 2017)",
+            "titleAr": "عمان أوبزرفر: مشكاك، وجبة عمانية مفضلة (٤ فبراير ٢٠١٧)",
+            "url": "https://www.omanobserver.om/article/88609/LATEST%20NEWS/mishkak-omanis-favourite-snack"
+          },
+          {
+            "title": "Oman Magazine: There's Something About Mishkak, Oman's Favourite Street Food (13 Oct 2019)",
+            "titleAr": "مجلة عمان: عن المشكاك، أكل الشارع المفضل في عمان (١٣ أكتوبر ٢٠١٩)",
+            "url": "https://omanmagazine.com/2019/10/theres-something-about-mishkak-omans-favourite-street-food/"
+          }
+        ]
       },
       {
         "id": "famous.salalah",
         "text": "صلالة",
         "english": "Salalah",
         "standard": "صلالة",
-        "noteAr": "عاصمة ظفار، بتتحول لجنة خضرا في موسم الخريف",
-        "note": "Salalah, the capital of Dhofar, turns into a green paradise during the khareef monsoon season",
-        "example": "في الخريف العالم كله بتروح صلالة"
+        "noteAr": "عاصمة ظفار، وبتخضر جبالها وسهولها في موسم الخريف",
+        "note": "Salalah, the capital of Dhofar, turns green in the khareef season",
+        "example": "في الخريف بتيجي صلالة ناس من كل الخليج",
+        "noteSources": [
+          {
+            "title": "Rough Guides: Dhofar",
+            "titleAr": "راف جيدز: ظفار",
+            "url": "https://www.roughguides.com/oman/dhofar/"
+          },
+          {
+            "title": "Oman Observer: Salalah dazzles (11 Aug 2026)",
+            "titleAr": "عمان أوبزرفر: صلالة تبهر (١١ أغسطس ٢٠٢٦)",
+            "url": "https://www.omanobserver.om/article/1194340/oman/tourism/salalah-dazzles"
+          }
+        ]
       },
       {
         "id": "famous.wadi_darbat",
         "text": "وادي دربات",
         "english": "Wadi Darbat",
         "standard": "وادي دربات",
-        "noteAr": "وادي الشلالات والبحيرات قرب صلالة، بياخد العقل في الخريف",
-        "note": "Wadi Darbat near Salalah turns into a valley of waterfalls and lakes during the khareef",
-        "example": "في الخريف وادي دربات يصير أخضر كله"
+        "noteAr": "وادي في طاقة قرب صلالة، فيه بحيرات وشلالات بتنشط في الخريف",
+        "note": "A valley in Taqah near Salalah, with lakes and waterfalls that come alive in the khareef",
+        "example": "في الخريف وادي دربات يصير أخضر كله",
+        "noteSources": [
+          {
+            "title": "Experience Oman: Wadi Darbat",
+            "titleAr": "تجربة عمان: وادي دربات",
+            "url": "https://experienceoman.om/en/destinations/dhofar/wadi-darbat"
+          },
+          {
+            "title": "Oman Observer: Darbat, Salalah's must-see gem (29 Aug 2026)",
+            "titleAr": "عمان أوبزرفر: دربات، جوهرة صلالة (٢٩ أغسطس ٢٠٢٦)",
+            "url": "https://www.omanobserver.om/article/1195264/oman/tourism/darbat-salalahs-must-see-gem"
+          }
+        ]
       },
       {
         "id": "famous.al_mughsail",
         "text": "شاطئ المغسيل",
         "english": "Al Mughsail Beach",
         "standard": "شاطئ المغسيل",
-        "noteAr": "شاطئ ظفار الأبيض بنافوراته الطبيعية اللي بتفجر من الصخر وقت المد",
-        "note": "Al Mughsail near Salalah is famed for its white sands and natural blowholes that erupt through the rock",
-        "example": "نافورات المغسيل بتوصل عالي في الخريف"
+        "noteAr": "شاطئ المغسيل غرب صلالة، برمله الأبيض ونافوراته اللي بتفجر من الصخر لما البحر يهيج",
+        "note": "Al Mughsail west of Salalah: white sand and blowholes that erupt through the rock when the sea is rough",
+        "example": "نافورات المغسيل بتوصل عالي في الخريف",
+        "noteSources": [
+          {
+            "title": "Experience Oman: Al Mughsail Beach",
+            "titleAr": "تجربة عمان: شاطئ المغسيل",
+            "url": "https://experienceoman.om/en/destinations/dhofar/al-mughsail-beach"
+          },
+          {
+            "title": "Times of Oman: Crisp white sands of Mughsayl Beach (29 Jun 2021)",
+            "titleAr": "تايمز أوف عمان: رمال المغسيل البيضاء (٢٩ يونيو ٢٠٢١)",
+            "url": "https://cdn.timesofoman.com/article/103425-we-love-oman-crisp-white-sands-of-mughsayl-beach"
+          }
+        ]
       },
       {
         "id": "famous.taqah_castle",
         "text": "قلعة طاقة",
         "english": "Taqah Castle",
         "standard": "قلعة طاقة",
-        "noteAr": "قلعة طاقة شرق صلالة، حصن قديم يطل على الساحل، وفي الخريف تكون وسط الخضرة",
-        "note": "Taqah Castle east of Salalah is an old fort overlooking the coast, surrounded by green in khareef",
-        "example": "في الخريف قلعة طاقة وسط الخضرة"
+        "noteAr": "قلعة طاقة شرق صلالة، بقت مقر الوالي، واليوم فيها معروضات تراثية",
+        "note": "Taqah Castle east of Salalah served as the wali's headquarters and now houses heritage displays",
+        "example": "قلعة طاقة فيها معروضات من حياة أهل ظفار",
+        "noteSources": [
+          {
+            "title": "Oman Ministry of Information: Taqah Fort reflects traditional lifestyle of Dhofari people",
+            "titleAr": "وزارة الإعلام العُمانية: قلعة طاقة تعكس حياة أهل ظفار",
+            "url": "https://www.omaninfo.om/en/topics/4/show/1383"
+          },
+          {
+            "title": "Archnet: Taqah Castle",
+            "titleAr": "أركنت: قلعة طاقة",
+            "url": "https://www.archnet.org/sites/22155"
+          }
+        ]
       },
       {
         "id": "famous.sumhuram",
         "text": "سمهرم",
         "english": "Sumhuram (Khor Rori)",
         "standard": "سمهرم",
-        "noteAr": "سمهرم عند خور روري، ميناء اللبان القديم، من أيام مملكة حضرموت",
-        "note": "Sumhuram at Khor Rori was the ancient frankincense port of the Hadhramaut kingdom",
-        "example": "من سمهرم كان اللبان يروح للعالم"
+        "noteAr": "سمهرم عند خور روري، ميناء اللبان اللي أسسته مملكة حضرموت",
+        "note": "Sumhuram at Khor Rori was the frankincense port founded by the kingdom of Hadhramaut",
+        "example": "من سمهرم كان اللبان يروح للعالم",
+        "noteSources": [
+          {
+            "title": "UNESCO: Land of Frankincense",
+            "titleAr": "اليونسكو: أرض اللبان",
+            "url": "https://whc.unesco.org/en/list/1010/"
+          },
+          {
+            "title": "Ancient Arabia: Khawr Ruri, ancient Sumhuram",
+            "titleAr": "العربية القديمة: خور روري، سمهرم القديمة",
+            "url": "https://ancientarabia.huma-num.fr/dictionary/definition/khawr-ruri-ancient-sumhuram"
+          }
+        ]
       },
       {
         "id": "famous.mirbat",
         "text": "مرباط",
         "english": "Mirbat",
         "standard": "مرباط",
-        "noteAr": "مرباط، بلدة قديمة على بحر ظفار، بقلعتها التاريخية وبيوتها القديمة",
-        "note": "Mirbat is an old town on the Dhofar coast with a historic fort and old houses",
-        "example": "مرباط كانت ميناء خيل شرقي"
+        "noteAr": "مرباط على بحر ظفار، اسمها في اللهجة العمانية يعني مربط الخيل، وفيها قلعة تاريخية",
+        "note": "Mirbat on the Dhofar coast: its name means the stud of horses, and it has a historic castle",
+        "example": "مرباط كانت مشهورة بتربية الخيل وتصديرها",
+        "noteSources": [
+          {
+            "title": "Oman Observer: The crucial role of architecture in Mirbat's history (8 Feb 2023)",
+            "titleAr": "عمان أوبزرفر: دور العمارة في تاريخ مرباط (٨ فبراير ٢٠٢٣)",
+            "url": "https://www.omanobserver.om/article/1132456/features/travel/the-crucial-role-of-architecture-in-mirbats-history"
+          },
+          {
+            "title": "Experience Oman: Mirbat Castle",
+            "titleAr": "تجربة عمان: قلعة مرباط",
+            "url": "https://experienceoman.om/en/destinations/dhofar/mirbat-castle"
+          }
+        ]
       },
       {
         "id": "famous.ubar",
@@ -9141,9 +9249,21 @@
         "text": "ريسوت",
         "english": "Raysut",
         "standard": "ريسوت",
-        "noteAr": "ريسوت، غرب صلالة، فيها ميناء صلالة ومصنع الإسمنت",
-        "note": "Raysut, west of Salalah, holds Salalah Port and the cement plant",
-        "example": "ميناء صلالة في ريسوت من أكبر مواني المنطقة"
+        "noteAr": "ريسوت غرب صلالة، فيها ميناء صلالة ومصنع الإسمنت",
+        "note": "Raysut west of Salalah holds the Port of Salalah and the cement plant",
+        "example": "ميناء صلالة في ريسوت من أكبر مواني البلد",
+        "noteSources": [
+          {
+            "title": "Rough Guides: Dhofar",
+            "titleAr": "راف جيدز: ظفار",
+            "url": "https://www.roughguides.com/oman/dhofar/"
+          },
+          {
+            "title": "Raysut Cement Company: marketing and sales network",
+            "titleAr": "شركة ريسوت للإسمنت: شبكة التسويق والمبيعات",
+            "url": "https://raysutcement.om/our-business/marketing-sales-network"
+          }
+        ]
       }
     ],
     "san": [
