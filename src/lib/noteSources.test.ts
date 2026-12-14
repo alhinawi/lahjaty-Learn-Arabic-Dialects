@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the two hundred and forty-three scoped context notes at two sources each', () => {
+  it('keeps the two hundred and fifty-three scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], 
@@ -84,7 +84,10 @@ describe('note source metadata', () => {
       ['oma', 'famous.jabal_shams'], ['oma', 'famous.nizwa_fort'], ['oma', 'famous.sqb_grand_mosque'],
       ['oma', 'famous.bahla_fort'], ['oma', 'famous.muttrah_corniche'], ['oma', 'famous.sur_oman'],
       ['oma', 'famous.jabal_akhdar_oman'], ['oma', 'famous.nakhal'], ['oma', 'famous.rustaq'],
-      ['dho', 'famous.ubar'], ['dho', 'famous.al_baleed'], ['dho', 'famous.jabal_samhan'],
+      ['dho', 'famous.kharif'], ['dho', 'famous.buyot_al_luban'], ['dho', 'famous.mashakek'], ['dho', 'famous.salalah'],
+      ['dho', 'famous.wadi_darbat'], ['dho', 'famous.al_mughsail'], ['dho', 'famous.taqah_castle'], ['dho', 'famous.sumhuram'],
+      ['dho', 'famous.mirbat'], ['dho', 'famous.ubar'], ['dho', 'famous.al_baleed'], ['dho', 'famous.jabal_samhan'],
+      ['dho', 'famous.raysut'],
       ['san', 'famous.qishr'], ['san', 'famous.bint_al_sahn'], ['san', 'famous.bab_al_yemen'], ['san', 'famous.souk_al_milh'], ['san', 'famous.sanaa_great_mosque'],
       ['san', 'famous.dar_al_hajar'], ['san', 'famous.saleh_mosque'], ['san', 'famous.jabal_nuqum'], ['san', 'famous.national_museum_ye'], ['san', 'famous.bab_shaub'],
       ['ade', 'famous.shahi_3adani'], ['ade', 'famous.kareeter'], ['ade', 'famous.malooh'], ['ade', 'famous.tawila_tanks'], ['ade', 'famous.port_aden'],
