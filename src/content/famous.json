@@ -8583,8 +8583,8 @@
         "text": "شو الأخبار؟",
         "english": "What's the news?",
         "standard": "ما الأخبار؟",
-        "noteAr": "جزء من تبادل الأخبار المشهور في عُمان",
-        "note": "Part of Oman's famous news exchange",
+        "noteAr": "سؤال عن الأخبار بعد التحية",
+        "note": "Asking after the news, after the greeting",
         "example": "شو الأخبار؟ شو العلوم؟",
         "concept": "whats_up"
       },
@@ -8593,8 +8593,8 @@
         "text": "واجد",
         "english": "A lot / Very",
         "standard": "كثيرًا",
-        "noteAr": "كلمة عُمانية مشهورة للكمية والتأكيد",
-        "note": "A well-known Omani word for 'lots' and 'very'",
+        "noteAr": "كلمة عُمانية للكمية والتأكيد",
+        "note": "An Omani word for 'lots' and 'very'",
         "example": "الجو حارّ واجد اليوم",
         "concept": "alot"
       },
@@ -8623,9 +8623,21 @@
         "text": "القهوة والحلوى",
         "english": "Coffee and halwa",
         "standard": "القهوة والحلوى",
-        "noteAr": "أول حاجة بتتقدّم للضيف في عُمان، والحلوى العُمانية مشهورة",
-        "note": "The first thing a guest gets in Oman; Omani halwa is famous",
-        "example": "تفضّل القهوة والحلوى أول"
+        "noteAr": "أول ما يُقدَّم للضيف في عُمان القهوة والتمر، ومعاها الحلوى العُمانية",
+        "note": "In Oman the hospitality course starts with coffee and dates, with Omani halwa alongside",
+        "example": "تفضّل القهوة والحلوى أول",
+        "noteSources": [
+          {
+            "title": "Oman Observer: Omani Qahwa, the essence of Omani hospitality",
+            "titleAr": "عمان أوبزرفر: القهوة العمانية جوهر الضيافة",
+            "url": "https://www.omanobserver.om/article/36876/Oman/omani-qahwa-the-essence-of-omani-hospitality"
+          },
+          {
+            "title": "Times of Oman: Savour the flavours of Oman",
+            "titleAr": "تايمز أوف عمان: تذوّق نكهات عُمان",
+            "url": "https://timesofoman.com/article/104237-we-love-oman-savour-the-flavours-of-oman"
+          }
+        ]
       },
       {
         "id": "famous.al_7een",
@@ -8652,8 +8664,8 @@
         "text": "ما عليه",
         "english": "It's fine / No worries",
         "standard": "لا بأس",
-        "noteAr": "تهوين مشهور في عُمان",
-        "note": "A well-known Omani 'no worries'",
+        "noteAr": "تهوين في الكلام اليومي",
+        "note": "An Omani 'no worries'",
         "example": "تأخّرت؟ ما عليه",
         "concept": "no_problem"
       },
@@ -8672,46 +8684,106 @@
         "text": "الفوالة",
         "english": "The Omani welcome spread",
         "standard": "مائدة الضيافة",
-        "noteAr": "صينية الضيافة العمانية: قهوة وحلويات وفواكه تُقدّم للضيف",
-        "note": "The Omani hospitality tray of coffee, sweets and fruit served to guests",
+        "noteAr": "الفوالة مائدة الضيافة: فواكه موسمية وتمر وقهوة وحلوى عُمانية",
+        "note": "The fawala is the hospitality spread: seasonal fruit, dates, coffee and Omani halwa",
         "example": "تفضل، الفوالة جاهزة.",
-        "concept": "house"
+        "concept": "house",
+        "noteSources": [
+          {
+            "title": "Al Jazeera: Omani halwa, a thriving folk heritage",
+            "titleAr": "الجزيرة نت: الحلوى العُمانية موروث شعبي يزدهر خليجيا",
+            "url": "https://www.aljazeera.net/misc/2013/4/29/%d8%a7%d9%84%d8%ad%d9%84%d9%88%d9%89-%d8%a7%d9%84%d8%b9%d9%8f%d9%85%d8%a7%d9%86%d9%8a%d8%a9-%d9%85%d9%88%d8%b1%d9%88%d8%ab-%d8%b4%d8%b9%d8%a8%d9%8a-%d9%8a%d8%b2%d8%af%d9%87%d8%b1"
+          },
+          {
+            "title": "Al Bayan: The fawala, a mark of hospitality",
+            "titleAr": "البيان: «الفوالة» عنوان للضيافة والكرم",
+            "url": "https://www.albayan.ae/five-senses/2010-09-10-1.282105"
+          }
+        ]
       },
       {
         "id": "famous.7alwa_omani",
         "text": "الحلوى العمانية",
         "english": "Omani halwa",
         "standard": "الحلوى العمانية",
-        "noteAr": "حلوى الزعفران والهيل وماء الورد، تتقدم مع القهوة في كل مناسبة",
-        "note": "Omani halwa, made with saffron, cardamom and rosewater, is served with coffee at every celebration",
-        "example": "العيد ما يحلى إلا بالحلوى العمانية"
+        "noteAr": "حلوى بالسمن والسكر والنشا، مع زعفران وهيل وماء ورد، وتُقدَّم مع القهوة للضيوف وفي المناسبات",
+        "note": "Halwa of ghee, sugar and starch with saffron, cardamom and rosewater, served with coffee to guests and at celebrations",
+        "example": "العيد ما يحلى إلا بالحلوى العمانية",
+        "noteSources": [
+          {
+            "title": "Middle East Eye: Oman's halwa is a sweet secret",
+            "titleAr": "ميدل إيست آي: حلوى عُمان سرّ حلو",
+            "url": "https://www.middleeasteye.net/discover/sweet-secrets-omans-halwa-national-treasure"
+          },
+          {
+            "title": "Times of Oman: Savour the flavours of Oman",
+            "titleAr": "تايمز أوف عمان: تذوّق نكهات عُمان",
+            "url": "https://timesofoman.com/article/104237-we-love-oman-savour-the-flavours-of-oman"
+          }
+        ]
       },
       {
         "id": "famous.jabal_shams",
         "text": "جبل شمس",
         "english": "Jebel Shams",
         "standard": "جبل شمس",
-        "noteAr": "أعلى قمة في عمان، وعنده أخدود يسمونه جراند كانيون العرب",
-        "note": "Jebel Shams is Oman's highest peak, overlooking the 'Grand Canyon of Arabia'",
-        "example": "التخييم على جبل شمس في الشتاء شي ثاني"
+        "noteAr": "أعلى قمة في عُمان، فوق ٣٠٠٠ متر، وجنبه وادي غول اللي يسمونه جراند كانيون العرب",
+        "note": "Oman's highest peak, over 3,000 metres, beside Wadi Ghul, known as the Grand Canyon of Arabia",
+        "example": "التخييم على جبل شمس في الشتاء شي ثاني",
+        "noteSources": [
+          {
+            "title": "Oman Air: Jebel Shams",
+            "titleAr": "الطيران العماني: جبل شمس",
+            "url": "https://www.omanair.com/en/explore-oman/places-to-visit-in-oman/jebel-shams"
+          },
+          {
+            "title": "Oman Observer: From the top of Jabal Shams",
+            "titleAr": "عمان أوبزرفر: من قمة جبل شمس",
+            "url": "https://www.omanobserver.om/article/1158422/features/travel/from-the-top-of-jabal-shams-a-touristic-experience-to-explore-nature"
+          }
+        ]
       },
       {
         "id": "famous.nizwa_fort",
         "text": "قلعة نزوى",
         "english": "Nizwa Fort",
         "standard": "قلعة نزوى",
-        "noteAr": "أشهر قلعة في عمان، برجها الدائري الضخم حارس عاصمة عمان القديمة",
-        "note": "Nizwa Fort with its massive round tower is Oman's most visited castle, guarding the old capital",
-        "example": "نزوى قلعة وسوق وتاريخ"
+        "noteAr": "قلعة نزوى ببرجها الدائري الكبير، بُنيت في القرن السابع عشر، ونزوى كانت عاصمة عُمان القديمة",
+        "note": "Nizwa Fort, with its great round tower, was built in the 17th century in what was Oman's old capital",
+        "example": "نزوى قلعة وسوق وتاريخ",
+        "noteSources": [
+          {
+            "title": "Experience Oman: Nizwa Fort",
+            "titleAr": "تجربة عمان: قلعة نزوى",
+            "url": "https://experienceoman.om/en/destinations/al-dakhiliyah/nizwa-fort"
+          },
+          {
+            "title": "Archnet: Qal'a Nizwa",
+            "titleAr": "أركنت: قلعة نزوى",
+            "url": "https://www.archnet.org/sites/4819"
+          }
+        ]
       },
       {
         "id": "famous.sqb_grand_mosque",
         "text": "جامع السلطان قابوس الأكبر",
         "english": "Sultan Qaboos Grand Mosque",
         "standard": "جامع السلطان قابوس الأكبر",
-        "noteAr": "جامع السلطان قابوس الأكبر في مسقط، سجادته كانت أكبر سجادة يدوية في العالم",
-        "note": "Sultan Qaboos Grand Mosque in Muscat once held the world's largest hand-woven carpet",
-        "example": "الجامع الأكبر في مسقط يستاهل الزيارة"
+        "noteAr": "جامع السلطان قابوس الأكبر في مسقط، سجادته ٤٣٤٣ متر مربع وكانت أكبر سجادة يدوية في العالم",
+        "note": "Sultan Qaboos Grand Mosque in Muscat: its 4,343-square-metre prayer carpet was the world's largest hand-woven carpet",
+        "example": "الجامع الأكبر في مسقط يستاهل الزيارة",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Sultan Qaboos Grand Mosque",
+            "titleAr": "ويكيبيديا: جامع السلطان قابوس الأكبر",
+            "url": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque"
+          },
+          {
+            "title": "Iran Carpet Company release: the largest hand-made carpet in history",
+            "titleAr": "بيان شركة السجاد الإيرانية: أكبر سجادة يدوية في التاريخ",
+            "url": "https://www.jozan.net/the-largest-hand-made-carpet-in-history/"
+          }
+        ]
       },
       {
         "id": "famous.bahla_fort",
@@ -8739,45 +8811,105 @@
         "text": "كورنيش مطرح",
         "english": "the Muttrah corniche",
         "standard": "كورنيش مطرح",
-        "noteAr": "كورنيش مطرح وسوق مطرح، من أقدم أسواق عمان على البحر",
-        "note": "The Muttrah corniche and its souq are among Oman's oldest markets on the sea",
-        "example": "سوق مطرح ريحة اللبان في كل مكان"
+        "noteAr": "سوق مطرح من أقدم أسواق عُمان، عمره حوالي ٢٠٠ سنة، والكورنيش اللي جنبه ٣ كيلومتر على البحر",
+        "note": "Muttrah Souq is one of Oman's oldest markets, about 200 years old, on a 3-kilometre corniche",
+        "example": "سوق مطرح ريحة اللبان في كل مكان",
+        "noteSources": [
+          {
+            "title": "Experience Oman: Mutrah Souq",
+            "titleAr": "تجربة عمان: سوق مطرح",
+            "url": "https://experienceoman.om/en/destinations/muscat/mutrah-souq"
+          },
+          {
+            "title": "Oman Observer: Muttrah Corniche",
+            "titleAr": "عمان أوبزرفر: كورنيش مطرح",
+            "url": "https://www.omanobserver.om/article/1156623/oman/muttrah-corniche-omans-scenic-waterfront"
+          }
+        ]
       },
       {
         "id": "famous.sur_oman",
         "text": "صور",
         "english": "Sur",
         "standard": "صور",
-        "noteAr": "صور، مدينة بناء السفن الشراعية على ساحل عمان الشرقي",
-        "note": "Sur is the dhow-building city on Oman's eastern coast",
-        "example": "أحواض صور لسه تبني السفن"
+        "noteAr": "صور على ساحل عُمان الشرقي، مدينة تاريخية مشهورة ببناء السفن الخشبية",
+        "note": "Sur, on Oman's east coast, is a historic city known for building wooden dhows",
+        "example": "أحواض صور لسه تبني السفن",
+        "noteSources": [
+          {
+            "title": "Oman Observer: The City of Sur, the heart of shipbuilding",
+            "titleAr": "عمان أوبزرفر: مدينة صور قلب بناء السفن",
+            "url": "https://www.omanobserver.om/article/1128945/features/arts/the-city-of-sur-the-heart-of-shipbuilding-in-oman"
+          },
+          {
+            "title": "Experience Oman: Al Sharqiyah South",
+            "titleAr": "تجربة عمان: جنوب الشرقية",
+            "url": "https://experienceoman.om/en/destinations/al-sharqiyah-south"
+          }
+        ]
       },
       {
         "id": "famous.jabal_akhdar_oman",
         "text": "الجبل الأخضر",
         "english": "Jabal Akhdar (Oman)",
         "standard": "الجبل الأخضر",
-        "noteAr": "الجبل الأخضر في عمان، بلد الرمان والورد، ومصايفه على حافة الجبل",
-        "note": "Oman's Jabal Akhdar is the land of pomegranates and roses, with terrace farms on the cliffs",
-        "example": "ورد الجبل الأخضر يعملون منه ماء الورد"
+        "noteAr": "الجبل الأخضر فوق ٣٠٠٠ متر، بمدرجاته وبساتين الرمان والورد، وبيتعمل من ورده ماء الورد",
+        "note": "Jabal Akhdar rises above 3,000 metres, with terraced farms of pomegranates and roses that are distilled into rosewater",
+        "example": "ورد الجبل الأخضر يعملون منه ماء الورد",
+        "noteSources": [
+          {
+            "title": "Experience Oman: Rose season in Al Jabal Al Akhdar",
+            "titleAr": "تجربة عمان: موسم الورد في الجبل الأخضر",
+            "url": "https://seasons.experienceoman.om/en/landing/24321/rose"
+          },
+          {
+            "title": "Visit Oman: Jabal Akhdar",
+            "titleAr": "زر عُمان: الجبل الأخضر",
+            "url": "https://visitoman.om/en/destination/jak"
+          }
+        ]
       },
       {
         "id": "famous.nakhal",
         "text": "نخل",
         "english": "Nakhal",
         "standard": "نخل",
-        "noteAr": "نخل، بلدة قديمة في الباطنة، فيها قلعة على الصخر وعيون ماء حارة",
-        "note": "Nakhal in the Batinah has a fort on the rocks and hot springs",
-        "example": "قلعة نخل مبنية على صخرة كبيرة"
+        "noteAr": "نخل في جنوب الباطنة، قلعتها على صخرة كبيرة تطل على بساتين النخل، وجنبها عين الثوارة بمياهها الحارة",
+        "note": "Nakhal in South Al Batinah: its fort sits on a rocky outcrop over the palm groves, beside the hot waters of Ain Al Thawarah",
+        "example": "قلعة نخل مبنية على صخرة كبيرة",
+        "noteSources": [
+          {
+            "title": "Experience Oman: Nakhal Fort",
+            "titleAr": "تجربة عمان: قلعة نخل",
+            "url": "https://experienceoman.om/en/destinations/al-batinah-south/nakhl-fort"
+          },
+          {
+            "title": "Times of Oman: Nakhal, date palms and hot springs",
+            "titleAr": "تايمز أوف عمان: نخل وبساتين النخيل والعيون الحارة",
+            "url": "https://timesofoman.com/article/91498-nakhal-beckoning-date-palm-and-hot-water-springs"
+          }
+        ]
       },
       {
         "id": "famous.rustaq",
         "text": "الرستاق",
         "english": "Rustaq",
         "standard": "الرستاق",
-        "noteAr": "الرستاق، من أقدم مدن عمان، كانت عاصمة البلاد، وقلعتها كبيرة",
-        "note": "Rustaq is among Oman's oldest towns, once its capital, with a large fort",
-        "example": "قلعة الرستاق من أكبر قلاع عمان"
+        "noteAr": "الرستاق، قلعتها بُنيت أول مرة حوالي ١٢٥٠م وأعاد اليعاربة بناءها، وكانت الرستاق عاصمة عُمان في عهد الإمام ناصر بن مرشد",
+        "note": "Rustaq's fort dates to around 1250 and was rebuilt under the Ya'aruba imams, when Rustaq served as Oman's capital",
+        "example": "قلعة الرستاق بناها اليعاربة من جديد",
+        "noteSources": [
+          {
+            "title": "Oman Ministry of Information: Rustaq Fort",
+            "titleAr": "وزارة الإعلام العُمانية: قلعة الرستاق",
+            "url": "https://omaninfo.om/mainsections/52/show/81"
+          },
+          {
+            "title": "Wikipedia: Rustaq",
+            "titleAr": "ويكيبيديا: الرستاق",
+            "url": "https://en.wikipedia.org/wiki/Rustaq"
+          }
+        ]
       }
     ],
     "dho": [
