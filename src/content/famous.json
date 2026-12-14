@@ -8251,8 +8251,8 @@
         "text": "شلونك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "السلام البحريني المعتاد",
-        "note": "The usual Bahraini greeting",
+        "noteAr": "التحية اليومية في البحرين",
+        "note": "The daily greeting in Bahrain",
         "example": "شلونك حبيبي؟ شلون الشغل؟",
         "concept": "how_are_you"
       },
@@ -8291,8 +8291,8 @@
         "text": "حبيبي",
         "english": "My dear",
         "standard": "يا عزيزي",
-        "noteAr": "البحرينيين مشهورين بالطيبة، و«حبيبي» في كل جملة",
-        "note": "Bahrainis are known for warmth, with 'habibi' in every sentence",
+        "noteAr": "«حبيبي» كلمة ودّ تُستخدم دايم في الكلام اليومي",
+        "note": "An affectionate word used all the time in everyday speech",
         "example": "تفضّل حبيبي، البيت بيتك",
         "concept": "dear"
       },
@@ -8301,8 +8301,8 @@
         "text": "ماكو",
         "english": "There isn't",
         "standard": "لا يوجد",
-        "noteAr": "كلمة النفي المشهورة",
-        "note": "The well-known 'none'",
+        "noteAr": "كلمة النفي",
+        "note": "The word for 'there isn't any'",
         "example": "ماكو زحمة اليوم",
         "concept": "none"
       },
@@ -8361,18 +8361,42 @@
         "text": "لؤلؤ البحرين",
         "english": "Bahraini pearls",
         "standard": "لؤلؤ البحرين",
-        "noteAr": "البحرين كانت عاصمة الغوص على اللؤلؤ في العالم",
-        "note": "Bahrain was the world capital of natural pearl diving, and its pearling heritage is UNESCO-listed",
-        "example": "جدي كان غواص لؤلؤ في المحرق"
+        "noteAr": "البحرين كانت عاصمة الغوص على اللؤلؤ في الخليج، وتراث الغوص فيها مسجل في اليونسكو",
+        "note": "Bahrain was the pearling capital of the Arabian Gulf, and its pearling heritage is UNESCO-listed",
+        "example": "جدي كان غواص لؤلؤ في المحرق",
+        "noteSources": [
+          {
+            "title": "Pearling Path: History of Pearling",
+            "titleAr": "طريق اللؤلؤ: تاريخ الغوص على اللؤلؤ",
+            "url": "https://pearlingpath.bh/en/history-of-pearling/"
+          },
+          {
+            "title": "UNESCO: Pearling, Testimony of an Island Economy",
+            "titleAr": "اليونسكو: أنشطة اللؤلؤ، شهادة على اقتصاد الجزيرة",
+            "url": "https://whc.unesco.org/en/list/1364"
+          }
+        ]
       },
       {
         "id": "famous.shajarat_al_hayat",
         "text": "شجرة الحياة",
         "english": "the Tree of Life",
         "standard": "شجرة الحياة",
-        "noteAr": "شجرة عمرها أكثر من ٤٠٠ سنة واقفة لحالها في وسط الصحرا البحرينية",
-        "note": "Bahrain's Tree of Life has stood alone in the desert for over 400 years with no known water source",
-        "example": "شجرة الحياة من غرائب البحرين"
+        "noteAr": "شجرة عمرها أكثر من ٤٠٠ سنة واقفة لحالها في صحرا البحرين، وما في مصدر ماي معروف قريب منها",
+        "note": "Bahrain's Tree of Life has stood alone in the desert for over 400 years, with no known nearby water source",
+        "example": "شجرة الحياة من غرائب البحرين",
+        "noteSources": [
+          {
+            "title": "Bahrain Tourism: Tree of Life",
+            "titleAr": "هيئة البحرين للسياحة: شجرة الحياة",
+            "url": "https://www.bahrain.com/en/tree-of-life"
+          },
+          {
+            "title": "Wikipedia: Tree of Life (Bahrain)",
+            "titleAr": "ويكيبيديا: شجرة الحياة (البحرين)",
+            "url": "https://en.wikipedia.org/wiki/Tree_of_Life_(Bahrain)"
+          }
+        ]
       },
       {
         "id": "famous.bab_al_bahrain",
@@ -8381,7 +8405,19 @@
         "standard": "باب البحرين",
         "noteAr": "البوابة التاريخية في وسط المنامة، مدخل سوق المنامة القديم من سنة ١٩٤٩",
         "note": "Bab Al Bahrain is the historic gateway to Manama's old souq, standing since 1949",
-        "example": "من باب البحرين تبدأ جولة السوق"
+        "example": "من باب البحرين تبدأ جولة السوق",
+        "noteSources": [
+          {
+            "title": "Bahrain Authority for Culture and Antiquities: Bab al Bahrain",
+            "titleAr": "هيئة البحرين للثقافة والآثار: باب البحرين",
+            "url": "https://culture.gov.bh/en/visitingbahrain/CulturalTourism/Destinations/Name%2C10129%2Cen.php"
+          },
+          {
+            "title": "Wikipedia: Bab Al Bahrain",
+            "titleAr": "ويكيبيديا: باب البحرين",
+            "url": "https://en.wikipedia.org/wiki/Bab_Al_Bahrain"
+          }
+        ]
       },
       {
         "id": "famous.bahrain_fort",
@@ -8409,18 +8445,42 @@
         "text": "مسجد الفاتح",
         "english": "Al-Fateh Grand Mosque",
         "standard": "مسجد الفاتح",
-        "noteAr": "مسجد الفاتح في المنامة، من أكبر مساجد العالم، وقبته من الألياف الزجاجية",
-        "note": "Al-Fateh Grand Mosque in Manama is among the world's largest, with a fibreglass dome",
-        "example": "مسجد الفاتح يتسع لسبعة آلاف"
+        "noteAr": "مسجد الفاتح في المنامة، أكبر مسجد في البحرين، وقبته من الألياف الزجاجية",
+        "note": "Al-Fateh Grand Mosque in Manama is Bahrain's largest mosque, with a fibreglass dome",
+        "example": "مسجد الفاتح يتسع لسبعة آلاف",
+        "noteSources": [
+          {
+            "title": "Bahrain Authority for Culture and Antiquities: Al Fateh Mosque",
+            "titleAr": "هيئة البحرين للثقافة والآثار: مسجد الفاتح",
+            "url": "https://culture.gov.bh/en/visitingbahrain/CulturalTourism/Destinations/Name%2C10534%2Cen.php"
+          },
+          {
+            "title": "Bahrain Tourism: Al-Fateh Grand Mosque",
+            "titleAr": "هيئة البحرين للسياحة: مسجد الفاتح الكبير",
+            "url": "https://www.bahrain.com/en/al-fateh-grand-mosque"
+          }
+        ]
       },
       {
         "id": "famous.king_fahd_causeway",
         "text": "جسر الملك فهد",
         "english": "the King Fahd Causeway",
         "standard": "جسر الملك فهد",
-        "noteAr": "جسر الملك فهد يربط البحرين بالسعودية، حوالي 25 كيلو فوق البحر",
-        "note": "The King Fahd Causeway links Bahrain to Saudi Arabia over some 25 kilometres of sea",
-        "example": "ناس وايد يسافرون للخبر على الجسر"
+        "noteAr": "جسر الملك فهد يربط البحرين بالسعودية، ٢٥ كيلومتر فوق البحر، وافتُتح سنة ١٩٨٦",
+        "note": "The King Fahd Causeway links Bahrain to Saudi Arabia over 25 kilometres of sea, and opened in 1986",
+        "example": "ناس وايد يسافرون للخبر على الجسر",
+        "noteSources": [
+          {
+            "title": "Wikipedia: King Fahd Causeway",
+            "titleAr": "ويكيبيديا: جسر الملك فهد",
+            "url": "https://en.wikipedia.org/wiki/King_Fahd_Causeway"
+          },
+          {
+            "title": "Saudipedia: King Fahd Causeway",
+            "titleAr": "سعوديبيديا: جسر الملك فهد",
+            "url": "https://saudipedia.com/en/king-fahd-causeway"
+          }
+        ]
       },
       {
         "id": "famous.muharraq",
@@ -8448,27 +8508,63 @@
         "text": "الرفاع",
         "english": "Riffa",
         "standard": "الرفاع",
-        "noteAr": "الرفاع، من أكبر مدن البحرين، وقلعة الشيخ سلمان فيها تطل على الوادي",
-        "note": "Riffa is among Bahrain's largest towns, its Sheikh Salman fort overlooking the valley",
-        "example": "قلعة الرفاع على حافة وادي الحنينية"
+        "noteAr": "الرفاع، وفيها قلعة الشيخ سلمان بن أحمد الفاتح، بُنيت سنة ١٨١٢ وتطل على وادي الحنينية",
+        "note": "Riffa holds Sheikh Salman bin Ahmed Al Fateh Fort, built in 1812 and overlooking Wadi Al-Hunainiyah",
+        "example": "قلعة الرفاع على حافة وادي الحنينية",
+        "noteSources": [
+          {
+            "title": "Bahrain Tourism: Sheikh Salman Bin Ahmed Al-Fateh Fort",
+            "titleAr": "هيئة البحرين للسياحة: قلعة الشيخ سلمان بن أحمد الفاتح",
+            "url": "https://www.bahrain.com/en/sheikh-salman-bin-ahmed-al-fateh-fort"
+          },
+          {
+            "title": "Wikipedia: Riffa Fort",
+            "titleAr": "ويكيبيديا: قلعة الرفاع",
+            "url": "https://en.wikipedia.org/wiki/Riffa_Fort"
+          }
+        ]
       },
       {
         "id": "famous.aali",
         "text": "عالي",
         "english": "A'ali",
         "standard": "عالي",
-        "noteAr": "عالي، قرية الفخار في وسط البحرين، وحولها مدافن دلمون",
-        "note": "A'ali is Bahrain's pottery village, ringed by the Dilmun burial mounds",
-        "example": "فخار عالي يتباع في كل البحرين"
+        "noteAr": "عالي، قرية الفخار غرب المنامة، وحولها مدافن دلمون الملكية",
+        "note": "A'ali is the pottery village west of Manama, ringed by the Dilmun royal burial mounds",
+        "example": "فخار عالي يتباع في كل البحرين",
+        "noteSources": [
+          {
+            "title": "KUNA: Bahrain's pottery craft survives modernization",
+            "titleAr": "كونا: حرفة الفخار في البحرين تصمد أمام التحديث",
+            "url": "https://www.kuna.net.kw/ArticleDetails.aspx?id=2480197&language=en"
+          },
+          {
+            "title": "UNESCO: Dilmun Burial Mounds",
+            "titleAr": "اليونسكو: مدافن دلمون",
+            "url": "https://whc.unesco.org/en/list/1542/"
+          }
+        ]
       },
       {
         "id": "famous.sitra",
         "text": "سترة",
         "english": "Sitra",
         "standard": "سترة",
-        "noteAr": "سترة، جزيرة صناعية جنوب شرق المنامة، فيها المصفاة",
-        "note": "Sitra is an industrial island southeast of Manama with the refinery",
-        "example": "سترة فيها ميناء النفط"
+        "noteAr": "سترة، جزيرة جنوب المنامة فيها مصفاة النفط",
+        "note": "Sitra is an island just south of Manama, home to Bahrain's oil refinery",
+        "example": "سترة فيها ميناء النفط",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Sitra",
+            "titleAr": "ويكيبيديا: سترة",
+            "url": "https://en.wikipedia.org/wiki/Sitra"
+          },
+          {
+            "title": "Bapco: About Us, history",
+            "titleAr": "بابكو: نبذة عنا، التاريخ",
+            "url": "https://www.bapco.net/en/about-us/history"
+          }
+        ]
       }
     ],
     "oma": [
