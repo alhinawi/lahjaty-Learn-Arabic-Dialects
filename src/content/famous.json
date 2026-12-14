@@ -7906,8 +7906,8 @@
         "text": "إشحالك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "السلام القطري المشهور",
-        "note": "The well-known Qatari greeting",
+        "noteAr": "التحية اليومية في قطر",
+        "note": "The everyday Qatari greeting",
         "example": "إشحالك؟ إشحال الأهل؟",
         "concept": "how_are_you"
       },
@@ -7939,7 +7939,19 @@
         "noteAr": "سؤال استغراب من «صدق»",
         "note": "A 'really?' from 'sidq'",
         "example": "صج؟ خلصت الشغل؟",
-        "concept": "really"
+        "concept": "really",
+        "noteSources": [
+          {
+            "title": "Al-Ittihad: صُدُق؟ صج؟ عَن جد؟",
+            "titleAr": "الاتحاد: صُدُق؟ صج؟ عَن جد؟",
+            "url": "https://www.aletihad.ae/wejhatarticle/6323/%D8%B5%D9%8F%D8%AF%D9%8F%D9%82%D8%9F-%D8%B5%D8%AC%D8%9F-%D8%B9%D9%8E%D9%86-%D8%AC%D8%AF%D8%9F"
+          },
+          {
+            "title": "Mo3jam: صج",
+            "titleAr": "معجم: صج",
+            "url": "https://ar.mo3jam.com/term/%D8%B5%D8%AC"
+          }
+        ]
       },
       {
         "id": "famous.ya_hala",
@@ -7976,9 +7988,21 @@
         "text": "سوق واقف",
         "english": "Souq Waqif",
         "standard": "سوق واقف",
-        "noteAr": "أشهر سوق قديم في الدوحة، مكان السهر والقهوة",
-        "note": "Doha's best-known old market, the place for evenings and coffee",
-        "example": "نتعشّى الليلة بسوق واقف"
+        "noteAr": "سوق واقف مبني على موقع سوق الدوحة التجاري القديم، ومن أهم معالم الدوحة التراثية",
+        "note": "Souq Waqif stands on the site of Doha's century-old trading market and is one of the city's main heritage landmarks",
+        "example": "نتعشّى الليلة بسوق واقف",
+        "noteSources": [
+          {
+            "title": "Visit Qatar: Souq Waqif",
+            "titleAr": "قطر للسياحة: سوق واقف",
+            "url": "https://visitqatar.com/intl-en/things-to-do/shopping/souqs/souq-waqif"
+          },
+          {
+            "title": "QNA: Traditional Shops in Souq Waqif",
+            "titleAr": "وكالة الأنباء القطرية: المحال التقليدية في سوق واقف",
+            "url": "https://www.qna.org.qa/en/News-Area/News/2024-11/09/0027-traditional-shops-in-souq-waqif-enduring-legacy%2C-visual-pleasure"
+          }
+        ]
       },
       {
         "id": "famous.chai",
@@ -8015,54 +8039,126 @@
         "text": "كتارا",
         "english": "Katara Cultural Village",
         "standard": "قرية كتارا الثقافية",
-        "noteAr": "أشهر معلم ثقافي في الدوحة، عروض ومهرجانات طول السنة",
-        "note": "Katara is Doha's cultural village on the waterfront, home to festivals, amphitheatre shows and galleries",
-        "example": "يلا نروح كتارا العصر"
+        "noteAr": "قرية كتارا الثقافية على الواجهة البحرية بين الخليج الغربي واللؤلؤة، فيها مسارح وقاعات عرض وتستضيف مهرجانات",
+        "note": "Katara Cultural Village sits on the waterfront between West Bay and The Pearl, with theatres, galleries and festivals",
+        "example": "يلا نروح كتارا العصر",
+        "noteSources": [
+          {
+            "title": "Katara: About Katara",
+            "titleAr": "كتارا: عن كتارا",
+            "url": "https://www.katara.net/en/about-katara"
+          },
+          {
+            "title": "Visit Qatar: Katara Cultural Village",
+            "titleAr": "قطر للسياحة: قرية كتارا الثقافية",
+            "url": "https://visitqatar.com/intl-en/things-to-do/art-culture/katara-cultural-village"
+          }
+        ]
       },
       {
         "id": "famous.thareed",
         "text": "الثريد",
         "english": "thareed",
         "standard": "الثريد",
-        "noteAr": "خبز الرقاق بالمرق واللحم، أكل رمضان الأول في قطر والخليج",
-        "note": "Thareed, thin bread soaked in meat broth, is the number one Ramadan dish in Qatar and the Gulf",
-        "example": "في رمضان الثريد ما يفوت على الفطور"
+        "noteAr": "خبز رقيق بالمرق واللحم، وطبق أساسي على مائدة الإفطار في رمضان في قطر والخليج",
+        "note": "Thareed, thin bread soaked in meat broth, is a staple of the Ramadan iftar table in Qatar and the Gulf",
+        "example": "في رمضان الثريد ما يفوت على الفطور",
+        "noteSources": [
+          {
+            "title": "QNA: Traditional Qatari Cuisine During Ramadan",
+            "titleAr": "وكالة الأنباء القطرية: المطبخ القطري التقليدي في رمضان",
+            "url": "https://qna.org.qa/en/news/news-details?date=2%2F03%2F2025&id=traditional-qatari-cuisine-heritage-that-gathers-families-during-ramadan-report"
+          },
+          {
+            "title": "The National: Ramadan recipe - thareed",
+            "titleAr": "ذا ناشونال: وصفة الثريد الرمضانية",
+            "url": "https://www.thenationalnews.com/lifestyle/food/ramadan-recipe-thareed-meat-and-vegetable-stew-with-regag-bread-1.1204500"
+          }
+        ]
       },
       {
         "id": "famous.qatar_national_museum",
         "text": "متحف قطر الوطني",
         "english": "the National Museum of Qatar",
         "standard": "متحف قطر الوطني",
-        "noteAr": "المتحف المبني على شكل وردة الصحراء، من أغرب وأجمل مباني الدوحة",
-        "note": "The National Museum of Qatar, shaped like a desert rose, is one of Doha's most striking buildings",
-        "example": "متحف قطر الوطني شكله يوقف الناس"
+        "noteAr": "متحف قطر الوطني مبني على شكل وردة الصحراء، من تصميم جان نوفيل، وافتُتح سنة 2019",
+        "note": "The National Museum of Qatar, designed by Jean Nouvel, takes the shape of a desert rose and opened in 2019",
+        "example": "متحف قطر الوطني شكله يوقف الناس",
+        "noteSources": [
+          {
+            "title": "National Museum of Qatar: Architecture",
+            "titleAr": "متحف قطر الوطني: العمارة",
+            "url": "https://nmoq.org.qa/en/about-us/architecture/"
+          },
+          {
+            "title": "Dezeen: Jean Nouvel unveils National Museum of Qatar",
+            "titleAr": "ديزين: جان نوفيل يفتتح متحف قطر الوطني",
+            "url": "https://www.dezeen.com/2019/03/28/jean-nouvel-national-museum-qatar-cultural-architecture/"
+          }
+        ]
       },
       {
         "id": "famous.the_pearl_qatar",
         "text": "اللؤلؤة",
         "english": "The Pearl-Qatar",
         "standard": "اللؤلؤة قطر",
-        "noteAr": "اللؤلؤة جزيرة اصطناعية في الدوحة، مراسي وكافيهات ومطاعم على البحر",
-        "note": "The Pearl is Doha's man-made island with marinas, cafes and restaurants on the water",
-        "example": "العشا اليوم في اللؤلؤة"
+        "noteAr": "اللؤلؤة جزيرة اصطناعية قرب الخليج الغربي، فيها مراسٍ ومطاعم",
+        "note": "The Pearl is a man-made island near West Bay, with marinas and restaurants",
+        "example": "العشا اليوم في اللؤلؤة",
+        "noteSources": [
+          {
+            "title": "The Pearl Island",
+            "titleAr": "اللؤلؤة",
+            "url": "https://www.thepearlqatar.com/sitecore/content/The-Pearl-Qatar/Home/The-Island/The-Pearl-Island"
+          },
+          {
+            "title": "Qatar Tourism: The Pearl",
+            "titleAr": "قطر للسياحة: اللؤلؤة",
+            "url": "https://www.qatartourism.com/en/travel-trade/sales-resources/popular-attractions/the-pearl"
+          }
+        ]
       },
       {
         "id": "famous.doha_corniche",
         "text": "كورنيش الدوحة",
         "english": "the Doha corniche",
         "standard": "كورنيش الدوحة",
-        "noteAr": "كورنيش الدوحة سبع كيلو على الخليج، ومنه تشوف أبراج الخليج الغربي",
-        "note": "The Doha corniche runs seven kilometres on the Gulf with views of the West Bay towers",
-        "example": "المشي على كورنيش الدوحة وقت المغرب"
+        "noteAr": "كورنيش الدوحة سبعة كيلومترات على خليج الدوحة، ومنه تشوف أبراج الخليج الغربي",
+        "note": "The Doha Corniche runs seven kilometres along Doha Bay, with views of the West Bay towers",
+        "example": "المشي على كورنيش الدوحة وقت المغرب",
+        "noteSources": [
+          {
+            "title": "Visit Qatar: The Doha Corniche",
+            "titleAr": "قطر للسياحة: كورنيش الدوحة",
+            "url": "https://visitqatar.com/intl-en/things-to-do/romantic-getaway/places/the-corniche"
+          },
+          {
+            "title": "Discover Destination Qatar: Doha Corniche",
+            "titleAr": "ديسكفر ديستنيشن قطر: كورنيش الدوحة",
+            "url": "https://www.qatartourism.org/explore-qatar/doha-corniche/"
+          }
+        ]
       },
       {
         "id": "famous.islamic_art_museum",
         "text": "متحف الفن الإسلامي",
         "english": "the Museum of Islamic Art",
         "standard": "متحف الفن الإسلامي",
-        "noteAr": "متحف الفن الإسلامي في الدوحة، على الكورنيش، من أجمل مباني قطر",
-        "note": "Doha's Museum of Islamic Art stands on the corniche, among Qatar's most beautiful buildings",
-        "example": "متحف الفن الإسلامي مقابل أبراج الخليج الغربي"
+        "noteAr": "متحف الفن الإسلامي على كورنيش الدوحة، من تصميم آي إم باي",
+        "note": "The Museum of Islamic Art on the Doha corniche was designed by I. M. Pei",
+        "example": "من متحف الفن الإسلامي تشوف أبراج الخليج الغربي",
+        "noteSources": [
+          {
+            "title": "Museum of Islamic Art: Architecture",
+            "titleAr": "متحف الفن الإسلامي: العمارة",
+            "url": "https://mia.org.qa/en/about-us/architecture/"
+          },
+          {
+            "title": "Discover Destination Qatar: Doha Corniche",
+            "titleAr": "ديسكفر ديستنيشن قطر: كورنيش الدوحة",
+            "url": "https://www.qatartourism.org/explore-qatar/doha-corniche/"
+          }
+        ]
       },
       {
         "id": "famous.zubarah",
@@ -8071,7 +8167,7 @@
         "standard": "الزبارة",
         "noteAr": "الزبارة، مدينة الغوص والتجارة القديمة، وموقعها الأثري مسجل في اليونسكو",
         "note": "Al Zubarah is an old pearling and trading town; its archaeological site is a UNESCO World Heritage site",
-        "example": "الزبارة كانت أهم موانئ اللؤلؤ في الخليج",
+        "example": "الزبارة كانت مركز غوص وتجارة في الخليج",
         "noteSources": [
           {
             "title": "UNESCO: Al Zubarah Archaeological Site",
@@ -8090,27 +8186,63 @@
         "text": "الوكرة",
         "english": "Al Wakrah",
         "standard": "الوكرة",
-        "noteAr": "الوكرة، مدينة قديمة جنوب الدوحة، وسوقها الجديد على البحر",
-        "note": "Al Wakrah is an old town south of Doha, its souq right on the sea",
-        "example": "سوق الوكرة على الكورنيش"
+        "noteAr": "الوكرة كانت قرية صيد ولؤلؤ على ساحل قطر الجنوبي الشرقي، عشرين كيلومترًا من الدوحة، وسوقها الجديد على البحر",
+        "note": "Al Wakrah, once a fishing and pearling village 20 km down the south-eastern coast from Doha, has its new souq on the seafront",
+        "example": "سوق الوكرة على الكورنيش",
+        "noteSources": [
+          {
+            "title": "QNA: Souq Al Wakra Introduces Arab Heritage",
+            "titleAr": "وكالة الأنباء القطرية: سوق الوكرة",
+            "url": "https://www.qna.org.qa/en/News-Area/Special-News/2022-11/14/0058-qatar-2022-souq-al-wakra-introduces-arab-heritage%2C-culture-to-world-cup-fans"
+          },
+          {
+            "title": "Lonely Planet: Souq Al Wakrah",
+            "titleAr": "لونلي بلانيت: سوق الوكرة",
+            "url": "https://www.lonelyplanet.com/points-of-interest/souq-al-wakrah/1593249"
+          }
+        ]
       },
       {
         "id": "famous.khor_qatar",
         "text": "الخور",
         "english": "Al Khor",
         "standard": "الخور",
-        "noteAr": "الخور، مدينة قديمة شمال الدوحة، اشتهرت بالغوص على اللؤلؤ",
-        "note": "Al Khor is an old town north of Doha, once a pearl-diving center",
-        "example": "كورنيش الخور هادي وحلو"
+        "noteAr": "الخور مدينة قديمة على الساحل الشمالي الشرقي، بدأت قرية صيد ولؤلؤ",
+        "note": "Al Khor is an old town on the north-eastern coast that began as a fishing and pearling village",
+        "example": "كورنيش الخور هادي وحلو",
+        "noteSources": [
+          {
+            "title": "Visit Qatar: Al Khor",
+            "titleAr": "قطر للسياحة: الخور",
+            "url": "https://visitqatar.com/intl-en/about-qatar/cities/al-khor"
+          },
+          {
+            "title": "Wikipedia: Al Khor (city)",
+            "titleAr": "ويكيبيديا: الخور (مدينة)",
+            "url": "https://en.wikipedia.org/wiki/Al_Khor_(city)"
+          }
+        ]
       },
       {
         "id": "famous.al_rayyan",
         "text": "الريان",
         "english": "Al Rayyan",
         "standard": "الريان",
-        "noteAr": "الريان، من أكبر بلديات قطر، فيها المدينة التعليمية واستاد أحمد بن علي",
-        "note": "Al Rayyan is among Qatar's largest municipalities, home to Education City and Ahmad bin Ali Stadium",
-        "example": "نادي الريان من أعرق أندية قطر"
+        "noteAr": "الريان بلدية غرب الدوحة، فيها المدينة التعليمية واستاد أحمد بن علي",
+        "note": "Al Rayyan is a municipality west of Doha, home to Education City and Ahmad bin Ali Stadium",
+        "example": "مباراة الريان الليلة في استاد أحمد بن علي",
+        "noteSources": [
+          {
+            "title": "Wikipedia: Al Rayyan (city)",
+            "titleAr": "ويكيبيديا: الريان (مدينة)",
+            "url": "https://en.wikipedia.org/wiki/Al_Rayyan_(city)"
+          },
+          {
+            "title": "Qatar Football Association: Ahmad bin Ali Stadium",
+            "titleAr": "الاتحاد القطري لكرة القدم: استاد أحمد بن علي",
+            "url": "https://www.qfa.qa/en/stadium-venue/ahmad-bin-ali-stadium"
+          }
+        ]
       }
     ],
     "bah": [
