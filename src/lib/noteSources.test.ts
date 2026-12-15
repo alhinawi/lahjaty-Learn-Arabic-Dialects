@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the two hundred and fifty-four scoped context notes at two sources each', () => {
+  it('keeps the two hundred and fifty-five scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], 
@@ -91,7 +91,7 @@ describe('note source metadata', () => {
       ['san', 'famous.qishr'], ['san', 'famous.bint_al_sahn'], ['san', 'famous.bab_al_yemen'], ['san', 'famous.souk_al_milh'], ['san', 'famous.sanaa_great_mosque'],
       ['san', 'famous.dar_al_hajar'], ['san', 'famous.saleh_mosque'], ['san', 'famous.jabal_nuqum'], ['san', 'famous.national_museum_ye'], ['san', 'famous.ghumdan'], ['san', 'famous.bab_shaub'],
       ['ade', 'famous.shahi_3adani'], ['ade', 'famous.kareeter'], ['ade', 'famous.malooh'], ['ade', 'famous.tawila_tanks'], ['ade', 'famous.port_aden'],
-      ['ade', 'famous.sira_fortress'], ['ade', 'famous.khor_maksar'], ['ade', 'famous.tawahi'], ['ade', 'famous.mansoura_aden'], ['ade', 'famous.sheikh_othman'], ['ade', 'famous.buraiqeh'],
+      ['ade', 'famous.sira_fortress'], ['ade', 'famous.khor_maksar'], ['ade', 'famous.tawahi'], ['ade', 'famous.mansoura_aden'], ['ade', 'famous.sheikh_othman'], ['ade', 'famous.maalla'], ['ade', 'famous.buraiqeh'],
       ['had', 'famous.shibam'], ['had', 'famous.3asal_do3an'], ['had', 'famous.mandi'], ['had', 'famous.madhbi'], ['had', 'famous.tarim'],
       ['had', 'famous.al_mukalla'], ['had', 'famous.sayun'], ['had', 'famous.wadi_doan'], ['had', 'famous.shihr'], ['had', 'famous.qatn'], ['had', 'famous.sayun_palace'],
       ['sud', 'famous.tuti_island'], ['sud', 'famous.meroe'], ['sud', 'famous.port_sudan'], ['sud', 'famous.atbara'],
