@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the two hundred and fifty-seven scoped context notes at two sources each', () => {
+  it('keeps the two hundred and sixty-one scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], 
@@ -94,7 +94,7 @@ describe('note source metadata', () => {
       ['ade', 'famous.sira_fortress'], ['ade', 'famous.khor_maksar'], ['ade', 'famous.tawahi'], ['ade', 'famous.mansoura_aden'], ['ade', 'famous.sheikh_othman'], ['ade', 'famous.maalla'], ['ade', 'famous.buraiqeh'],
       ['had', 'famous.shibam'], ['had', 'famous.3asal_do3an'], ['had', 'famous.mandi'], ['had', 'famous.madhbi'], ['had', 'famous.tarim'],
       ['had', 'famous.al_mukalla'], ['had', 'famous.sayun'], ['had', 'famous.wadi_doan'], ['had', 'famous.shihr'], ['had', 'famous.ghayl_bawazir'], ['had', 'famous.qatn'], ['had', 'famous.sayun_palace'], ['had', 'famous.wadi_al_ain'],
-      ['sud', 'famous.tuti_island'], ['sud', 'famous.meroe'], ['sud', 'famous.port_sudan'], ['sud', 'famous.atbara'],
+      ['sud', 'famous.tuti_island'], ['sud', 'famous.two_niles'], ['sud', 'famous.meroe'], ['sud', 'famous.omdurman'], ['sud', 'famous.port_sudan'], ['sud', 'famous.kassala'], ['sud', 'famous.atbara'], ['sud', 'famous.el_obeid'],
       ['mar', 'famous.jemaa_el_fna'], ['mar', 'famous.essaouira'], ['alg', 'famous.casbah_algiers'], ['alg', 'famous.tipaza'], ['tun', 'famous.sousse'], ['cnl', 'famous.fayed'],
     ])
     for (const [dialectId, id] of sourced) {
