@@ -10406,7 +10406,19 @@
         "standard": "ملتقى النيلين",
         "noteAr": "الخرطوم عند ملتقى النيلين الأبيض والأزرق",
         "note": "Khartoum sits where the White and Blue Niles meet",
-        "example": "في المقرن تشوف النيلين بيلتقوا"
+        "example": "في المقرن تشوف النيلين بيلتقوا",
+        "noteSources": [
+          {
+            "title": "Encyclopaedia Britannica: Khartoum",
+            "titleAr": "الموسوعة البريطانية: الخرطوم",
+            "url": "https://kids.britannica.com/scholars/article/Khartoum/45287"
+          },
+          {
+            "title": "Defense Language Institute: Sudan in Perspective",
+            "titleAr": "معهد اللغات الدفاعي: السودان في منظور",
+            "url": "https://fieldsupport.dliflc.edu/products/cip/Sudan/sudan.pdf"
+          }
+        ]
       },
       {
         "id": "famous.meroe",
@@ -10434,28 +10446,40 @@
         "text": "أم درمان",
         "english": "Omdurman",
         "standard": "أم درمان",
-        "noteAr": "أم درمان، أكبر مدن السودان، وسوقها الشعبي من أشهر أسواق البلد",
-        "note": "Omdurman is Sudan's largest city, and its open market among the country's most famous",
-        "example": "سوق أم درمان فيه كل حاجة"
+        "noteAr": "أم درمان على الضفة الغربية للنيل قبالة الخرطوم، وصارت المركز التجاري والديني للسودان",
+        "note": "Omdurman lies on the west bank of the Nile opposite Khartoum and became Sudan's commercial and religious centre",
+        "example": "سوق أم درمان فيه كل حاجة",
+        "noteSources": [
+          {
+            "title": "Encyclopaedia Britannica: Omdurman",
+            "titleAr": "الموسوعة البريطانية: أم درمان",
+            "url": "https://kids.britannica.com/scholars/article/Omdurman/57083"
+          },
+          {
+            "title": "Wikipedia: Omdurman",
+            "titleAr": "ويكيبيديا: أم درمان",
+            "url": "https://en.wikipedia.org/wiki/Omdurman"
+          }
+        ]
       },
       {
         "id": "famous.port_sudan",
         "text": "بورتسودان",
         "english": "Port Sudan",
         "standard": "بورتسودان",
-        "noteAr": "بورتسودان ميناء السودان الرئيسي على البحر الأحمر، وأُسّس الميناء سنة ١٩١٠",
-        "note": "Port Sudan is Sudan's main seaport on the Red Sea; the port was established in 1910",
+        "noteAr": "بورتسودان ميناء السودان الرئيسي على البحر الأحمر، واتبنى في أوائل القرن العشرين بدل سواكن",
+        "note": "Port Sudan is Sudan's main seaport on the Red Sea, built in the early twentieth century to replace Suakin",
         "example": "من بورتسودان يطلع صادر السودان كله",
         "noteSources": [
           {
             "title": "Logistics Cluster: Port of Port Sudan",
-            "titleAr": "مجموعة اللوجستيات: ميناء بورتسودان",
+            "titleAr": "لوجستكس كلستر: ميناء بورتسودان",
             "url": "https://lca.logcluster.org/21-sudan-port-port-sudan"
           },
           {
-            "title": "Sudan Sea Ports Corporation: sea ports",
-            "titleAr": "هيئة الموانئ البحرية السودانية: الموانئ البحرية",
-            "url": "https://sudanports.gov.sd/web/en/sea-ports/"
+            "title": "Encyclopaedia Britannica: Port Sudan",
+            "titleAr": "الموسوعة البريطانية: بورتسودان",
+            "url": "https://kids.britannica.com/scholars/article/Port-Sudan/60945"
           }
         ]
       },
@@ -10466,7 +10490,19 @@
         "standard": "كسلا",
         "noteAr": "كسلا مدينة في شرق السودان عند جبال التاكا",
         "note": "Kassala is a city in eastern Sudan by the Taka mountains",
-        "example": "مانجو كسلا من أحسن المانجو"
+        "example": "مانجو كسلا من أحسن المانجو",
+        "noteSources": [
+          {
+            "title": "Defense Language Institute: Sudan in Perspective",
+            "titleAr": "معهد اللغات الدفاعي: السودان في منظور",
+            "url": "https://fieldsupport.dliflc.edu/products/cip/Sudan/sudan.pdf"
+          },
+          {
+            "title": "Encyclopaedia Britannica: Kassala",
+            "titleAr": "الموسوعة البريطانية: كسلا",
+            "url": "https://kids.britannica.com/scholars/article/Kassala/44811"
+          }
+        ]
       },
       {
         "id": "famous.atbara",
@@ -10496,7 +10532,19 @@
         "standard": "الأبيض",
         "noteAr": "الأبيض، عاصمة شمال كردفان، مشهورة بسوق الصمغ العربي",
         "note": "El Obeid, capital of North Kordofan, is known for its gum arabic market",
-        "example": "الأبيض أكبر سوق للصمغ في العالم"
+        "example": "الأبيض سوق الصمغ العربي في كردفان",
+        "noteSources": [
+          {
+            "title": "Encyclopaedia Britannica: Al-Ubayyid (El Obeid)",
+            "titleAr": "الموسوعة البريطانية: الأبيض",
+            "url": "https://kids.britannica.com/scholars/article/Al-Ubayyi%E1%B8%8D/74059"
+          },
+          {
+            "title": "Wikipedia: El Obeid",
+            "titleAr": "ويكيبيديا: الأبيض",
+            "url": "https://en.wikipedia.org/wiki/El_Obeid"
+          }
+        ]
       }
     ],
     "chd": [
