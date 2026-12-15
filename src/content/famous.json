@@ -9282,8 +9282,8 @@
         "text": "شي؟",
         "english": "Is there?",
         "standard": "هل يوجد؟",
-        "noteAr": "بمعنى «فيه» أو «هل يوجد»، مشهورة في اليمن",
-        "note": "Means 'is there?', very common in Yemen",
+        "noteAr": "بمعنى «فيه» أو «هل يوجد»",
+        "note": "Means 'is there?'",
         "example": "شي ماء بارد؟",
         "concept": "there_is"
       },
@@ -9383,7 +9383,7 @@
         "text": "ذلحين",
         "english": "Right now",
         "standard": "الآن",
-        "noteAr": "الصنعانية الأصيلة لكلمة الآن",
+        "noteAr": "كلمة صنعانية بمعنى «الآن»",
         "note": "The Sanaani way to say right now",
         "example": "تعال ذلحين، ما فيش وقت.",
         "concept": "now"
@@ -9540,9 +9540,21 @@
         "text": "قصر غمدان",
         "english": "Ghumedan Palace",
         "standard": "قصر غمدان",
-        "noteAr": "قصر غمدان، قصر من قصور صنعاء القديمة",
-        "note": "Ghumdan Palace, one of the palaces of old Sana'a",
-        "example": "غمدان مضرب المثل في عراقة صنعاء"
+        "noteAr": "قصر غمدان قصر ملكي في صنعاء، أول ذكر له في النقوش من عهد الملك السبئي شعر أوتر في القرن الثالث الميلادي، وأطلاله كانت جنب الجامع الكبير",
+        "note": "Ghumdan was a royal palace in Sana'a, first named in inscriptions from the reign of the Sabaean king Sha'r Awtar in the 3rd century CE, with its remains beside the Great Mosque",
+        "example": "مكان غمدان جنب الجامع الكبير في صنعاء القديمة",
+        "noteSources": [
+          {
+            "title": "Ancient Arabia: Sanaa",
+            "titleAr": "العربية القديمة: صنعاء",
+            "url": "https://ancientarabia.huma-num.fr/dictionary/definition/sana"
+          },
+          {
+            "title": "DASI: Digital Archive for the Study of pre-Islamic Arabian Inscriptions, Sanaa",
+            "titleAr": "الأرشيف الرقمي لدراسة النقوش العربية قبل الإسلام: صنعاء",
+            "url": "https://dasi.cnr.it/corpus/7/sites/63"
+          }
+        ]
       },
       {
         "id": "famous.bab_shaub",
