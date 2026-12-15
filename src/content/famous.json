@@ -9939,8 +9939,8 @@
         "text": "هو",
         "english": "Yes",
         "standard": "نعم",
-        "noteAr": "«أيوه» حضرمية مشهورة",
-        "note": "A well-known Hadhrami 'yes'",
+        "noteAr": "«أيوه» حضرمية",
+        "note": "A Hadhrami 'yes'",
         "example": "هو، باجي معك",
         "concept": "yes"
       },
@@ -9963,9 +9963,9 @@
         "note": "Shibam is the mud-tower city of Wadi Hadhramaut, nicknamed the 'Manhattan of the desert'",
         "noteSources": [
           {
-            "title": "UNESCO tentative list: Old Walled City of Shibam (192)",
-            "titleAr": "اليونسكو، القائمة التمهيدية: مدينة شبام القديمة المسوّرة (192)",
-            "url": "https://whc.unesco.org/en/tentativelists/192/"
+            "title": "UNESCO World Heritage List: Old Walled City of Shibam (192)",
+            "titleAr": "قائمة التراث العالمي لليونسكو: مدينة شبام القديمة المسوّرة (192)",
+            "url": "https://whc.unesco.org/en/list/192/"
           },
           {
             "title": "National Geographic: the 'Manhattan of the Desert'",
@@ -10011,8 +10011,8 @@
         "text": "ما عليك",
         "english": "Don't worry",
         "standard": "لا تقلق",
-        "noteAr": "طمأنة معتادة",
-        "note": "A usual reassurance",
+        "noteAr": "طمأنة",
+        "note": "A reassurance",
         "example": "ما عليك، الأمور طيبة",
         "concept": "dont_worry"
       },
@@ -10036,13 +10036,13 @@
         "noteSources": [
           {
             "title": "Yemen Tourism Promotion Board: Yemeni mandi",
-            "titleAr": "مجلس الترويج السياحي اليمني: المندي",
+            "titleAr": "هيئة تنشيط السياحة اليمنية: المندي اليمني",
             "url": "https://yementourism.com/food-drinks/18-food/214-yemeni-mandi"
           },
           {
-            "title": "The National: the rich history of Yemeni cuisine",
-            "titleAr": "ذا ناشونال: تاريخ المطبخ اليمني",
-            "url": "https://www.thenationalnews.com/lifestyle/food/food-trails-the-rich-history-of-yemeni-cuisine-1.157071"
+            "title": "Times of Oman: mandi in Oman",
+            "titleAr": "تايمز أوف عُمان: المندي في عُمان",
+            "url": "https://timesofoman.com/article/31446-oman-dining-savour-mandis-salty-sweet-magic"
           }
         ],
         "example": "الغدا اليوم مندي حضرمي"
@@ -10161,14 +10161,14 @@
         "note": "Al-Shihr was Hadhramaut's harbour, a frankincense port in the Islamic period and a centre of the fish trade",
         "noteSources": [
           {
-            "title": "Hardy-Guilbert: the harbour of al-Shihr, Hadramawt",
-            "titleAr": "هاردي-غيلبير: ميناء الشحر بحضرموت",
-            "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/AlShihr-HardyGuilbert2005.pdf"
+            "title": "Al-Shihr, porte du Hadramawt (Persee)",
+            "titleAr": "الشحر، بوابة حضرموت (بيرسي)",
+            "url": "https://www.persee.fr/doc/anisl_0570-1716_2004_num_38_1_1396"
           },
           {
-            "title": "Al-Shihr, porte du Hadramawt (Persee)",
-            "titleAr": "الشحر، بوابة حضرموت على المحيط الهندي",
-            "url": "https://www.persee.fr/doc/anisl_0570-1716_2004_num_38_1_1396"
+            "title": "Yemen Times: Al-Shihr, the town of incense",
+            "titleAr": "اليمن تايمز: الشحر، مدينة البخور",
+            "url": "https://yementimes.com/al-shihr-the-town-of-incense-archives1997-50-culture-3/"
           }
         ],
         "example": "الشحر ميناء حضرموت من زمان"
@@ -10180,7 +10180,19 @@
         "standard": "غيل باوزير",
         "noteAr": "غيل باوزير بلدة نخيل على ساحل حضرموت قرب المكلا",
         "note": "Ghayl Ba Wazir is a palm town on the Hadhramaut coast near Mukalla",
-        "example": "غيل باوزير نخيلها على البحر"
+        "example": "غيل باوزير نخيلها على البحر",
+        "noteSources": [
+          {
+            "title": "Hadhrami News Agency: Ghayl Ba Wazir district",
+            "titleAr": "وكالة الأنباء الحضرمية: مديرية غيل باوزير",
+            "url": "https://alhadarmianews.com/hadramout/ghayl-bawazir"
+          },
+          {
+            "title": "Hadrami Roots: Ghayl Ba Wazir, the water oasis",
+            "titleAr": "الجذور: غيل باوزير، واحة الماء",
+            "url": "https://hadramiroots.com/blog/%d8%ba%d9%8a%d9%84-%d8%a8%d8%a7%d9%88%d8%b2%d9%8a%d8%b1-%d9%88%d8%a7%d8%ad%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d8%a1%d8%8c-%d8%a7%d9%84%d8%b9%d9%84%d9%85%d8%8c-%d9%88%d8%a8%d8%b3%d8%a7%d8%aa%d9%8a%d9%86/"
+          }
+        ]
       },
       {
         "id": "famous.qatn",
@@ -10229,9 +10241,21 @@
         "text": "وادي العين",
         "english": "Wadi al-Ayn",
         "standard": "وادي العين",
-        "noteAr": "وادي العين في حضرموت، بيوته الطينية العالية مصطفة على حافة الجبل",
-        "note": "Wadi al-Ayn in Hadhramaut has tall mud-brick houses lined along the ridge",
-        "example": "بيوت وادي العين تبان من بعيد"
+        "noteAr": "وادي العين وادٍ في حضرموت جنوب غرب سيئون، قراه بيوت طينية شاهقة بين النخيل",
+        "note": "Wadi al-Ayn is a Hadhramaut valley south-west of Say'un, its villages built of tall mud-brick houses among the palms",
+        "example": "بيوت وادي العين تبان من بعيد",
+        "noteSources": [
+          {
+            "title": "Hadhramaut governorate: Wadi al-Ayn district",
+            "titleAr": "موقع محافظة حضرموت: مديرية وادي العين",
+            "url": "https://www.hadhramaut.info/view/7633.aspx"
+          },
+          {
+            "title": "Hadrami Roots: Sayqat Ba Aboud in upper Wadi al-Ayn",
+            "titleAr": "الجذور: صيقة باعبود في أعالي وادي العين",
+            "url": "https://hadramiroots.com/blog/%d8%a7%d9%84%d8%b4%d8%ad%d8%b1-%d8%b9%d9%8a%d9%86-%d8%ad%d8%b6%d8%b1%d9%85%d9%88%d8%aa-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a8%d8%ad%d8%b1-%d9%88%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%a7%d9%84%d8%b5%d9%85/"
+          }
+        ]
       }
     ],
     "sud": [
