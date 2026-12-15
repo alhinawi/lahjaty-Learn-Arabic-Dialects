@@ -9646,8 +9646,8 @@
         "text": "ما عليك",
         "english": "Don't worry",
         "standard": "لا تقلق",
-        "noteAr": "طمأنة مشهورة في اليمن",
-        "note": "A well-known Yemeni reassurance",
+        "noteAr": "طمأنة يمنية",
+        "note": "A Yemeni reassurance",
         "example": "ما عليك، كل شي بيتظبط",
         "concept": "dont_worry"
       },
@@ -9877,7 +9877,19 @@
         "standard": "المعلا",
         "noteAr": "المعلا كانت حي بناء القوارب الشراعية في عدن، وصارت في القرن التاسع عشر ميناءً للسفن الشراعية والقوارب البخارية الصغيرة",
         "note": "Al-Ma'alla began as Aden's boat-building quarter and became the port for sailing ships and small steamers in the nineteenth century",
-        "example": "المعلا جنب التواهي على البحر"
+        "example": "المعلا جنب التواهي على البحر",
+        "noteSources": [
+          {
+            "title": "Port of Aden: Ma'alla Multipurpose Terminal",
+            "titleAr": "ميناء عدن: محطة المعلا المتعددة الأغراض",
+            "url": "https://www.portofaden.net/en/site/page/13/Ma%27alla%20Multipurpose%20Terminal"
+          },
+          {
+            "title": "Hadramout Center: the Hadrami role in wooden shipbuilding at Aden port",
+            "titleAr": "مركز حضرموت: دور الحضارم في صناعة السفن الخشبية بميناء عدن",
+            "url": "https://hadramout.center/articles/4031/"
+          }
+        ]
       },
       {
         "id": "famous.buraiqeh",
