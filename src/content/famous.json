@@ -11487,8 +11487,8 @@
         "text": "شنية أحوالك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "أشهر سؤال تونسي بعد السلام",
-        "note": "The famous Tunisian question after hello",
+        "noteAr": "سؤال تونسي بعد السلام",
+        "note": "A Tunisian question after hello",
         "example": "عسلامة، شنية أحوالك؟",
         "concept": "how_are_you"
       },
@@ -11497,8 +11497,8 @@
         "text": "عسلامة",
         "english": "Hi",
         "standard": "مرحبًا",
-        "noteAr": "التحية التونسية الأشهر، أصلها «على السلامة»",
-        "note": "The best-known Tunisian hi, from 'ala al-salama'",
+        "noteAr": "التحية التونسية، أصلها «على السلامة»",
+        "note": "The Tunisian hi, from 'ala al-salama'",
         "example": "عسلامة يا جماعة",
         "concept": "hello"
       },
@@ -11507,8 +11507,8 @@
         "text": "برشا",
         "english": "A lot",
         "standard": "كثيرًا",
-        "noteAr": "أشهر كلمة تونسية للكمية",
-        "note": "The most famous Tunisian word for lots",
+        "noteAr": "كلمة تونسية للكمية",
+        "note": "The Tunisian word for lots",
         "example": "نحبّ تونس برشا",
         "concept": "alot"
       },
@@ -11517,8 +11517,8 @@
         "text": "ياسر",
         "english": "A lot / Very",
         "standard": "كثيرًا",
-        "noteAr": "كلمة تانية للكمية، مشهورة في العاصمة",
-        "note": "Another word for lots, common in Tunis",
+        "noteAr": "كلمة تانية للكمية",
+        "note": "Another Tunisian word for lots",
         "example": "الكسكسي باهي ياسر",
         "concept": "alot"
       },
@@ -11527,8 +11527,8 @@
         "text": "باهي",
         "english": "Good / Okay",
         "standard": "جيّد",
-        "noteAr": "أشهر موافقة ومدح تونسي",
-        "note": "The most common Tunisian okay and praise",
+        "noteAr": "موافقة ومدح تونسي",
+        "note": "The Tunisian okay and praise",
         "example": "باهي، نتلاقاو غدوة",
         "concept": "okay"
       },
@@ -11557,8 +11557,8 @@
         "text": "يزّي",
         "english": "Enough!",
         "standard": "كفى",
-        "noteAr": "كلمة تونسية مشهورة لما تزهق",
-        "note": "A famous Tunisian word when you've had enough",
+        "noteAr": "كلمة تونسية لما تزهق",
+        "note": "A Tunisian word for when you've had enough",
         "example": "يزّي من الهرة",
         "concept": "enough"
       },
@@ -11587,8 +11587,8 @@
         "text": "فما",
         "english": "There is / there are",
         "standard": "يوجد",
-        "noteAr": "كلمة الوجود التونسية الأشهر، تبدأ بيها أغلب الجمل",
-        "note": "Tunisia's signature there-is word; half of all sentences start with it",
+        "noteAr": "كلمة الوجود التونسية",
+        "note": "The Tunisian word for there is",
         "example": "فما قهوة قريبة من هنا؟",
         "concept": "there_is"
       },
@@ -11597,18 +11597,30 @@
         "text": "قرطاج",
         "english": "Carthage",
         "standard": "قرطاج",
-        "noteAr": "المدينة الفينيقية العظيمة، عاصمة إمبراطورية هانيبال، قدام تونس العاصمة",
-        "note": "Ancient Carthage, the great Phoenician city-state of Hannibal, stood just outside modern Tunis",
-        "example": "آثار قرطاج بتشد السياح من كل بلاد"
+        "noteAr": "قرطاج الفينيقية اتأسست في القرن التاسع قبل الميلاد على خليج تونس، وبقت إمبراطورية تجارية كبيرة قبل ما تدمرها روما سنة ١٤٦ ق.م",
+        "note": "Carthage was founded in the 9th century BC on the Gulf of Tunis and grew into a great trading empire before Rome destroyed it in 146 BC",
+        "example": "آثار قرطاج قريبة من تونس العاصمة",
+        "noteSources": [
+          {
+            "title": "UNESCO: Archaeological Site of Carthage",
+            "titleAr": "اليونسكو: موقع قرطاج الأثري",
+            "url": "https://whc.unesco.org/en/list/37"
+          },
+          {
+            "title": "Institut National du Patrimoine: Carthage",
+            "titleAr": "المعهد الوطني للتراث: قرطاج",
+            "url": "https://www.inp2020.tn/fr/blog_inp/_sites_patrimoine_mondial/"
+          }
+        ]
       },
       {
         "id": "famous.sidi_bou_said",
         "text": "سيدي بوسعيد",
         "english": "Sidi Bou Said",
         "standard": "سيدي بوسعيد",
-        "noteAr": "القرية الزرقا والبيضا على الجبل فوق البحر، أشهر صورة في تونس",
-        "note": "Sidi Bou Said, the blue-and-white village above the sea, is the most famous postcard of Tunisia",
-        "example": "سيدي بوسعيد أجمل قرية في تونس"
+        "noteAr": "القرية الزرقا والبيضا على الجبل فوق البحر",
+        "note": "The blue-and-white village on the hill above the sea",
+        "example": "بيوت سيدي بوسعيد زرقا وبيضا"
       },
       {
         "id": "famous.zitouna",
@@ -11624,8 +11636,8 @@
         "text": "الحمامات",
         "english": "Hammamet",
         "standard": "الحمامات",
-        "noteAr": "الحمامات، مدينة الياسمين على الساحل، مبنية حول قصبة قديمة على البحر",
-        "note": "Hammamet, the jasmine town on the coast, grew around an old seaside kasbah",
+        "noteAr": "الحمامات مدينة على الساحل، مبنية حول قصبة قديمة على البحر",
+        "note": "Hammamet is a coastal town built around an old seaside kasbah",
         "example": "الصيف في الحمامات بحر وياسمين"
       },
       {
@@ -11633,9 +11645,21 @@
         "text": "القيروان",
         "english": "Kairouan",
         "standard": "القيروان",
-        "noteAr": "القيروان، أول مدينة إسلامية في بلاد المغرب، وفيها جامع عقبة بن نافع",
-        "note": "Kairouan was the first Islamic city in the Maghreb, home of the Uqba ibn Nafi mosque",
-        "example": "القيروان عاصمة الأغالبة"
+        "noteAr": "القيروان اتأسست سنة ٦٧٠، وفيها جامع عقبة بن نافع، وفضلت أول مدينة مقدسة في المغرب",
+        "note": "Kairouan was founded in 670, home of the Uqba ibn Nafi mosque, and remained the Maghreb's principal holy city",
+        "example": "القيروان عاصمة الأغالبة",
+        "noteSources": [
+          {
+            "title": "UNESCO: Kairouan",
+            "titleAr": "اليونسكو: القيروان",
+            "url": "https://whc.unesco.org/en/list/499"
+          },
+          {
+            "title": "Britannica Kids: Kairouan",
+            "titleAr": "بريتانيكا للأطفال: القيروان",
+            "url": "https://kids.britannica.com/scholars/article/Kairouan/62115"
+          }
+        ]
       },
       {
         "id": "famous.sousse",
@@ -11681,8 +11705,8 @@
         "text": "صفاقس",
         "english": "Sfax",
         "standard": "صفاقس",
-        "noteAr": "صفاقس، عاصمة الجنوب التونسي ومدينة الزيتون، ومدينتها القديمة محاطة بسور",
-        "note": "Sfax is the capital of southern Tunisia, city of olives, its medina ringed by walls",
+        "noteAr": "صفاقس مدينة على الساحل الشرقي، ومدينتها القديمة محاطة بسور",
+        "note": "Sfax is a city on the east coast whose old medina is ringed by walls",
         "example": "صفاقس مدينة الشغل والزيتون"
       },
       {
@@ -11690,9 +11714,9 @@
         "text": "بنزرت",
         "english": "Bizerte",
         "standard": "بنزرت",
-        "noteAr": "بنزرت، أقصى مدينة في شمال أفريقيا، ميناؤها القديم مشهور",
-        "note": "Bizerte is the northernmost city in Africa, known for its old port",
-        "example": "الميناء القديم في بنزرت من أحلى المعالم"
+        "noteAr": "بنزرت مدينة في شمال تونس، على قناة بتوصل بحيرة بنزرت بالبحر",
+        "note": "Bizerte is a town in northern Tunisia, at the mouth of a channel linking Lake Bizerte with the sea",
+        "example": "الميناء القديم في بنزرت على البحر"
       }
     ],
     "tri": [
