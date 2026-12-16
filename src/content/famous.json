@@ -11629,7 +11629,19 @@
         "standard": "جامع الزيتونة",
         "noteAr": "أقدم جامع في تونس العاصمة، في قلب المدينة العتيقة، وكان جامعة للعلم من قرون",
         "note": "The Zitouna Mosque in the heart of Tunis's old medina is the capital's oldest mosque and was a seat of learning for centuries",
-        "example": "الزيتونة قلب المدينة العتيقة"
+        "example": "الزيتونة قلب المدينة العتيقة",
+        "noteSources": [
+          {
+            "title": "Agence de mise en valeur du patrimoine: az-Zaytuna Mosque",
+            "titleAr": "وكالة إحياء التراث: جامع الزيتونة",
+            "url": "https://www.patrimoinedetunisie.com.tn/en/monuments/az-zaytuna-mosque/overview/"
+          },
+          {
+            "title": "Britannica: Tunis",
+            "titleAr": "بريتانيكا: تونس",
+            "url": "https://kids.britannica.com/scholars/article/Tunis/73786"
+          }
+        ]
       },
       {
         "id": "famous.hammamet",
@@ -11687,9 +11699,21 @@
         "text": "جربة",
         "english": "Djerba",
         "standard": "جربة",
-        "noteAr": "جربة، جزيرة الجنوب التونسي، بلد النخيل والبحر، مسجلة في اليونسكو",
-        "note": "Djerba is southern Tunisia's island of palms and sea, UNESCO-listed",
-        "example": "جربة جوها دافي طول السنة"
+        "noteAr": "جربة جزيرة في خليج قابس، فيها نخيل وشطآن، ومسجلة في اليونسكو",
+        "note": "Djerba is an island in the Gulf of Gabès, with palm groves and beaches, and it is UNESCO-listed",
+        "example": "نحب نمشي لجربة في الصيف",
+        "noteSources": [
+          {
+            "title": "UNESCO: Djerba, testimony to a settlement pattern in an island territory",
+            "titleAr": "اليونسكو: جربة، شهادة على نمط إعمار في مجال ترابي جزيري",
+            "url": "https://whc.unesco.org/en/list/1640"
+          },
+          {
+            "title": "Britannica Kids: Jerba",
+            "titleAr": "بريتانيكا للأطفال: جربة",
+            "url": "https://kids.britannica.com/scholars/article/Jerba/43380"
+          }
+        ]
       },
       {
         "id": "famous.monastir",
@@ -11698,7 +11722,19 @@
         "standard": "المنستير",
         "noteAr": "المنستير، مدينة الساحل التونسي، فيها الرباط القديم وضريح بورقيبة",
         "note": "Monastir on Tunisia's Sahel coast has the old ribat and Bourguiba's mausoleum",
-        "example": "رباط المنستير من أقدم الحصون البحرية"
+        "example": "رباط المنستير على البحر",
+        "noteSources": [
+          {
+            "title": "Encyclopedia.com: Monastir",
+            "titleAr": "إنكيكلوبيديا: المنستير",
+            "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/monastir"
+          },
+          {
+            "title": "Tunisian tourism: Monastir and its region",
+            "titleAr": "السياحة التونسية: المنستير وجهتها",
+            "url": "https://tunisiatourism.info/en/destination/monastir"
+          }
+        ]
       },
       {
         "id": "famous.sfax",
