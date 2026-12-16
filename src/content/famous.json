@@ -10742,8 +10742,8 @@
         "text": "لا باس؟",
         "english": "Are you well?",
         "standard": "هل أنت بخير؟",
-        "noteAr": "أشهر سؤال مغربي، والردّ برضه «لا باس»",
-        "note": "The famous Moroccan greeting; the reply is also 'labas'",
+        "noteAr": "سؤال الحال المغربي، والردّ برضه «لا باس»",
+        "note": "The Moroccan 'how are you'; the reply is also 'labas'",
         "example": "السلام، لا باس؟ لا باس، الحمد لله",
         "concept": "how_are_you"
       },
@@ -10752,8 +10752,8 @@
         "text": "واخا",
         "english": "Okay",
         "standard": "حسنًا",
-        "noteAr": "أشهر موافقة مغربية",
-        "note": "The best-known Moroccan okay",
+        "noteAr": "موافقة مغربية",
+        "note": "A Moroccan 'okay'",
         "example": "واخا، نتشافو غدا",
         "concept": "okay"
       },
@@ -10762,8 +10762,8 @@
         "text": "بزاف",
         "english": "A lot / Very",
         "standard": "كثيرًا",
-        "noteAr": "كلمة مغاربية شهيرة للكمية والتأكيد",
-        "note": "A famous Maghrebi word for 'a lot' and 'very'",
+        "noteAr": "كلمة مغاربية للكمية والتأكيد",
+        "note": "A Maghrebi word for 'a lot' and 'very'",
         "example": "زوين بزاف هاد المدينة",
         "concept": "alot"
       },
@@ -10772,8 +10772,8 @@
         "text": "دابا",
         "english": "Now",
         "standard": "الآن",
-        "noteAr": "أشهر كلمة مغربية للوقت الحالي",
-        "note": "The best-known Moroccan word for right now",
+        "noteAr": "كلمة الوقت الحالي في المغرب",
+        "note": "Morocco's word for right now",
         "example": "دابا جاي، تسنّاني",
         "concept": "now"
       },
@@ -10791,8 +10791,8 @@
         "text": "زوين",
         "english": "Beautiful / Nice",
         "standard": "جميل",
-        "noteAr": "المدح المغربي الأشهر",
-        "note": "The most common Moroccan praise",
+        "noteAr": "مدح مغربي",
+        "note": "Moroccan praise",
         "example": "المغرب زوين بزاف",
         "concept": "beautiful"
       },
@@ -10841,8 +10841,8 @@
         "text": "حشومة",
         "english": "Shame! / That's rude",
         "standard": "عيب",
-        "noteAr": "كلمة شهيرة بتتقال لأي تصرّف مش لايق",
-        "note": "A famous word for anything improper",
+        "noteAr": "بتتقال لأي تصرّف مش لايق",
+        "note": "Said of anything improper",
         "example": "حشومة تهضر هكا مع الكبار"
       },
       {
@@ -10850,8 +10850,8 @@
         "text": "الله يرحم الوالدين",
         "english": "May God have mercy on your parents",
         "standard": "رحم الله والديك",
-        "noteAr": "الدعاء المغربي الأشهر، يتقال شكراً وعرفاناً في أي موقف",
-        "note": "Morocco's most famous blessing, said as thanks in almost any situation",
+        "noteAr": "دعاء بيتقال شكراً وعرفاناً",
+        "note": "A blessing said as thanks",
         "example": "تفضل اتعشى معانا، الله يرحم الوالدين."
       },
       {
@@ -10865,13 +10865,13 @@
         "noteSources": [
           {
             "title": "UNESCO: Medina of Marrakesh",
-            "titleAr": "اليونسكو: مدينة مراكش العتيقة",
+            "titleAr": "اليونسكو: مدينة مراكش",
             "url": "https://whc.unesco.org/en/list/331"
           },
           {
-            "title": "Moroccan Ministry of Youth, Culture and Communication: UNESCO tangible heritage",
-            "titleAr": "وزارة الشباب والثقافة والتواصل: التراث المادي لليونسكو",
-            "url": "https://mjcc.gov.ma/ar/%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9%d8%a7%d8%aa/%d8%a7%d9%84%d8%ab%d9%82%d8%a7%d9%81%d8%a9/%d8%a7%d9%84%d8%aa%d8%b1%d8%a7%d8%ab-%d8%a7%d9%84%d9%85%d8%a7%d8%af%d9%8a-%d9%84%d9%84%d9%8a%d9%88%d9%86%d8%b3%d9%83%d9%88/"
+            "title": "UNESCO Intangible Heritage: Cultural space of Jemaa el-Fna Square",
+            "titleAr": "اليونسكو للتراث غير المادي: الفضاء الثقافي لساحة جامع الفنا",
+            "url": "https://ich.unesco.org/en/RL/cultural-space-of-jemaa-el-fna-square-00014"
           }
         ]
       },
@@ -10880,36 +10880,84 @@
         "text": "مسجد الحسن الثاني",
         "english": "Hassan II Mosque",
         "standard": "مسجد الحسن الثاني",
-        "noteAr": "جامع كازابلانكا على البحر، مئذنته أعلى مئذنة في العالم",
-        "note": "The Hassan II Mosque in Casablanca stands partly over the Atlantic and has the world's tallest minaret",
-        "example": "مسجد الحسن الثاني نصو فوق المحيط"
+        "noteAr": "جامع كازابلانكا على المحيط الأطلسي، ومئذنته ارتفاعها ٢١٠ متر",
+        "note": "The Hassan II Mosque in Casablanca stands partly over the Atlantic, and its minaret rises 210 metres",
+        "example": "مسجد الحسن الثاني نصو فوق المحيط",
+        "noteSources": [
+          {
+            "title": "Visit Casablanca: Hassan II Mosque",
+            "titleAr": "زوروا كازابلانكا: مسجد الحسن الثاني",
+            "url": "https://visitcasablanca.ma/en/pois/mosquee-hassan-2/"
+          },
+          {
+            "title": "Wikipedia: Hassan II Mosque",
+            "titleAr": "ويكيبيديا: مسجد الحسن الثاني",
+            "url": "https://en.wikipedia.org/wiki/Hassan_II_Mosque"
+          }
+        ]
       },
       {
         "id": "famous.marrakech",
         "text": "مراكش الحمراء",
         "english": "Marrakech the Red City",
         "standard": "مراكش",
-        "noteAr": "مراكش الحمراء، مدينة الجامع الفنا والأسواق والحدائق، لونها الطوبي معروف",
-        "note": "Marrakech, the Red City, famous for Jemaa el-Fna, its souks and gardens, and its red clay walls",
-        "example": "مراكش تفرحك حتى ونت غير تمشي فيها"
+        "noteAr": "مراكش الحمراء، أول العواصم الإمبراطورية في المغرب، وسورها الطوبي بيلف المدينة العتيقة",
+        "note": "Marrakech, the Red City, is the first of Morocco's imperial cities, its ochre ramparts ringing the old medina",
+        "example": "مراكش تفرحك حتى ونت غير تمشي فيها",
+        "noteSources": [
+          {
+            "title": "Encyclopaedia Britannica: Marrakech",
+            "titleAr": "الموسوعة البريطانية: مراكش",
+            "url": "https://kids.britannica.com/scholars/article/Marrakech/51074"
+          },
+          {
+            "title": "Visit Marrakech: the ramparts of Marrakech",
+            "titleAr": "زوروا مراكش: أسوار مراكش",
+            "url": "https://visitmarrakech.com/en/places/the-ramparts-of-marrakech"
+          }
+        ]
       },
       {
         "id": "famous.fes",
         "text": "فاس",
         "english": "Fes",
         "standard": "فاس",
-        "noteAr": "فاس، من أقدم المدن العتيقة في العالم، وفيها جامعة القرويين أقدم جامعة في التاريخ",
-        "note": "Fes holds one of the oldest medinas in the world and al-Qarawiyyin, the oldest university",
-        "example": "فاس العتيقة دوّار بلا نهاية"
+        "noteAr": "فاس اتأسست في القرن التاسع، وفيها القرويين، أقدم مؤسسة تعليم عالي شغالة في العالم",
+        "note": "Fes was founded in the ninth century and holds al-Qarawiyyin, the world's oldest continuously operating centre of higher learning",
+        "example": "فاس العتيقة دوّار بلا نهاية",
+        "noteSources": [
+          {
+            "title": "UNESCO: Medina of Fez",
+            "titleAr": "اليونسكو: مدينة فاس",
+            "url": "https://whc.unesco.org/en/list/170"
+          },
+          {
+            "title": "Guinness World Records: oldest higher-learning institution",
+            "titleAr": "موسوعة جينيس: أقدم مؤسسة تعليم عالي",
+            "url": "https://www.guinnessworldrecords.com/world-records/oldest-university"
+          }
+        ]
       },
       {
         "id": "famous.agadir",
         "text": "أكادير",
         "english": "Agadir",
         "standard": "أكادير",
-        "noteAr": "أكادير، مدينة الشاطئ والشمس على الأطلسي، عاصمة سوس",
-        "note": "Agadir is the beach and sun city on the Atlantic, capital of the Souss",
-        "example": "شاطئ أكادير طويل وعريض"
+        "noteAr": "أكادير ميناء ومصيف على الأطلسي عند فم وادي سوس في جنوب غرب المغرب",
+        "note": "Agadir is an Atlantic port and beach resort at the mouth of the Souss valley in south-western Morocco",
+        "example": "شاطئ أكادير طويل وعريض",
+        "noteSources": [
+          {
+            "title": "Encyclopaedia Britannica: Agadir",
+            "titleAr": "الموسوعة البريطانية: أكادير",
+            "url": "https://kids.britannica.com/scholars/article/Agadir/3972"
+          },
+          {
+            "title": "Encyclopedia.com: Agadir",
+            "titleAr": "إنسيكلوبيديا دوت كوم: أكادير",
+            "url": "https://www.encyclopedia.com/places/africa/morocco-political-geography/agadir"
+          }
+        ]
       },
       {
         "id": "famous.essaouira",
