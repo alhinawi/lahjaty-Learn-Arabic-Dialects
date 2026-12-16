@@ -11213,8 +11213,8 @@
         "text": "واش؟",
         "english": "What? / Hey",
         "standard": "ماذا؟",
-        "noteAr": "أشهر كلمة جزائرية، بتنفع سؤال وتحية مع بعض",
-        "note": "The most famous Algerian word, both a question and a greeting",
+        "noteAr": "كلمة سؤال في الجزائر، بتنفع سؤال وتحية مع بعض",
+        "note": "An Algerian question word, used as both a question and a greeting",
         "example": "واش راك؟ واش الأخبار؟",
         "concept": "what"
       },
@@ -11223,8 +11223,8 @@
         "text": "واش راك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "التحية الجزائرية المشهورة",
-        "note": "The famous Algerian greeting",
+        "noteAr": "التحية الجزائرية",
+        "note": "The Algerian greeting",
         "example": "واش راك خويا؟ لا باس؟",
         "concept": "how_are_you"
       },
@@ -11243,8 +11243,8 @@
         "text": "خويا",
         "english": "My brother",
         "standard": "يا أخي",
-        "noteAr": "نداء أخوي منتشر",
-        "note": "A common brotherly call",
+        "noteAr": "نداء أخوي",
+        "note": "A brotherly call",
         "example": "سامحني خويا",
         "concept": "buddy"
       },
@@ -11293,8 +11293,8 @@
         "text": "صحّة",
         "english": "Bravo / Thanks / Cheers",
         "standard": "أحسنت",
-        "noteAr": "كلمة جزائرية شهيرة للشكر والمدح، وكمان «صحّة عيدك»",
-        "note": "A famous Algerian word for thanks and praise, also in holiday wishes",
+        "noteAr": "كلمة جزائرية للشكر والمدح، وكمان «صحّة عيدك»",
+        "note": "An Algerian word for thanks and praise, also in holiday wishes",
         "example": "صحّة خويا، خدمة مليحة",
         "concept": "thanks"
       },
@@ -11303,8 +11303,8 @@
         "text": "مليح",
         "english": "Good",
         "standard": "جيّد",
-        "noteAr": "المدح الجزائري المعتاد",
-        "note": "The usual Algerian 'good'",
+        "noteAr": "المدح الجزائري",
+        "note": "The Algerian word for \"good\"",
         "example": "هاد الفيلم مليح بزاف",
         "concept": "good"
       },
@@ -11313,8 +11313,8 @@
         "text": "شحال",
         "english": "How much / how many",
         "standard": "كم",
-        "noteAr": "سؤال الكمية الأشهر في الجزائر",
-        "note": "Algeria's go-to word for asking how much or how many",
+        "noteAr": "سؤال الكمية في الجزائر",
+        "note": "The Algerian word for how much or how many",
         "example": "شحال عندك عام؟",
         "concept": "how_much"
       },
@@ -11323,9 +11323,21 @@
         "text": "الراي",
         "english": "raï music",
         "standard": "موسيقى الراي",
-        "noteAr": "وهران عاصمة الراي، والشاب خالد والشاب مامي أشهر نجومه",
-        "note": "Raï music was born in Oran and made Algeria famous worldwide through stars like Cheb Khaled and Cheb Mami",
-        "example": "نحب نسمع الراي في العرس"
+        "noteAr": "الراي أغنية شعبية جزائرية مسجلة في قائمة اليونسكو للتراث غير المادي سنة ٢٠٢٢، وانتشرت عالمياً بأسماء زي الشاب خالد والشاب مامي",
+        "note": "Raï is a popular Algerian folk song, inscribed on UNESCO's intangible heritage list in 2022, which reached a global audience through artists such as Khaled and Mami",
+        "example": "نحب نسمع الراي في العرس",
+        "noteSources": [
+          {
+            "title": "UNESCO: Raï, popular folk song of Algeria",
+            "titleAr": "اليونسكو: الراي، أغنية شعبية جزائرية",
+            "url": "https://ich.unesco.org/en/RL/rai-popular-folk-song-of-algeria-01894"
+          },
+          {
+            "title": "Ministry of Foreign Affairs: certificate of inscription of Raï at UNESCO",
+            "titleAr": "وزارة الخارجية: شهادة تسجيل الراي في اليونسكو",
+            "url": "https://mfa.gov.dz/en/press-and-information/news-and-press-releases/algeria-receives-the-original-certificate-of-inscription-of-rai-popular-song-of-algeria-at-unesco-1"
+          }
+        ]
       },
       {
         "id": "famous.casbah_algiers",
@@ -11353,27 +11365,63 @@
         "text": "مقام الشهيد",
         "english": "Maqam Echahid",
         "standard": "مقام الشهيد",
-        "noteAr": "نصب الشهيد فوق الجزائر العاصمة، رمز استقلال البلاد من 1982",
-        "note": "The Martyrs' Memorial above Algiers is the symbol of the country's independence, built in 1982",
-        "example": "أول ما توصل للعاصمة تشوف مقام الشهيد"
+        "noteAr": "نصب الشهيد فوق الجزائر العاصمة، اتفتح سنة ١٩٨٢ في العيد العشرين لاستقلال الجزائر",
+        "note": "The Martyrs' Memorial above Algiers opened in 1982, on the twentieth anniversary of Algeria's independence",
+        "example": "أول ما توصل للعاصمة تشوف مقام الشهيد",
+        "noteSources": [
+          {
+            "title": "Direction of Tourism and Handicrafts Algiers: The Martyr's Memorial",
+            "titleAr": "مديرية السياحة والصناعات التقليدية بالجزائر: مقام الشهيد",
+            "url": "https://alger.mta.gov.dz/en/the-martyrs-memorial/"
+          },
+          {
+            "title": "Wikipedia: Maqam Echahid",
+            "titleAr": "ويكيبيديا: مقام الشهيد",
+            "url": "https://en.wikipedia.org/wiki/Maqam_Echahid"
+          }
+        ]
       },
       {
         "id": "famous.ketchaoua",
         "text": "جامع كتشاوة",
         "english": "Ketchaoua Mosque",
         "standard": "جامع كتشاوة",
-        "noteAr": "جامع كتشاوة في مدخل القصبة، من أجمل معالم الجزائر العاصمة من العهد العثماني",
-        "note": "Ketchaoua Mosque at the Casbah's entrance is one of Algiers' most beautiful Ottoman landmarks",
-        "example": "كتشاوة في قلب القصبة"
+        "noteAr": "جامع كتشاوة في أسفل القصبة، اتبنى سنة ١٦١٢، وتحوّل لكاتدرائية في العهد الفرنسي ورجع جامع سنة ١٩٦٢",
+        "note": "Ketchaoua Mosque in the lower Casbah was built in 1612, became a cathedral under French rule and was turned back into a mosque in 1962",
+        "example": "كتشاوة في قلب القصبة",
+        "noteSources": [
+          {
+            "title": "Direction of Tourism and Handicrafts Algiers: Djamaa Ketchaoua",
+            "titleAr": "مديرية السياحة والصناعات التقليدية بالجزائر: جامع كتشاوة",
+            "url": "https://alger.mta.gov.dz/en/djamaa-ketchaoua/"
+          },
+          {
+            "title": "Wikipedia: Ketchaoua Mosque",
+            "titleAr": "ويكيبيديا: جامع كتشاوة",
+            "url": "https://en.wikipedia.org/wiki/Ketchaoua_Mosque"
+          }
+        ]
       },
       {
         "id": "famous.oran",
         "text": "وهران",
         "english": "Oran",
         "standard": "وهران",
-        "noteAr": "وهران، عاصمة الغرب الجزائري ومدينة الراي والبحر",
-        "note": "Oran is the capital of western Algeria, the city of Raï music and the sea",
-        "example": "وهران الباهية"
+        "noteAr": "وهران ميناء على البحر المتوسط في غرب الجزائر، وتاني أكبر مدينة في البلاد",
+        "note": "Oran is a Mediterranean seaport in western Algeria and the country's second-largest city",
+        "example": "وهران الباهية",
+        "noteSources": [
+          {
+            "title": "Britannica Kids: Oran",
+            "titleAr": "بريتانيكا للأطفال: وهران",
+            "url": "https://kids.britannica.com/scholars/article/Oran/57254"
+          },
+          {
+            "title": "Encyclopedia.com: Oran",
+            "titleAr": "الموسوعة: وهران",
+            "url": "https://www.encyclopedia.com/places/africa/algerian-political-geography/oran"
+          }
+        ]
       },
       {
         "id": "famous.constantine",
@@ -11389,8 +11437,8 @@
         "text": "تلمسان",
         "english": "Tlemcen",
         "standard": "تلمسان",
-        "noteAr": "تلمسان، عاصمة الزيانيين، وجامع منصورة فيها تحفة من العمارة الإسلامية",
-        "note": "Tlemcen was the Zayyanid capital, and its Mansoura mosque is a masterpiece of Islamic architecture",
+        "noteAr": "تلمسان كانت عاصمة الزيانيين، وفيها جامع منصورة اللي بناه المرينيون",
+        "note": "Tlemcen was the Zayyanid capital, and the mosque of Mansourah was built by the Marinids",
         "example": "تلمسان مدينة العلم والفن"
       },
       {
@@ -11419,8 +11467,8 @@
         "text": "سطيف",
         "english": "Setif",
         "standard": "سطيف",
-        "noteAr": "سطيف، مدينة الهضاب العليا، عاصمة تجارية في شرق الجزائر",
-        "note": "Setif is the trading capital of the High Plains in eastern Algeria",
+        "noteAr": "سطيف مدينة في شمال شرق الجزائر",
+        "note": "Sétif is a town in north-eastern Algeria",
         "example": "سطيف برد بزاف في الشتا"
       },
       {
