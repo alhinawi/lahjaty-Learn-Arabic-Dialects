@@ -1200,16 +1200,40 @@
         "standard": "المنتزه",
         "noteAr": "المنتزه، قصور وحدائق ملوك مصر السابقين على البحر في إسكندرية",
         "note": "Montaza holds the palaces and gardens of Egypt's former kings on the sea in Alexandria",
-        "example": "جسور المنتزه على البحر منظرها حلو"
+        "example": "جسور المنتزه على البحر منظرها حلو",
+        "noteSources": [
+          {
+            "title": "Presidency of Egypt: Al-Haramlik Palace (Montazah)",
+            "titleAr": "رئاسة الجمهورية: قصر الحرملك بالمنتزه",
+            "url": "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87/"
+          },
+          {
+            "title": "State Information Service: Montaza Palace",
+            "titleAr": "الهيئة العامة للاستعلامات: قصر المنتزه",
+            "url": "https://www.sis.gov.eg/Story/101116/Montaza-Palace?lang=en-us"
+          }
+        ]
       },
       {
         "id": "famous.ras_el_tin",
         "text": "رأس التين",
         "english": "Ras El-Tin",
         "standard": "رأس التين",
-        "noteAr": "قصر رأس التين في إسكندرية، قصر ملوك مصر على الميناء الشرقي",
-        "note": "Ras El-Tin Palace in Alexandria was the kings' palace on the Eastern Harbor",
-        "example": "قصر رأس التين على البحر مباشرة"
+        "noteAr": "قصر رأس التين في إسكندرية، القصر اللي عاشت فيه أسرة محمد علي من مؤسسها لآخر ملوكها",
+        "note": "Ras El-Tin Palace in Alexandria was the palace of the Muhammad Ali dynasty, from its founder to Egypt's last king",
+        "example": "قصر رأس التين على البحر مباشرة",
+        "noteSources": [
+          {
+            "title": "Presidency of Egypt: Ras El Tin Palace",
+            "titleAr": "رئاسة الجمهورية: قصر رأس التين",
+            "url": "https://www.presidency.eg/en/%D8%A7%D9%84%D9%82%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/%D9%82%D8%B5%D8%B1-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%AA%D9%8A%D9%86/"
+          },
+          {
+            "title": "State Information Service: Ras el-Tin Palace",
+            "titleAr": "الهيئة العامة للاستعلامات: قصر رأس التين",
+            "url": "https://www.sis.gov.eg/Story/189968/Ras-el-Tin-Palace?lang=en-us"
+          }
+        ]
       },
       {
         "id": "famous.agami",
@@ -1225,9 +1249,21 @@
         "text": "برج العرب",
         "english": "Borg El Arab",
         "standard": "برج العرب",
-        "noteAr": "برج العرب، مدينة جديدة غرب إسكندرية، فيها المطار والاستاد الكبير",
-        "note": "Borg El Arab is a new city west of Alexandria with the airport and the big stadium",
-        "example": "استاد برج العرب من أكبر استادات مصر"
+        "noteAr": "برج العرب مدينة جديدة قريبة من إسكندرية، فيها المطار والاستاد الكبير",
+        "note": "Borg El Arab is a new city near Alexandria, with the airport and the big stadium",
+        "example": "استاد برج العرب من أكبر استادات مصر",
+        "noteSources": [
+          {
+            "title": "Egyptian Football Association: Borg El Arab Stadium",
+            "titleAr": "الاتحاد المصري لكرة القدم: استاد برج العرب",
+            "url": "https://efa.eg/ar/%D8%B9%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF/%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%B9%D8%A8/%D9%85%D9%84%D8%B9%D8%A8-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A8%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/"
+          },
+          {
+            "title": "BBC Sport: Egypt's largest stadium",
+            "titleAr": "بي بي سي سبورت: أكبر استاد في مصر",
+            "url": "https://www.bbc.co.uk/sport/football/46973043"
+          }
+        ]
       }
     ],
     "shq": [
