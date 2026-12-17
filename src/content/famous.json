@@ -1369,9 +1369,21 @@
         "text": "تل بسطا",
         "english": "Tell Basta, the ancient site",
         "standard": "تل بسطا الأثري",
-        "noteAr": "أثر الزقازيق الشهير، مدينة بوباستس القديمة في قلب الشرقية",
-        "note": "Zagazig's famous ruin, the ancient city of Bubastis in the heart of Sharqia",
-        "example": "عدّوا على تل بسطا وانتوا في الزقازيق."
+        "noteAr": "أثر قدام الزقازيق، مدينة بوباستس القديمة في شرق الدلتا",
+        "note": "Tell Basta, just south of Zagazig, is the ancient city of Bubastis in the eastern Nile Delta",
+        "example": "عدّوا على تل بسطا وانتوا في الزقازيق.",
+        "noteSources": [
+          {
+            "title": "Egyptian Ministry of Tourism and Antiquities: Tell Basta",
+            "titleAr": "وزارة السياحة والآثار المصرية: تل بسطا",
+            "url": "https://egymonuments.gov.eg/en/archaeological-sites/tal-basta"
+          },
+          {
+            "title": "University of Wurzburg: Tell Basta/Bubastis project",
+            "titleAr": "جامعة فورتسبورغ: مشروع تل بسطا",
+            "url": "https://www.phil.uni-wuerzburg.de/en/tell-basta-bubastis/"
+          }
+        ]
       },
       {
         "id": "famous.ahmed_orabi",
@@ -1380,7 +1392,19 @@
         "standard": "أحمد عرابي",
         "noteAr": "زعيم الثورة العرابية، اتولد في قرية هرية رزنة بالشرقية",
         "note": "Ahmed Urabi, leader of the 1881-82 Urabi revolt, was born in the village of Hreyeh Razna in Sharqia",
-        "example": "الشرقية بلد أحمد عرابي"
+        "example": "الشرقية بلد أحمد عرابي",
+        "noteSources": [
+          {
+            "title": "State Information Service: Ahmed Urabi",
+            "titleAr": "الهيئة العامة للاستعلامات: أحمد عرابي",
+            "url": "https://beta.sis.gov.eg/en/egypt/egyptian-figures/ahmed-urabi/"
+          },
+          {
+            "title": "Bibliotheca Alexandrina, Memory of Modern Egypt: Ahmed Orabi",
+            "titleAr": "مكتبة الإسكندرية، ذاكرة مصر المعاصرة: أحمد عرابي",
+            "url": "https://modernegypt.bibalex.org/Types/Persons/Details.aspx?ID=X1klRJfy33Aqheh8naDiMA%3D%3D"
+          }
+        ]
       },
       {
         "id": "famous.ashar_ramadan",
@@ -1389,7 +1413,7 @@
         "standard": "مدينة العاشر من رمضان",
         "noteAr": "أول مدينة صناعية جديدة في مصر، في قلب الشرقية، اتسمت على يوم العبور",
         "note": "10th of Ramadan City in Sharqia was Egypt's first new industrial city, named after the day of the 1973 crossing",
-        "example": "العاشر من رمضان فيها أكبر مصانع في مصر"
+        "example": "العاشر من رمضان فيها مصانع كتير"
       },
       {
         "id": "famous.bilbeis",
@@ -1405,9 +1429,21 @@
         "text": "صان الحجر",
         "english": "San el-Hagar (Tanis)",
         "standard": "صان الحجر",
-        "noteAr": "صان الحجر هي تانيس القديمة، مدينة فرعونية عظيمة في الشرقية وكنوزها في المتحف",
-        "note": "San el-Hagar is ancient Tanis, a great pharaonic city in Sharqia whose treasures fill the museum",
-        "example": "كنوز تانيس طلعت من صان الحجر"
+        "noteAr": "صان الحجر هي تانيس القديمة، وكانت عاصمة لمصر في العصر المتأخر",
+        "note": "San el-Hagar is ancient Tanis, which was a capital of Egypt in the Late Period",
+        "example": "كنوز تانيس طلعت من صان الحجر",
+        "noteSources": [
+          {
+            "title": "Egyptian Ministry of Tourism and Antiquities: San el-Hagar site",
+            "titleAr": "وزارة السياحة والآثار المصرية: منطقة آثار صان الحجر",
+            "url": "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%B5%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%AC%D8%B1/"
+          },
+          {
+            "title": "Griffith Institute, University of Oxford: Tanis",
+            "titleAr": "معهد جريفيث، جامعة أوكسفورد: تانيس",
+            "url": "https://egyptartefacts.griffith.ox.ac.uk/node/1167/index.html"
+          }
+        ]
       },
       {
         "id": "famous.minya_el_qamh",
@@ -1423,8 +1459,8 @@
         "text": "الزقازيق",
         "english": "Zagazig",
         "standard": "الزقازيق",
-        "noteAr": "الزقازيق، عاصمة الشرقية، وجامعتها من أكبر جامعات مصر",
-        "note": "Zagazig is Sharqia's capital, and its university among Egypt's largest",
+        "noteAr": "الزقازيق، عاصمة الشرقية",
+        "note": "Zagazig is the capital of Sharqia",
         "example": "الزقازيق على بحر مويس"
       },
       {
