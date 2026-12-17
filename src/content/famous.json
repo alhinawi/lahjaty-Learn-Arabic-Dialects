@@ -1282,8 +1282,8 @@
         "text": "يا مرحب",
         "english": "Welcome!",
         "standard": "أهلًا وسهلًا",
-        "noteAr": "ترحيب ريفي من القلب، والشرقية مشهورة بالكرم",
-        "note": "A heartfelt country welcome; Sharqia is famous for hospitality",
+        "noteAr": "ترحيب ريفي من القلب",
+        "note": "A heartfelt country welcome",
         "example": "يا مرحب يا مرحب، خش اتفضّل",
         "concept": "welcome"
       },
@@ -1411,18 +1411,42 @@
         "text": "العاشر من رمضان",
         "english": "10th of Ramadan City",
         "standard": "مدينة العاشر من رمضان",
-        "noteAr": "أول مدينة صناعية جديدة في مصر، في قلب الشرقية، اتسمت على يوم العبور",
-        "note": "10th of Ramadan City in Sharqia was Egypt's first new industrial city, named after the day of the 1973 crossing",
-        "example": "العاشر من رمضان فيها مصانع كتير"
+        "noteAr": "مدينة صناعية جديدة في الشرقية، اتأسست سنة ١٩٧٧، واتسمّت على يوم العبور",
+        "note": "A new industrial city in Sharqia, founded in 1977 and named after the day of the 1973 crossing",
+        "example": "العاشر من رمضان فيها مصانع كتير",
+        "noteSources": [
+          {
+            "title": "New Urban Communities Authority: 10th of Ramadan City",
+            "titleAr": "هيئة المجتمعات العمرانية الجديدة: مدينة العاشر من رمضان",
+            "url": "https://lands.nuca.gov.eg/ar/ViewCity.aspx?ID=21"
+          },
+          {
+            "title": "Al-Ahram Daily: 10th of Ramadan, a city looking for leadership",
+            "titleAr": "الأهرام اليومي: العاشر من رمضان.. مدينة تبحث عن الريادة",
+            "url": "https://gate.ahram.org.eg/daily/news/203019/29/709960/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/%D8%A8%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D9%86-%D9%85%D8%B9-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%B1-%D9%88%D8%A8%D8%B9%D8%AF--%D8%B9%D8%A7%D9%85%D8%A7-%D8%B9%D9%84%D9%89-%D8%A5.aspx"
+          }
+        ]
       },
       {
         "id": "famous.bilbeis",
         "text": "بلبيس",
         "english": "Bilbeis",
         "standard": "بلبيس",
-        "noteAr": "من أقدم مدن الشرقية على طريق الحج القديم، فيها آثار إسلامية عمرها قرون",
-        "note": "Bilbeis is one of Sharqia's oldest cities, a stop on the old Hajj road with centuries-old Islamic monuments",
-        "example": "بلبيس من المدن العريقة في الشرقية"
+        "noteAr": "فيها جامع سادات قريش، اللي كتير من المؤرخين بيعتبروه أول مسجد في مصر، ومئذنته مسجلة أثر من سنة ١٩٥١",
+        "note": "Home to the Sadat Quraish mosque, which many historians consider the first mosque in Egypt; its minaret has been a listed monument since 1951",
+        "example": "بلبيس فيها جامع سادات قريش",
+        "noteSources": [
+          {
+            "title": "Egyptian Ministry of Awqaf: Sadat Quraish mosque",
+            "titleAr": "وزارة الأوقاف المصرية: جامع سادات قريش",
+            "url": "https://awkafonline.gov.eg/about/mosques/201/%D8%AC%D8%A7%D9%85%D8%B9-%D8%B3%D8%A7%D8%AF%D8%A7%D8%AA-%D9%82%D8%B1%D9%8A%D8%B4"
+          },
+          {
+            "title": "Al-Ahram: Sadat Quraish mosque, a trace of the Islamic conquest in Bilbeis",
+            "titleAr": "بوابة الأهرام: مسجد سادات قريش.. أثر من الفتح الإسلامي في بلبيس",
+            "url": "https://gate.ahram.org.eg/News/5542422.aspx"
+          }
+        ]
       },
       {
         "id": "famous.san_el_hagar",
