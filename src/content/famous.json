@@ -1004,8 +1004,8 @@
         "text": "أنا نروح",
         "english": "I'm going (Alex style)",
         "standard": "أنا سأذهب",
-        "noteAr": "الإسكندراني بيقول «ن» للمتكلّم المفرد، ودي أشهر علامة في لهجته",
-        "note": "Alexandrians use 'n-' for 'I', the best-known mark of their accent",
+        "noteAr": "الإسكندراني بيقول «ن» للمتكلّم المفرد، ودي علامة مميزة في لهجته",
+        "note": "Alexandrians use 'n-' for 'I', a distinctive mark of their accent",
         "example": "أنا نروح الشغل ونيجي بالليل"
       },
       {
@@ -1110,24 +1110,48 @@
         "standard": "قلعة قايتباي",
         "noteAr": "قلعة على البحر مكان منارة إسكندرية القديمة",
         "note": "Qaitbay Citadel stands on the site of the ancient Lighthouse of Alexandria, one of the wonders of the ancient world",
-        "example": "مين ما راحش قلعة قايتباي لما جه إسكندرية؟"
+        "example": "مين ما راحش قلعة قايتباي لما جه إسكندرية؟",
+        "noteSources": [
+          {
+            "title": "Egyptian Ministry of Tourism and Antiquities: Qaitbay Fort",
+            "titleAr": "وزارة السياحة والآثار المصرية: قلعة قايتباي",
+            "url": "https://egymonuments.gov.eg/en/monuments/qaitbay-fort"
+          },
+          {
+            "title": "Centre d'Etudes Alexandrines: Qaitbay Fort",
+            "titleAr": "المركز الفرنسي للدراسات السكندرية: قلعة قايتباي",
+            "url": "https://www.cealex.org/promotion-and-dissemination/exhibitions/1798-alexandria-as-seen-by-bonapartes-scholars/qaitbay-fort/"
+          }
+        ]
       },
       {
         "id": "famous.bibliotheca",
         "text": "مكتبة إسكندرية",
         "english": "Bibliotheca Alexandrina",
         "standard": "مكتبة إسكندرية",
-        "noteAr": "المكتبة الحديثة المبنية على نفس أرض المكتبة القديمة، منارة العلم في إسكندرية",
+        "noteAr": "المكتبة الحديثة اللي اتبنت عشان تحيي روح مكتبة إسكندرية القديمة، منارة العلم في إسكندرية",
         "note": "Bibliotheca Alexandrina revives the ancient Library of Alexandria as a modern beacon of learning on the Mediterranean",
-        "example": "مكتبة إسكندرية فيها ملايين الكتب والمعارض"
+        "example": "مكتبة إسكندرية فيها ملايين الكتب والمعارض",
+        "noteSources": [
+          {
+            "title": "Bibliotheca Alexandrina: About the BA",
+            "titleAr": "مكتبة الإسكندرية: عن المكتبة",
+            "url": "https://www.bibalex.org/en/page/about"
+          },
+          {
+            "title": "Britannica Kids: Alexandria",
+            "titleAr": "بريتانيكا للأطفال: الإسكندرية",
+            "url": "https://kids.britannica.com/students/article/Alexandria/272800"
+          }
+        ]
       },
       {
         "id": "famous.kabda_iskandarani",
         "text": "كبدة إسكندراني",
         "english": "Alexandrian liver sandwich",
         "standard": "كبدة إسكندراني",
-        "noteAr": "أشهر سندوتش شارع في إسكندرية، كبدة مقلية بالثوم والشطة في عيش فينو",
-        "note": "The Alexandrian liver sandwich, fried liver with garlic and chili in fino bread, is the city's street food icon",
+        "noteAr": "كبدة مقلية بالثوم والشطة في عيش فينو، سندوتش إسكندراني",
+        "note": "The Alexandrian liver sandwich: fried liver with garlic and chili in fino bread",
         "example": "كبدة إسكندراني على الكورنيش ولا أحلى"
       },
       {
@@ -1135,17 +1159,29 @@
         "text": "ترام الرمل",
         "english": "the Raml tram",
         "standard": "ترام الرمل",
-        "noteAr": "ترام الرمل أقدم ترام في مصر وأفريقيا، بيلف الإسكندرية من 1860",
-        "note": "The Raml tram is the oldest in Egypt and Africa, crossing Alexandria since 1860",
-        "example": "اركب الترام الأزرق وشوف إسكندرية على مهلك"
+        "noteAr": "ترام الرمل بيربط وسط إسكندرية بحي الرمل على الساحل الشرقي",
+        "note": "The Raml tram links central Alexandria with the Raml district on the eastern coast",
+        "example": "اركب الترام الأزرق وشوف إسكندرية على مهلك",
+        "noteSources": [
+          {
+            "title": "Bibliotheques d'Orient (BnF): Alexandria, the tramway",
+            "titleAr": "مكتبات الشرق (المكتبة الوطنية الفرنسية): ترام إسكندرية",
+            "url": "https://heritage.bnf.fr/bibliothequesorient/en/alexandria-tramway-symbol-modernity"
+          },
+          {
+            "title": "Al-Ahram Weekly: The future of Alexandria's trams",
+            "titleAr": "الأهرام ويكلي: مستقبل ترام الإسكندرية",
+            "url": "https://english.ahram.org.eg/NewsContent/50/1208/567803/AlAhram-Weekly/Features/The-future-of-Alexandria%E2%80%99s-trams.aspx"
+          }
+        ]
       },
       {
         "id": "famous.stanley_bridge",
         "text": "كوبري ستانلي",
         "english": "Stanley Bridge",
         "standard": "كوبري ستانلي",
-        "noteAr": "كوبري ستانلي، أشهر كوبري على البحر في إسكندرية، وأيقونة صور المدينة",
-        "note": "Stanley Bridge is Alexandria's most famous seaside bridge and the city's photo icon",
+        "noteAr": "كوبري ستانلي بيمتد على البحر في إسكندرية",
+        "note": "Stanley Bridge stretches over the sea in Alexandria",
         "example": "صورة الغروب من ستانلي كلاسيك"
       },
       {
@@ -1180,8 +1216,8 @@
         "text": "العجمي",
         "english": "Agami",
         "standard": "العجمي",
-        "noteAr": "العجمي، منطقة المصايف في غرب إسكندرية، وبياض مشهور",
-        "note": "Agami is Alexandria's western beach district, with the famous Bianky shore",
+        "noteAr": "العجمي، منطقة المصايف في غرب إسكندرية",
+        "note": "Agami is Alexandria's western beach district",
         "example": "العجمي مليانة مصيفين في الصيف"
       },
       {
