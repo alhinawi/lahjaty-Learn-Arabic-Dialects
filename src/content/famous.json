@@ -1657,9 +1657,21 @@
         "text": "بحيرة المنزلة",
         "english": "Lake Manzala",
         "standard": "بحيرة المنزلة",
-        "noteAr": "أكبر بحيرات الدلتا، عيشة الصيادين في الدقهلية وبورسعيد ودمياط",
-        "note": "Lake Manzala is the largest of the Nile Delta lakes and the livelihood of fishermen across three governorates",
-        "example": "سمك بحيرة المنزلة من أحسن ما يتقلي"
+        "noteAr": "بحيرة في شمال شرق الدلتا، بتوصل بين الدقهلية وبورسعيد ودمياط، وبيشتغل فيها صيادين",
+        "note": "A lake in the northeastern Delta joining Dakahlia, Port Said and Damietta, worked by fishermen",
+        "example": "سمك بحيرة المنزلة من أحسن ما يتقلي",
+        "noteSources": [
+          {
+            "title": "Egyptian Presidency: Lake Manzala development",
+            "titleAr": "رئاسة جمهورية مصر العربية: تطوير بحيرة المنزلة",
+            "url": "https://www.presidency.eg/en/%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A%D8%A9/%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D8%A9/"
+          },
+          {
+            "title": "National Media Authority: the president follows the development of the natural lakes and Lake Manzala",
+            "titleAr": "الهيئة الوطنية للإعلام: الرئيس يتابع تطوير وتطهير البحيرات الطبيعية وبحيرة المنزلة",
+            "url": "https://www.maspero.eg/egypt/2022/08/24/267992/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%AA%D8%B7%D9%87%D9%8A%D8%B1-%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9-%D9%88%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.om_kalthoum",
@@ -1696,9 +1708,21 @@
         "text": "ميت غمر",
         "english": "Mit Ghamr",
         "standard": "ميت غمر",
-        "noteAr": "ميت غمر في الدقهلية، عاصمة صناعة الألوميتال والأواني في مصر",
-        "note": "Mit Ghamr in Dakahlia is Egypt's capital of aluminium cookware making",
-        "example": "حلل ميت غمر في كل بيت"
+        "noteAr": "ميت غمر في الدقهلية، وفيها مئات المصانع والورش اللي بتصنع أواني ألومنيوم",
+        "note": "Mit Ghamr in Dakahlia has hundreds of factories and workshops making aluminium cookware",
+        "example": "حلل ميت غمر في كل بيت",
+        "noteSources": [
+          {
+            "title": "Al-Ahram Daily: the aluminium workshops of Mit Ghamr",
+            "titleAr": "الأهرام اليومي: ورش الألومنيوم بميت غمر",
+            "url": "https://gate.ahram.org.eg/daily/news/204020/29/842214/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/%D8%AA%D8%B9%D8%A7%D9%86%D9%89-%D8%AA%D8%B3%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9-%D9%88%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D9%86%D9%88%D8%B1%D8%B4-%D8%A7%D9%84%D8%A3.aspx"
+          },
+          {
+            "title": "Al-Masry Al-Youm: Mit Ghamr's aluminium workshops",
+            "titleAr": "المصري اليوم: ميت غمر وقلاع الألومنيوم",
+            "url": "https://www.almasryalyoum.com/news/details/946640"
+          }
+        ]
       },
       {
         "id": "famous.manazala_city",
@@ -1741,9 +1765,21 @@
         "text": "بلقاس",
         "english": "Belqas",
         "standard": "بلقاس",
-        "noteAr": "بلقاس، مدينة في غرب الدقهلية، قريبة من بحيرة المنزلة",
-        "note": "Belqas is a town in western Dakahlia near Lake Manzala",
-        "example": "بلقاس تشتهر بالقصب والسكر"
+        "noteAr": "بلقاس، مدينة في الدقهلية، وفيها مصانع شركة الدقهلية للسكر اللي بتعصر البنجر",
+        "note": "Belqas, a town in Dakahlia, is home to the Dakahlia Sugar Company factories, which process sugar beet",
+        "example": "بلقاس فيها مصانع السكر",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: the governor inspects the sugar factories in Belqas",
+            "titleAr": "بوابة الأهرام: محافظ الدقهلية يتفقد مصانع السكر ببلقاس",
+            "url": "https://gate.ahram.org.eg/News/5183308.aspx"
+          },
+          {
+            "title": "Youm7: the Dakahlia sugar factory in Belqas",
+            "titleAr": "اليوم السابع: مصنع السكر ببلقاس",
+            "url": "https://www.youm7.com/story/2021/4/1/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%AF%D9%82%D9%87%D9%84%D9%8A%D8%A9-%D9%85%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D8%B3%D9%83%D8%B1-%D8%A8%D8%A8%D9%84%D9%82%D8%A7%D8%B3-%D8%B5%D8%B1%D8%AD-%D8%B9%D9%85%D9%84%D8%A7%D9%82-%D9%88%D9%85%D9%86-%D8%A3%D9%83%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%86%D8%B9/5265844"
+          }
+        ]
       }
     ],
     "mnf": [
