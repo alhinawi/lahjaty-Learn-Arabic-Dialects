@@ -1627,9 +1627,21 @@
         "text": "مصيف جمصة",
         "english": "Gamasa beach resort",
         "standard": "مصيف جمصة على البحر المتوسط",
-        "noteAr": "مصيف أهل المنصورة والدقهلية المفضل على البحر المتوسط",
-        "note": "The favorite summer beach of Mansoura people on the Mediterranean",
-        "example": "الصيف ده هننزل جمصة اسبوع."
+        "noteAr": "مصيف الدقهلية على البحر المتوسط",
+        "note": "Dakahlia's summer resort on the Mediterranean",
+        "example": "الصيف ده هننزل جمصة اسبوع.",
+        "noteSources": [
+          {
+            "title": "Al-Ahram Daily: Gamasa, the golden-sand beach",
+            "titleAr": "الأهرام اليومي: جمصة.. شاطئ الرمال الذهبية",
+            "url": "https://gate.ahram.org.eg/daily/News/204537/1171/905505/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D8%A3%D8%AD%D8%A8%D9%87%D8%A7-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D9%88%D9%86-%D9%81%D8%A3%D8%B5%D8%A8%D8%AD%D8%AA-%D9%85%D8%B5%D9%8A%D9%81%D8%A7-%D9%84%D9%84%D8%AF%D9%82%D9%87%D9%84%D9%8A%D8%A9--%C2%AB%D8%AC%D9%85%D8%B5%D8%A9%C2%BB--%D8%B4%D8%A7%D8%B7.aspx"
+          },
+          {
+            "title": "Al-Masry Al-Youm: Gamasa, the millions' Mediterranean resort",
+            "titleAr": "المصري اليوم: جمصة.. مصيف الغلابة وقبلة الملايين على البحر المتوسط",
+            "url": "https://www.almasryalyoum.com/news/details/3214543"
+          }
+        ]
       },
       {
         "id": "famous.dar_ibn_luqman",
@@ -1747,18 +1759,18 @@
         "text": "طلخا",
         "english": "Talkha",
         "standard": "طلخا",
-        "noteAr": "طلخا، مدينة قديمة على فرع دمياط من النيل، قبالة المنصورة",
-        "note": "Talkha is an old town on the Damietta branch of the Nile, facing Mansoura",
-        "example": "طلخا قدام المنصورة على النيل"
+        "noteAr": "طلخا، مدينة ومركز بمحافظة الدقهلية",
+        "note": "Talkha is a city and district in Dakahlia Governorate",
+        "example": "أنا رايح طلخا دلوقت"
       },
       {
         "id": "famous.senbellawein",
         "text": "السنبلاوين",
         "english": "El-Senbellawein",
         "standard": "السنبلاوين",
-        "noteAr": "السنبلاوين، مدينة قديمة في جنوب الدقهلية، سوقها من أكبر أسواق المحافظة",
-        "note": "El-Senbellawein in southern Dakahlia has one of the governorate's biggest markets",
-        "example": "سوق السنبلاوين يوم الخميس"
+        "noteAr": "السنبلاوين، مدينة ومركز بمحافظة الدقهلية",
+        "note": "El-Senbellawein is a city and district in Dakahlia Governorate",
+        "example": "أنا من السنبلاوين"
       },
       {
         "id": "famous.belqas",
