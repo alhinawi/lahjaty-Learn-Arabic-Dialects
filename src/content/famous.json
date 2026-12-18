@@ -1636,9 +1636,21 @@
         "text": "دار ابن لقمان",
         "english": "Dar Ibn Luqman",
         "standard": "دار ابن لقمان",
-        "noteAr": "البيت الأثري في المنصورة اللي اتسجن فيه لويس التاسع ملك فرنسا",
-        "note": "The historic house in Mansoura where King Louis IX of France was held prisoner after the Seventh Crusade",
-        "example": "دار ابن لقمان بقت متحف في قلب المنصورة"
+        "noteAr": "البيت الأثري في المنصورة اللي اتسجن فيه لويس التاسع ملك فرنسا بعد ما اتأسر في معركة المنصورة، وبقى متحف المنصورة القومي",
+        "note": "The historic house in Mansoura where King Louis IX of France was held after his capture in the Battle of Mansoura; it is now the Mansoura National Museum",
+        "example": "دار ابن لقمان بقت متحف في قلب المنصورة",
+        "noteSources": [
+          {
+            "title": "Egyptian Ministry of Culture, Fine Arts Sector: Mansoura National Museum",
+            "titleAr": "وزارة الثقافة المصرية، قطاع الفنون التشكيلية: متحف المنصورة القومي",
+            "url": "https://www.fineart.gov.eg/Eng/Musem/Musem.asp?IDS=9"
+          },
+          {
+            "title": "Al-Ahram Daily: Dar Ibn Luqman, the story of Mansoura's best-known landmark",
+            "titleAr": "الأهرام اليومي: دار بن لقمان.. حكاية أبرز معالم المنصورة",
+            "url": "https://gate.ahram.org.eg/daily/News/203284/1171/749407/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%C2%AB%D8%AF%D8%A7%D8%B1-%D8%A8%D9%86-%D9%84%D9%82%D9%85%D8%A7%D9%86%C2%BB-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9.aspx"
+          }
+        ]
       },
       {
         "id": "famous.lake_manzala",
@@ -1656,7 +1668,19 @@
         "standard": "أم كلثوم",
         "noteAr": "كوكب الشرق، اتولدت في قرية تماي الزهايرة مركز السنبلاوين بالدقهلية",
         "note": "Umm Kulthum, the Star of the East, was born in the village of Tamay El-Zahayra in Dakahlia",
-        "example": "الدقهلية بلد أم كلثوم"
+        "example": "الدقهلية بلد أم كلثوم",
+        "noteSources": [
+          {
+            "title": "Cairo Street Stories: Umm Kulthum",
+            "titleAr": "حكاية شارع: أم كلثوم",
+            "url": "https://streetstory.gov.eg/%d8%a7%d8%b3%d9%85%d8%a7%d8%a1-%d8%a7%d9%84%d8%b4%d9%88%d8%a7%d8%b1%d8%b9/%d8%a3%d9%85-%d9%83%d9%84%d8%ab%d9%88%d9%85/"
+          },
+          {
+            "title": "Al-Ahram: 47 years since the death of Umm Kulthum",
+            "titleAr": "بوابة الأهرام: 47 عامًا على وفاة كوكب الشرق أم كلثوم",
+            "url": "https://gate.ahram.org.eg/News/3327524.aspx"
+          }
+        ]
       },
       {
         "id": "famous.mansoura_corniche",
