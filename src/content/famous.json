@@ -1485,7 +1485,7 @@
         "standard": "الزقازيق",
         "noteAr": "الزقازيق، عاصمة الشرقية",
         "note": "Zagazig is the capital of Sharqia",
-        "example": "الزقازيق على بحر مويس"
+        "example": "أنا نازل الزقازيق بكرة الصبح"
       },
       {
         "id": "famous.faqus",
@@ -1519,9 +1519,9 @@
         "text": "أبو حماد",
         "english": "Abu Hammad",
         "standard": "أبو حماد",
-        "noteAr": "أبو حماد، مدينة في جنوب الشرقية على ترعة الإسماعيلية",
-        "note": "Abu Hammad is a town in southern Sharqia on the Ismailia canal",
-        "example": "أبو حماد على خط القاهرة إسماعيلية"
+        "noteAr": "أبو حماد، مدينة ومركز بمحافظة الشرقية",
+        "note": "Abu Hammad is a city and district in Sharqia Governorate",
+        "example": "أنا رايح أبو حماد بكرة"
       }
     ],
     "dkh": [
