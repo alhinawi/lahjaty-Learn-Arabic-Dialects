@@ -1741,18 +1741,18 @@
         "text": "المنزلة",
         "english": "El-Manzala town",
         "standard": "المنزلة",
-        "noteAr": "المنزلة، مدينة على البحيرة، أهلها صيادين ومراكبهم معروفة",
-        "note": "El-Manzala is a lakeside town of fishermen and well-known boats",
-        "example": "سمك المنزلة من البحيرة على طول"
+        "noteAr": "المنزلة، مدينة ومركز بمحافظة الدقهلية",
+        "note": "El-Manzala is a city and district in Dakahlia Governorate",
+        "example": "أنا من المنزلة"
       },
       {
         "id": "famous.aga",
         "text": "أجا",
         "english": "Aga",
         "standard": "أجا",
-        "noteAr": "أجا، مدينة دباغة الجلود في الدقهلية، مدابغها معروفة من زمان",
-        "note": "Aga is Dakahlia's leather-tanning town, its tanneries long famous",
-        "example": "جلود أجا بتوصل لكل المحافظات"
+        "noteAr": "أجا، مدينة ومركز بمحافظة الدقهلية",
+        "note": "Aga is a city and district in Dakahlia Governorate",
+        "example": "أنا رايح أجا بكرة"
       },
       {
         "id": "famous.talkha",
@@ -1907,7 +1907,19 @@
         "standard": "ميت أبو الكوم",
         "noteAr": "ميت أبو الكوم، قرية في المنوفية اتولد فيها الرئيس أنور السادات",
         "note": "Mit Abu El-Kom is a village in Monufia where President Anwar Sadat was born",
-        "example": "أنور السادات اتولد في ميت أبو الكوم"
+        "example": "أنور السادات اتولد في ميت أبو الكوم",
+        "noteSources": [
+          {
+            "title": "State Information Service: Anwar al-Sadat (1918-1981)",
+            "titleAr": "الهيئة العامة للاستعلامات: أنور السادات",
+            "url": "https://sis.gov.eg/Story/99387/Anwar-al-Sadat-(1918-1981)?lang=en-us"
+          },
+          {
+            "title": "Cairo Governorate: the birth of President Mohamed Anwar El-Sadat",
+            "titleAr": "محافظة القاهرة: ميلاد الرئيس محمد أنور السادات",
+            "url": "https://www.cairo.gov.eg/ar/more/events/december/president-mohamed-anwar-sadats-birthday/"
+          }
+        ]
       },
       {
         "id": "famous.sers_el_layan",
