@@ -1926,9 +1926,21 @@
         "text": "سرس الليان",
         "english": "Sers El-Layan",
         "standard": "سرس الليان",
-        "noteAr": "سرس الليان، مدينة في المنوفية بين مركزي منوف والباجور",
-        "note": "Sers El-Layan is a city in Monufia between the Menouf and El-Bagour districts",
-        "example": "سرس الليان بين منوف والباجور"
+        "noteAr": "سرس الليان، مدينة في محافظة المنوفية",
+        "note": "Sers El-Layan is a city in Monufia Governorate",
+        "example": "رايح سرس الليان بكرة الصبح",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: the Monufia governor approves the detailed plan for Sers El-Layan",
+            "titleAr": "بوابة الأهرام: محافظ المنوفية يعتمد المخطط التفصيلي لمدينة سرس الليان",
+            "url": "https://gate.ahram.org.eg/News/1271360.aspx"
+          },
+          {
+            "title": "Al-Masry Al-Youm: development projects in El-Bagour and Sers El-Layan in the Monufia investment plan",
+            "titleAr": "المصري اليوم: مشروعات تنموية وخدمية بالباجور وسرس الليان ضمن خطة المنوفية الاستثمارية",
+            "url": "https://www.almasryalyoum.com/news/details/3318301"
+          }
+        ]
       },
       {
         "id": "famous.shebin_el_kom",
@@ -2000,7 +2012,19 @@
         "standard": "منوف",
         "noteAr": "منوف، مدينة في المنوفية كانت عاصمة المحافظة قبل شبين الكوم",
         "note": "Menouf is a city in Monufia that was the governorate capital before Shebin El-Kom",
-        "example": "منوف كانت عاصمة المنوفية زمان"
+        "example": "منوف كانت عاصمة المنوفية زمان",
+        "noteSources": [
+          {
+            "title": "Youm7: the Sidi Zowain mosque in the heart of Menouf, the governorate capital in the past",
+            "titleAr": "اليوم السابع: مسجد سيدي زوين في وسط مدينة منوف عاصمة المحافظة قديما",
+            "url": "https://www.youm7.com/story/2023/4/17/%D8%B3%D9%8A%D8%AF%D9%89-%D8%B2%D9%88%D9%8A%D9%86-%D8%A3%D9%82%D8%AF%D9%85-%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D9%85%D9%86%D9%88%D9%81-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D9%88%D8%A3%D8%B4%D9%87%D8%B1%D9%87%D8%A7-%D8%B5%D9%88%D8%B1/6152400"
+          },
+          {
+            "title": "Anwar Sadat Foundation: Monufia, historical and geographic profile",
+            "titleAr": "مؤسسة أنور السادات: التعريف التاريخي والجغرافي لإقليم المنوفية",
+            "url": "https://anwarsadat.org/anwarsadat/about_place.php?cat_id1=27&lang_id=1&parent_id1=9"
+          }
+        ]
       },
       {
         "id": "famous.quweisna",
@@ -2009,7 +2033,19 @@
         "standard": "قويسنا",
         "noteAr": "قويسنا، مدينة ومركز بمحافظة المنوفية",
         "note": "Quesna is a city and district in Monufia Governorate",
-        "example": "قويسنا من مراكز المنوفية"
+        "example": "قويسنا من مراكز المنوفية",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: separating Quesna village from Quesna city, Monufia",
+            "titleAr": "بوابة الأهرام: فصل قرية قويسنا البلد عن مدينة قويسنا بالمنوفية",
+            "url": "https://gate.ahram.org.eg/News/3550507.aspx"
+          },
+          {
+            "title": "Youm7: the head of Quesna city chairs the strategic plan session for the district",
+            "titleAr": "اليوم السابع: رئيس مدينة قويسنا تترأس جلسة تحديث المخطط الاستراتيجي للمركز",
+            "url": "https://www.youm7.com/story/2025/10/20/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%82%D9%88%D9%8A%D8%B3%D9%86%D8%A7-%D8%AA%D8%AA%D8%B1%D8%A3%D8%B3-%D8%AC%D9%84%D8%B3%D8%A9-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D9%85%D8%AE%D8%B7%D8%B7-%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A-%D9%84%D9%84%D9%85%D8%B1%D9%83%D8%B2/7164740"
+          }
+        ]
       },
       {
         "id": "famous.bagour",
@@ -2018,25 +2054,61 @@
         "standard": "الباجور",
         "noteAr": "الباجور، مدينة ومركز بمحافظة المنوفية",
         "note": "El-Bagour is a city and district in Monufia Governorate",
-        "example": "الباجور من مراكز المنوفية"
+        "example": "الباجور من مراكز المنوفية",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: the head of El-Bagour district and city in Monufia",
+            "titleAr": "بوابة الأهرام: رئيس مركز ومدينة الباجور بمحافظة المنوفية",
+            "url": "https://gate.ahram.org.eg/News/3261191.aspx"
+          },
+          {
+            "title": "Al-Masry Al-Youm: the Monufia governor follows development projects in El-Bagour city",
+            "titleAr": "المصري اليوم: محافظ المنوفية يتابع المشروعات التنموية في مدينة الباجور",
+            "url": "https://www.almasryalyoum.com/news/details/2505798"
+          }
+        ]
       },
       {
         "id": "famous.tala",
         "text": "تلا",
         "english": "Tala",
         "standard": "تلا",
-        "noteAr": "تلا، مدينة ومركز في شمال محافظة المنوفية، غرب مركز بركة السبع",
-        "note": "Tala is a town and district in northern Monufia, west of Birket El-Sab district.",
-        "example": "تلا في شمال المنوفية"
+        "noteAr": "تلا، مدينة ومركز بمحافظة المنوفية",
+        "note": "Tala is a town and district in Monufia Governorate",
+        "example": "تلا من مراكز المنوفية",
+        "noteSources": [
+          {
+            "title": "Youm7: the head of Tala district and city in Monufia",
+            "titleAr": "اليوم السابع: رئيس مركز ومدينة تلا في المنوفية",
+            "url": "https://www.youm7.com/story/2017/5/10/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%B1%D9%83%D8%B2-%D8%AA%D9%84%D8%A7-%D9%81%D9%89-%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9-%D8%AA%D9%88%D8%B1%D9%8A%D8%AF-4-%D8%A2%D9%84%D8%A7%D9%81-%D8%B7%D9%86-%D9%82%D9%85%D8%AD/3227468"
+          },
+          {
+            "title": "Al-Masry Al-Youm: the Monufia governor tours Tala city development works",
+            "titleAr": "المصري اليوم: محافظ المنوفية في جولة لمتابعة أعمال تطوير مدينة تلا",
+            "url": "https://www.almasryalyoum.com/news/details/2557271"
+          }
+        ]
       },
       {
         "id": "famous.birket_el_sab",
         "text": "بركة السبع",
         "english": "Birket El-Sab",
         "standard": "بركة السبع",
-        "noteAr": "بركة السبع، مدينة ومركز في شمال شرق محافظة المنوفية، على طريق القاهرة إسكندرية الزراعي",
-        "note": "Birket El-Sab is a town and district in northeastern Monufia, on the Cairo-Alexandria agricultural road.",
-        "example": "بركة السبع في شمال شرق المنوفية"
+        "noteAr": "بركة السبع، مدينة ومركز بمحافظة المنوفية، على طريق القاهرة إسكندرية الزراعي",
+        "note": "Birket El-Sab is a town and district in Monufia Governorate, on the Cairo-Alexandria agricultural road",
+        "example": "بركة السبع على الطريق الزراعي",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: lighting maintenance on the Cairo-Alexandria agricultural road at Birket El-Sab, Monufia",
+            "titleAr": "بوابة الأهرام: صيانة كشافات طريق القاهرة - الإسكندرية الزراعي ببركة السبع بالمنوفية",
+            "url": "https://gate.ahram.org.eg/News/2882050.aspx"
+          },
+          {
+            "title": "Al-Masry Al-Youm: reopening the Cairo-Alexandria agricultural road at Birket El-Sab",
+            "titleAr": "المصري اليوم: فتح الطريق الزراعي القاهرة - الإسكندرية ببركة السبع",
+            "url": "https://www.almasryalyoum.com/news/details/302340"
+          }
+        ]
       }
     ],
     "ghr": [
