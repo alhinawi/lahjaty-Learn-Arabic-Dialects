@@ -2214,18 +2214,42 @@
         "text": "مولد السيد البدوي",
         "english": "The Badawi festival of Tanta",
         "standard": "مولد السيد أحمد البدوي في طنطا",
-        "noteAr": "أشهر مولد في مصر، بيملى طنطا ناس وحلاوة كل سنة",
-        "note": "Egypt's most famous moulid, filling Tanta with people and sweets every year",
-        "example": "هاتلي حلاوة المولد من طنطا في مولد السيد البدوي."
+        "noteAr": "مولد السيد البدوي في طنطا من أكبر الاحتفالات الدينية في مصر، وبيستقبل أكتر من مليونين زائر في الأسبوع",
+        "note": "The Badawi moulid in Tanta is one of Egypt's biggest religious celebrations, drawing more than two million visitors over the week",
+        "example": "هاتلي حلاوة المولد من طنطا في مولد السيد البدوي.",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: the Badawi moulid in Tanta, among Egypt's biggest religious celebrations",
+            "titleAr": "بوابة الأهرام: مولد السيد البدوي بطنطا من أكبر الاحتفالات الدينية في مصر",
+            "url": "https://gate.ahram.org.eg/News/5968510.aspx"
+          },
+          {
+            "title": "Youm7: two million visitors as Tanta receives the Badawi moulid",
+            "titleAr": "اليوم السابع: مليونان زائر.. طنطا تستقبل زوار مولد السيد البدوي",
+            "url": "https://www.youm7.com/story/2026/10/20/2-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B2%D8%A7%D8%A6%D8%B1-%D8%B7%D9%86%D8%B7%D8%A7-%D8%AA%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%B2%D9%88%D8%A7%D8%B1-%D9%85%D9%88%D9%84%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%89/7584488"
+          }
+        ]
       },
       {
         "id": "famous.el_mahalla",
         "text": "المحلة الكبرى",
         "english": "El Mahalla El Kubra",
         "standard": "المحلة الكبرى",
-        "noteAr": "عاصمة الغزل والنسيج في مصر، في قلب الغربية",
-        "note": "El Mahalla El Kubra in Gharbia is Egypt's textile capital, home to its largest weaving mills",
-        "example": "شغل المحلة كله غزل ونسيج"
+        "noteAr": "المحلة الكبرى في الغربية قلب صناعة الغزل والنسيج في مصر",
+        "note": "El Mahalla El Kubra in Gharbia is the heart of Egypt's textile industry",
+        "example": "شغل المحلة كله غزل ونسيج",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: the Gharbia governor on El Mahalla as the heart of the textile industry",
+            "titleAr": "بوابة الأهرام: المحلة الكبرى قلب صناعة الغزل والنسيج",
+            "url": "https://gate.ahram.org.eg/News/5034095.aspx"
+          },
+          {
+            "title": "Youm7: developing the world's largest spinning mill in El Mahalla El Kubra",
+            "titleAr": "اليوم السابع: تطوير أكبر مصنع غزل ونسيج بالعالم في المحلة الكبرى",
+            "url": "https://www.youm7.com/story/2024/8/30/%D9%82%D9%84%D8%B9%D8%A9-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D8%B5%D9%86%D8%B9-%D8%BA%D8%B2%D9%84-%D9%88%D9%86%D8%B3%D9%8A%D8%AC-%D8%A8%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%81%D9%89/6688175"
+          }
+        ]
       },
       {
         "id": "famous.ghazl_el_mahalla_club",
@@ -2250,18 +2274,42 @@
         "text": "مسجد السيد البدوي",
         "english": "the Ahmad al-Badawi Mosque",
         "standard": "مسجد السيد أحمد البدوي",
-        "noteAr": "مسجد السيد أحمد البدوي في طنطا، من أكبر مزارات مصر ومولده الأشهر في البلد",
-        "note": "The Ahmad al-Badawi Mosque in Tanta is one of Egypt's biggest shrines, home of the country's most famous moulid",
-        "example": "الناس تقصد طنطا لمسجد البدوي"
+        "noteAr": "مسجد السيد أحمد البدوي في طنطا من أشهر مساجد مصر، وبيقصده الزوار من كل المحافظات",
+        "note": "The Ahmad al-Badawi Mosque in Tanta is one of Egypt's best-known mosques, with visitors from across the country",
+        "example": "الناس تقصد طنطا لمسجد البدوي",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: the Badawi mosque in Tanta, one of Egypt's best-known mosques",
+            "titleAr": "بوابة الأهرام: مسجد السيد البدوي بطنطا من أشهر المساجد في مصر",
+            "url": "https://gate.ahram.org.eg/News/5968510.aspx"
+          },
+          {
+            "title": "Al-Masry Al-Youm: who was Ahmad al-Badawi, from Fez to Tanta",
+            "titleAr": "المصري اليوم: من هو السيد أحمد البدوي؟ حكايته من فاس إلى طنطا",
+            "url": "https://www.almasryalyoum.com/news/details/4387185"
+          }
+        ]
       },
       {
         "id": "famous.kafr_el_zayat",
         "text": "كفر الزيات",
         "english": "Kafr El-Zayat",
         "standard": "كفر الزيات",
-        "noteAr": "كفر الزيات في الغربية، مدينة الزيوت والصابون، على النيل فرع رشيد",
+        "noteAr": "كفر الزيات في الغربية، مدينة الزيوت والصابون، على فرع رشيد من النيل",
         "note": "Kafr El-Zayat in Gharbia is a town of oils and soap on the Rosetta branch of the Nile",
-        "example": "صابون كفر الزيات معروف في كل مصر"
+        "example": "أبويا شغال في مصنع الصابون في كفر الزيات",
+        "noteSources": [
+          {
+            "title": "Al-Masry Al-Youm: the supply minister tours the oils and soap factory in Kafr El-Zayat",
+            "titleAr": "المصري اليوم: وزير التموين يتفقد مصنع الزيوت والصابون في كفر الزيات",
+            "url": "https://www.almasryalyoum.com/news/details/1067680"
+          },
+          {
+            "title": "Youm7: cleaning the Rosetta branch of the Nile at Kafr El-Zayat",
+            "titleAr": "اليوم السابع: تطهير فرع رشيد أمام قرية بنوفر بكفر الزيات",
+            "url": "https://www.youm7.com/story/2020/6/8/%D8%B5%D9%88%D8%B1-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%82%D9%85%D8%A7%D9%85%D8%A9-%D9%88%D8%AA%D8%B7%D9%87%D9%8A%D8%B1-%D9%81%D8%B1%D8%B9-%D8%B1%D8%B4%D9%8A%D8%AF-%D8%A3%D9%85%D8%A7%D9%85-%D9%82%D8%B1%D9%8A%D8%A9-%D8%A8%D9%86%D9%88%D9%81%D8%B1-%D8%A8%D9%83%D9%81%D8%B1/4813822"
+          }
+        ]
       },
       {
         "id": "famous.zefta",
@@ -2277,9 +2325,21 @@
         "text": "طنطا",
         "english": "Tanta",
         "standard": "طنطا",
-        "noteAr": "طنطا، عاصمة الغربية وعروس الدلتا، ومولدها من أكبر موالد مصر",
-        "note": "Tanta is Gharbia's capital, the bride of the Delta, and its moulid among Egypt's biggest",
-        "example": "طنطا في نص الدلتا وكل الطرق تعدي عليها"
+        "noteAr": "طنطا، عاصمة الغربية، ومولدها من أكبر الاحتفالات الدينية في مصر",
+        "note": "Tanta is the capital of Gharbia, and its moulid is one of Egypt's biggest religious celebrations",
+        "example": "طنطا في نص الدلتا وكل الطرق تعدي عليها",
+        "noteSources": [
+          {
+            "title": "State Information Service: Gharbia Governorate",
+            "titleAr": "الهيئة العامة للاستعلامات: محافظة الغربية",
+            "url": "https://www.sis.gov.eg/Story/238412/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9?lang=ar"
+          },
+          {
+            "title": "Al-Ahram: how the Badawi shrine in Tanta became one of Egypt's best-known mosques",
+            "titleAr": "بوابة الأهرام: مولد السيد البدوي بطنطا من أكبر الاحتفالات الدينية في مصر",
+            "url": "https://gate.ahram.org.eg/News/5968510.aspx"
+          }
+        ]
       },
       {
         "id": "famous.basyoun",
