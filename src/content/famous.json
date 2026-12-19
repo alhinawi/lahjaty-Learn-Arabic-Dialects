@@ -1937,7 +1937,19 @@
         "standard": "شبين الكوم",
         "noteAr": "شبين الكوم، عاصمة محافظة المنوفية",
         "note": "Shebin El-Kom is the capital of Monufia Governorate",
-        "example": "شبين الكوم عاصمة المنوفية"
+        "example": "شبين الكوم عاصمة المنوفية",
+        "noteSources": [
+          {
+            "title": "State Information Service: Menoufia Governorate",
+            "titleAr": "الهيئة العامة للاستعلامات: محافظة المنوفية",
+            "url": "https://www.sis.gov.eg/Story/238484/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9?lang=ar"
+          },
+          {
+            "title": "Al-Ahram: an investment plan to develop the capital of Monufia",
+            "titleAr": "بوابة الأهرام: خطة استثمارية لتطوير عاصمة المنوفية",
+            "url": "https://gate.ahram.org.eg/News/4796014.aspx"
+          }
+        ]
       },
       {
         "id": "famous.sadat_city",
@@ -1946,7 +1958,19 @@
         "standard": "مدينة السادات",
         "noteAr": "مدينة السادات في المنوفية، مدينة صناعية كبيرة على طريق مصر إسكندرية الصحراوي",
         "note": "Sadat City in Monufia is a major industrial city on the Cairo-Alexandria desert road",
-        "example": "مصانع كتير في مدينة السادات"
+        "example": "مصانع كتير في مدينة السادات",
+        "noteSources": [
+          {
+            "title": "New Urban Communities Authority: Sadat City",
+            "titleAr": "هيئة المجتمعات العمرانية الجديدة: مدينة السادات",
+            "url": "https://janna.nuca.gov.eg/ar/ViewCity.aspx?ID=14"
+          },
+          {
+            "title": "Al-Ahram Daily: Sadat City in Monufia, investment expansions",
+            "titleAr": "الأهرام اليومي: توسعات استثمارية ضخمة فى مدينة السادات بالمنوفية",
+            "url": "https://gate.ahram.org.eg/daily/news/205161/29/974310/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/%D8%AA%D8%A8%D9%84%D8%BA-%D9%85%D8%B3%D8%A7%D8%AD%D8%AA%D9%87%D8%A7--%D8%A3%D9%84%D9%81-%D9%81%D8%AF%D8%A7%D9%86%D8%AA%D9%88%D8%B3%D8%B9%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9-%D8%B6%D8%AE%D9%85%D8%A9--%D9%81%D9%89-.aspx"
+          }
+        ]
       },
       {
         "id": "famous.ashmoun_kilim",
@@ -1954,8 +1978,20 @@
         "english": "Ashmoun kilim",
         "standard": "كليم أشمون",
         "noteAr": "أشمون في المنوفية، مشهورة بالكليم والسجاد اليدوي اللي بيتصدّر لبره",
-        "note": "Ashmoun in Monufia is famous for handwoven kilims and rugs exported abroad",
-        "example": "كليم أشمون بيروح لبره"
+        "note": "Ashmoun in Monufia is known for handwoven kilims and rugs made for export",
+        "example": "كليم أشمون بيروح لبره",
+        "noteSources": [
+          {
+            "title": "Al-Ahram Daily: Saqiyyet Abu Sha'ra in Monufia",
+            "titleAr": "الأهرام اليومي: ساقية أبوشَعْرة بالمنوفية",
+            "url": "https://gate.ahram.org.eg/daily/News/204951/1175/952514/%D9%85%D9%84%D9%81-%D8%AE%D8%A7%D8%B5/%C2%AB%D8%B3%D8%A7%D9%82%D9%8A%D8%A9-%D8%A3%D8%A8%D9%88%D8%B4%D9%8E%D8%B9%D9%92%D8%B1%D8%A9%C2%BB-%D8%A8%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9.aspx"
+          },
+          {
+            "title": "Micro, Small and Medium Enterprises Development Agency: Egypt's main handicrafts",
+            "titleAr": "جهاز تنمية المشروعات المتوسطة والصغيرة ومتناهية الصغر: أهم الصناعات الحرفية في مصر",
+            "url": "https://www.msme.eg/projects/40"
+          }
+        ]
       },
       {
         "id": "famous.menouf",
