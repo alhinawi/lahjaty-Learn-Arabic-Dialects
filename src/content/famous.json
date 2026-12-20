@@ -2127,9 +2127,21 @@
         "text": "حلاوة المولد",
         "english": "Mawlid sweets",
         "standard": "حلوى المولد",
-        "noteAr": "مولد طنطا من أشهر الموالد في مصر، وحلاوته مشهورة",
-        "note": "Tanta's mawlid is one of Egypt's biggest, and its sweets are famous",
-        "example": "جبتلك حلاوة المولد من طنطا"
+        "noteAr": "حلاوة المولد من عادات زوار مولد السيد البدوي في طنطا، وطنطا مشهورة بحلاوة المولد، والزوار بيشتروها من محافظات تانية",
+        "note": "Mawlid sweets are among the customs of visitors to the Badawi mawlid in Tanta; the city is known for its mawlid sweets, and visitors buy them from other governorates",
+        "example": "جبتلك حلاوة المولد من طنطا",
+        "noteSources": [
+          {
+            "title": "Youm7: hummus and sweets, the best-known customs of mawlid visitors in Gharbia, and Tanta is known for them",
+            "titleAr": "اليوم السابع: الحمص والحلاوة.. أشهر عادات زوار منطقة السيد البدوي في الغربية وتشتهر به مدينة طنطا",
+            "url": "https://www.youm7.com/story/2025/6/29/%D8%A7%D9%84%D8%AD%D9%85%D8%B5-%D9%88%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%88%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1-%D8%B9%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B2%D9%88%D8%A7%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%A7%D9%84%D8%A8%D8%AF%D9%88%D9%89-%D9%81%D9%89-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9/7036581"
+          },
+          {
+            "title": "Dar El-Hilal: from the home of mawlid sweets, old tales of the bride and the horse",
+            "titleAr": "دار الهلال: من بلد حلاوة المولد.. حكايات زمان عن العروسة والحصان",
+            "url": "https://darelhilal.com/News/703522.aspx"
+          }
+        ]
       },
       {
         "id": "famous.khallik_gada3",
@@ -2403,9 +2415,21 @@
         "text": "قطور",
         "english": "Qutur",
         "standard": "قطور",
-        "noteAr": "قطور، مدينة في وسط الغربية بين طنطا والمحلة",
-        "note": "Qutur sits in central Gharbia between Tanta and Mahalla",
-        "example": "قطور نص الطريق بين طنطا والمحلة"
+        "noteAr": "قطور مركز ومدينة في محافظة الغربية، واحد من مراكزها الثمانية",
+        "note": "Qutur is a district and town in Gharbia Governorate, one of its eight districts",
+        "example": "قطور مركز من مراكز الغربية الثمانية",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: Qutur, one of Gharbia's eight districts",
+            "titleAr": "الأهرام اليومي: قطور أحد مراكز محافظة الغربية الثمانية",
+            "url": "https://gate.ahram.org.eg/daily/News/203139/29/728031/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/%D9%82%D8%B7%D9%88%D8%B1%D9%85%D9%86-%C2%AB%D8%A7%D9%84%D9%8A%D8%A7%D8%B3%D9%85%D9%8A%D9%86%C2%BB-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%B4%D9%88%D8%A7%D8%A6%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%87%D8%A7%D9%84%D9%89-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8%D9%88%D9%86.aspx"
+          },
+          {
+            "title": "Elbalad: clearing 300 tonnes of waste in Qutur district and town, Gharbia",
+            "titleAr": "البلاد: رفع أكثر من 300 طن مخلفات بمركز ومدينة قطور بالغربية",
+            "url": "https://www.elbalad.news/6927931"
+          }
+        ]
       },
       {
         "id": "famous.el_santa",
