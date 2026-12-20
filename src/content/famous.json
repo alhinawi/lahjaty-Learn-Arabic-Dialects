@@ -2256,18 +2256,42 @@
         "text": "غزل المحلة",
         "english": "Ghazl El-Mahalla club",
         "standard": "نادي غزل المحلة",
-        "noteAr": "نادي عمال الغزل العريق، من كبار أندية الدوري المصري زمان",
-        "note": "Ghazl El-Mahalla, the textile workers' club, is one of the historic names of Egyptian football",
-        "example": "غزل المحلة أخد الدوري سنة ٧٣"
+        "noteAr": "غزل المحلة، نادي المحلة اللي اتأسس سنة ١٩٣٦ وبطل الدوري المصري موسم 1972-73",
+        "note": "Ghazl El-Mahalla, founded in 1936, won the Egyptian league in 1972-73",
+        "example": "غزل المحلة أخد الدوري سنة ٧٣",
+        "noteSources": [
+          {
+            "title": "Egyptian Football Association: Ghazl El-Mahalla club page",
+            "titleAr": "الاتحاد المصري لكرة القدم: نادي غزل المحلة",
+            "url": "https://www.efa.eg/ar/%D8%A3%D9%86%D8%AF%D9%8A%D8%A9/%D8%BA%D8%B2%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9/"
+          },
+          {
+            "title": "Elbalad: from memory, Ghazl El-Mahalla the league champion",
+            "titleAr": "البلاد: من الذاكرة.. غزل المحلة بطل الدوري المصري الممتاز",
+            "url": "https://www.elbalad.news/4531471"
+          }
+        ]
       },
       {
         "id": "famous.sammanoud",
         "text": "سمنود",
         "english": "Sammanoud (ancient Sebennytos)",
         "standard": "سمنود",
-        "noteAr": "مدينة فرعونية قديمة في الغربية، كانت عاصمة مصر في عصر ملوكها",
+        "noteAr": "سمنود في الغربية كانت سيبينتوس، عاصمة مصر في عهد الأسرة الثلاثين",
         "note": "Sammanoud in Gharbia was ancient Sebennytos, capital of Egypt under its 30th-dynasty kings",
-        "example": "سمنود مدينة فرعونية عمرها آلاف السنين"
+        "example": "سمنود مدينة فرعونية عمرها آلاف السنين",
+        "noteSources": [
+          {
+            "title": "Al-Masry Al-Youm: Sammanoud, the city that was once capital of all Egypt under the 30th dynasty",
+            "titleAr": "المصري اليوم: سمنود مدينة كانت يوماً عاصمة لمصر في عهد الأسرة الثلاثين",
+            "url": "https://www.almasryalyoum.com/news/details/1007724"
+          },
+          {
+            "title": "Maspero: the historical capitals of Egypt, Sammanoud under the 30th dynasty",
+            "titleAr": "ماسبيرو: عواصم مصر التاريخية.. سمنود من الأسرة الثلاثين",
+            "url": "https://www.maspero.eg/files-egypt/2024/04/09/769957/%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9--%D9%85%D8%B5%D8%B1-%D8%AA%D8%A8%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85--%D9%88%D8%AA%D8%AA%D9%88%D8%AC-%D8%B3%D8%AC%D9%84%D8%A7-%D8%AD%D8%A7%D9%81%D9%84%D8%A7-%D8%A8%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%B5%D9%85-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.ahmad_badawi_mosque",
@@ -2316,9 +2340,21 @@
         "text": "زفتى",
         "english": "Zefta",
         "standard": "زفتى",
-        "noteAr": "زفتى، مدينة على فرع دمياط من النيل، من أقدم مدن الغربية",
-        "note": "Zefta is a town on the Damietta branch of the Nile, among Gharbia's oldest",
-        "example": "زفتى على النيل جنب ميت غمر"
+        "noteAr": "زفتى، مدينة في الغربية على فرع دمياط من النيل",
+        "note": "Zefta is a town in Gharbia on the Damietta branch of the Nile",
+        "example": "زفتى على النيل جنب ميت غمر",
+        "noteSources": [
+          {
+            "title": "State Information Service: Gharbia Governorate",
+            "titleAr": "الهيئة العامة للاستعلامات: محافظة الغربية",
+            "url": "https://www.sis.gov.eg/Story/238412/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9?lang=ar"
+          },
+          {
+            "title": "Youm7: Zefta barrage, guardian of the Damietta branch",
+            "titleAr": "اليوم السابع: حارسة فرع دمياط.. قناطر زفتى",
+            "url": "https://www.youm7.com/story/2026/5/18/%D8%AD%D8%A7%D8%B1%D8%B3%D8%A9-%D9%81%D8%B1%D8%B9-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7-%D9%85%D8%A7-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B1%D9%81%D9%87-%D8%B9%D9%86-%D9%82%D9%86%D8%A7%D8%B7%D8%B1-%D8%B2%D9%81%D8%AA%D9%89-%D9%81%D9%89/7417203"
+          }
+        ]
       },
       {
         "id": "famous.tanta",
@@ -2346,9 +2382,21 @@
         "text": "بسيون",
         "english": "Basyoun",
         "standard": "بسيون",
-        "noteAr": "بسيون، مدينة على طريق طنطا دمنهور في وسط الغربية",
-        "note": "Basyoun is a town on the Tanta-Damanhur road in central Gharbia",
-        "example": "بسيون في نص الطريق بين طنطا ودمنهور"
+        "noteAr": "بسيون، مركز في الغربية، وفيه قرية صا الحجر الأثرية",
+        "note": "Basyoun is a district in Gharbia, home to the ancient site at Sa El-Hagar",
+        "example": "آثار صا الحجر في مركز بسيون",
+        "noteSources": [
+          {
+            "title": "State Information Service: Gharbia Governorate, the Sa El-Hagar site in Basyoun district",
+            "titleAr": "الهيئة العامة للاستعلامات: محافظة الغربية، منطقة آثار صا الحجر مركز بسيون",
+            "url": "https://www.sis.gov.eg/Story/238412/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9?lang=ar"
+          },
+          {
+            "title": "Youm7: the Sa El-Hagar site in Gharbia, a pharaonic village in Basyoun district",
+            "titleAr": "اليوم السابع: منطقة آثار صا الحجر بالغربية التابعة لمركز بسيون",
+            "url": "https://www.youm7.com/story/2018/2/25/%D8%B5%D9%88%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%B5%D8%A7-%D8%A7%D9%84%D8%AD%D8%AC%D8%B1-%D8%A8%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%86%D9%89-%D8%A7%D9%84%D8%A5%D9%87%D9%85%D8%A7%D9%84-%D9%88%D9%85%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%B3%D9%88%D8%B1/3667340"
+          }
+        ]
       },
       {
         "id": "famous.qutur",
@@ -2364,9 +2412,21 @@
         "text": "السنطة",
         "english": "El-Santa",
         "standard": "السنطة",
-        "noteAr": "السنطة، مركز في جنوب الغربية، بلد عالم الآثار سالم حسن",
-        "note": "El-Santa is a district in southern Gharbia",
-        "example": "السنطة بين زفتى وكفر الزيات"
+        "noteAr": "السنطة، مدينة ومركز في محافظة الغربية",
+        "note": "El-Santa is a town and district in Gharbia Governorate",
+        "example": "السنطة من مراكز الغربية",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: El-Santa district and city in Gharbia Governorate",
+            "titleAr": "بوابة الأهرام: مركز ومدينة السنطة بمحافظة الغربية",
+            "url": "https://gate.ahram.org.eg/News/5173673.aspx"
+          },
+          {
+            "title": "Youm7: the head of El-Santa city on gas connections and street paving in Gharbia",
+            "titleAr": "اليوم السابع: رئيس مدينة السنطة بالغربية",
+            "url": "https://www.youm7.com/story/2024/1/5/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%B7%D8%A9-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%AA%D9%88%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D9%84%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%88%D8%B1%D8%B5%D9%81-%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%B1%D8%B9-%D8%A7%D9%84%D8%AC%D8%A7%D9%86%D8%A8%D9%8A%D8%A9/6436670"
+          }
+        ]
       }
     ],
     "bhr": [
