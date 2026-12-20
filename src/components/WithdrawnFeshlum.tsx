@@ -12,8 +12,8 @@ export default function WithdrawnFeshlum({ lang }: { lang: Lang }) {
         ? 'سحبنا هذا المدخل من قائمة بنغازي لأن المعنى السابق، «طبق سمك حار»، لم نجد له توثيقًا. المصادر أدناه تذكر فشلوم منطقة في طرابلس. لا نعرض المثال السابق باعتباره شاهدًا على هذا المعنى.'
         : 'We withdrew this entry from the Benghazi list because we could not verify its former meaning, a spicy fish dish. The sources below identify Feshlum as an area in Tripoli. The former example is not shown as evidence for that meaning.'}</p>
       <NoteSources lang={lang} sources={[
-        { title: 'Alwasat: Feshlum area in Tripoli, September 2025', titleAr: 'الوسط: منطقة فشلوم في طرابلس، سبتمبر ٢٠٢٥', url: 'https://alwasat.ly/news/libya/492419' },
-        { title: 'Alwasat: Tripoli municipality street works, April 2025', titleAr: 'الوسط: أعمال شارع فشلوم ببلدية طرابلس، أبريل ٢٠٢٥', url: 'https://alwasat.ly/news/libya/472526' },
+        { title: 'Alwasat: Feshlum area in Tripoli, September 2025', titleAr: 'الوسط: منطقة فشلوم في طرابلس، سبتمبر 2025', url: 'https://alwasat.ly/news/libya/492419' },
+        { title: 'Alwasat: Tripoli municipality street works, April 2025', titleAr: 'الوسط: أعمال شارع فشلوم ببلدية طرابلس، أبريل 2025', url: 'https://alwasat.ly/news/libya/472526' },
       ]} />
       <Link href="/dialects/ben/" className="block rounded-xl bg-brand-700 px-4 py-3 text-center font-semibold text-white">{ar ? 'العودة إلى قائمة بنغازي' : 'Back to the Benghazi list'}</Link>
     </section>
