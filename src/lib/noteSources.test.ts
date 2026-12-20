@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the three hundred and sixteen scoped context notes at two sources each', () => {
+  it('keeps the three hundred and twenty scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], 
@@ -26,7 +26,8 @@ describe('note source metadata', () => {
       ['ghr', 'famous.7alawet_el_moled'], ['ghr', 'famous.moulid_el_badawi'], ['ghr', 'famous.el_mahalla'], ['ghr', 'famous.ghazl_el_mahalla_club'],
       ['ghr', 'famous.sammanoud'], ['ghr', 'famous.ahmad_badawi_mosque'], ['ghr', 'famous.kafr_el_zayat'], ['ghr', 'famous.zefta'],
       ['ghr', 'famous.tanta'], ['ghr', 'famous.basyoun'], ['ghr', 'famous.qutur'], ['ghr', 'famous.el_santa'],
-      ['bhr', 'famous.rosetta_stone'], ['bhr', 'famous.lake_edku'], ['bhr', 'famous.damanhur'],
+      ['bhr', 'famous.wadi_natrun'], ['bhr', 'famous.rosetta_stone'], ['bhr', 'famous.lake_mariout'],
+      ['bhr', 'famous.lake_edku'], ['bhr', 'famous.damanhur'], ['bhr', 'famous.rosetta_city'], ['bhr', 'famous.kafr_el_dawwar'],
       ['dmt', 'famous.el_warsha'], ['dmt', 'famous.el_mobilia'], ['dmt', 'famous.ras_el_bar'], ['dmt', 'famous.el_meshabbek'],
       ['dmt', 'famous.gibna_domyati'], ['dmt', 'famous.damietta_port'], ['dmt', 'famous.ezbet_el_borg'], ['dmt', 'famous.masjid_al_bahr'],
       ['dmt', 'famous.damietta_furniture_city'], ['dmt', 'famous.kafr_el_bateekh'], ['dmt', 'famous.faraskur'], ['dmt', 'famous.kafr_saad'],

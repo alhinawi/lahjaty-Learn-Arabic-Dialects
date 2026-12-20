@@ -2552,9 +2552,21 @@
         "text": "وادي النطرون",
         "english": "Wadi Natrun",
         "standard": "وادي النطرون في البحيرة",
-        "noteAr": "الوادي الشهير بأديرته القديمة وملحه على طريق مصر إسكندرية الصحراوي",
-        "note": "The famous valley of ancient monasteries and salt on the Cairo-Alexandria desert road",
-        "example": "قفلنا في وادي النطرون وشفنا الأديرة."
+        "noteAr": "وادي النطرون في البحيرة، نص الطريق الصحراوي بين القاهرة وإسكندرية، وفيه أديرة قبطية قديمة وبحيرات ملح النطرون",
+        "note": "Wadi Natrun in Beheira, halfway along the desert road between Cairo and Alexandria, has ancient Coptic monasteries and the natron salt lakes",
+        "example": "قفلنا في وادي النطرون وشفنا الأديرة.",
+        "noteSources": [
+          {
+            "title": "Experience Egypt: Wadi al-Natrun, a desert oasis of monasticism",
+            "titleAr": "إكسبيرينس إيجيبت: وادي النطرون، واحة الرهبنة في الصحراء",
+            "url": "https://www.experienceegypt.eg/en/city/12/wadi-el-natrun"
+          },
+          {
+            "title": "Al-Ahram daily: Wadi Natrun, the salt town",
+            "titleAr": "الأهرام اليومي: وادي النطرون «مدينة الملح»",
+            "url": "https://gate.ahram.org.eg/daily/NewsPrint/924361.aspx"
+          }
+        ]
       },
       {
         "id": "famous.rosetta_stone",
@@ -2582,9 +2594,21 @@
         "text": "بحيرة مريوط",
         "english": "Lake Mariout",
         "standard": "بحيرة مريوط",
-        "noteAr": "البحيرة القديمة بين البحيرة وإسكندرية، من أقدم مناطق الصيد في مصر",
-        "note": "Lake Mariout, between Beheira and Alexandria, is one of Egypt's oldest fishing grounds",
-        "example": "بحيرة مريوط مذكورة من أيام الفراعنة"
+        "noteAr": "بحيرة مريوط من بحيرات الصيد المهمة، والدولة بتطهّرها وبتزوّد إنتاجها السمكي",
+        "note": "Lake Mariout is one of Egypt's important fishing lakes, and the state is clearing it and restocking it to raise fish production",
+        "example": "نزلنا نتفرج على بحيرة مريوط",
+        "noteSources": [
+          {
+            "title": "Youm7: Lake Mariout in Alexandria, back from neglect to fish production and fishing",
+            "titleAr": "اليوم السابع: بحيرة مريوط عادت للحياة من الإهمال إلى إنتاج الأسماك والصيد",
+            "url": "https://www.youm7.com/story/2024/11/12/%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D9%85%D8%B1%D9%8A%D9%88%D8%B7-%D8%A8%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%B9%D8%A7%D8%AF%D8%AA-%D9%84%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A5%D9%87%D9%85%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%AC%D9%81%D8%A7%D9%81-%D8%A5%D9%84%D9%89-%D8%A5%D9%86%D8%AA%D8%A7%D8%AC/6771368"
+          },
+          {
+            "title": "Akhbar El-Youm: clearing 8,028 feddans of Lake Mariout",
+            "titleAr": "أخبار اليوم: تطهير 8028 فدان وتكريك 41 مليون م3 من بحيرة مريوط",
+            "url": "https://akhbarelyom.com/news/newdetails/4285261/1/%D8%AA%D8%B7%D9%87%D9%8A%D8%B1-8028-%D9%81%D8%AF%D8%A7%D9%86-%D9%88%D8%AA%D9%83%D8%B1%D9%8A%D9%83-41-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%853-%D9%85%D9%86-%D8%A8%D8%AD"
+          }
+        ]
       },
       {
         "id": "famous.lake_edku",
@@ -2633,18 +2657,42 @@
         "text": "رشيد",
         "english": "Rosetta (Rashid)",
         "standard": "رشيد",
-        "noteAr": "رشيد في البحيرة، مدينة القلاع والمساجد العثمانية على فرع النيل اللي يحمل اسمها",
-        "note": "Rosetta in Beheira is a town of Ottoman forts and mosques on the Nile branch named after it",
-        "example": "رشيد مدينة عريقة على النيل"
+        "noteAr": "رشيد في البحيرة، مدينة القلاع والمساجد والبيوت العثمانية على فرع النيل",
+        "note": "Rosetta in Beheira is a town of Ottoman forts, mosques and houses on the Nile branch",
+        "example": "رشيد مدينة عريقة على النيل",
+        "noteSources": [
+          {
+            "title": "Beheira Governorate: tourist sites, the Qaitbay fort and the Rosetta Stone in Rashid",
+            "titleAr": "محافظة البحيرة: المعالم السياحية، قلعة قايتباي وحجر رشيد في رشيد",
+            "url": "https://behira.gov.eg/Public/Attractions.aspx"
+          },
+          {
+            "title": "Al-Ahram daily: Rashid, a town that holds history",
+            "titleAr": "الأهرام اليومي: رشيد مدينة تحتضن التاريخ",
+            "url": "https://gate.ahram.org.eg/Daily/News/204210/1179/864305/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%D8%B1%D8%B4%D9%8A%D8%AF-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AA%D8%AD%D8%AA%D8%B6%D9%86-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE.aspx"
+          }
+        ]
       },
       {
         "id": "famous.kafr_el_dawwar",
         "text": "كفر الدوار",
         "english": "Kafr El-Dawwar",
         "standard": "كفر الدوار",
-        "noteAr": "كفر الدوار في البحيرة، مدينة الغزل والنسيج من أيام مصانع مصر الأولى",
-        "note": "Kafr El-Dawwar in Beheira is a spinning and weaving town from Egypt's first mills",
-        "example": "غزل كفر الدوار له اسم قديم"
+        "noteAr": "كفر الدوار في البحيرة، وفيها شركة مصر للغزل والنسيج",
+        "note": "Kafr El-Dawwar in Beheira is home to the Misr Spinning and Weaving Company",
+        "example": "رايحين كفر الدوار نشوف المصانع",
+        "noteSources": [
+          {
+            "title": "State holding company for spinning and weaving: subsidiaries, Misr Spinning and Weaving in Kafr El-Dawwar, Beheira",
+            "titleAr": "الشركة القابضة للقطن والغزل والنسيج: الشركات التابعة، مصر للغزل والنسيج بكفر الدوار - بحيرة",
+            "url": "https://www.bsic.gov.eg/SubCo.aspx?CoID=6"
+          },
+          {
+            "title": "Youm7: the history of the Misr Spinning and Weaving Company in Kafr El-Dawwar",
+            "titleAr": "اليوم السابع: تاريخ شركة مصر للغزل والنسيج بكفر الدوار",
+            "url": "https://www.youm7.com/story/2024/9/19/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%BA%D8%B2%D9%84-%D9%88%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%AC-%D8%A8%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%B1-%D9%88%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/6711496"
+          }
+        ]
       },
       {
         "id": "famous.nubaria",
