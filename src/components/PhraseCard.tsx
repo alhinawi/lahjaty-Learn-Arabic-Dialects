@@ -10,6 +10,7 @@ import type { Phrase } from '../lib/types'
 import MyDialectLine from './MyDialectLine'
 import PlayButton from './PlayButton'
 import ShareButton from './ShareButton'
+import { ltrNumbers } from '../lib/bidi'
 
 interface Props {
   phrase: Phrase
@@ -79,7 +80,7 @@ export default function PhraseCard({ phrase, dialectId, showDialect = false }: P
 
       {(note || voice) && (
         <p className="mt-2 text-xs text-slate-500">
-          {note}
+          {note && ltrNumbers(note)}
           {note && voice && ' · '}
           {voice && t('voice', { name: voice.name })}
         </p>

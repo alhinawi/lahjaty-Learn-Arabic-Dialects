@@ -10,6 +10,7 @@ import { getDialect } from '../lib/content'
 import { useApp } from '../lib/store'
 import type { DictEntry } from '../lib/types'
 import PlayButton from './PlayButton'
+import { ltrNumbers } from '../lib/bidi'
 
 interface Props {
   entry: DictEntry
@@ -70,7 +71,7 @@ export default function DictEntryCard({ entry, dialectId }: Props) {
         <p className="mt-2 flex items-start gap-1.5 rounded-xl bg-sand-50 px-3 py-2 text-sm text-slate-700">
           <Quote className="mt-0.5 h-3.5 w-3.5 shrink-0 text-sun-500" aria-hidden />
           <span dir="rtl" lang="ar" className="dialect-text">
-            {example}
+            {ltrNumbers(example)}
           </span>
         </p>
       )}

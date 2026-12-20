@@ -21,6 +21,7 @@ import {
 } from '../lib/content'
 import { useName, useT } from '../lib/i18n'
 import { useApp } from '../lib/store'
+import { ltrNumbers } from '../lib/bidi'
 
 export default function ComparePage() {
   const t = useT()
@@ -160,7 +161,7 @@ export default function ComparePage() {
           <PlayButton dialectId={STANDARD_ID} phraseId={phrase.id} text={standard.text} />
         </div>
         {(lang === 'ar' ? phrase.noteAr : phrase.note) && (
-          <p className="mt-2 text-xs text-cream-100">{lang === 'ar' ? phrase.noteAr : phrase.note}</p>
+          <p className="mt-2 text-xs text-cream-100">{ltrNumbers((lang === 'ar' ? phrase.noteAr : phrase.note) ?? '')}</p>
         )}
       </section>
 

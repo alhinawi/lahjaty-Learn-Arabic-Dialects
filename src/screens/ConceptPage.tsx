@@ -13,6 +13,7 @@ import type { WordGroup } from '../lib/types'
 import NoteSources from '../components/NoteSources'
 import PlayButton from '../components/PlayButton'
 import NotFoundPage from './NotFoundPage'
+import { ltrNumbers } from '../lib/bidi'
 
 /** One meaning across every dialect: the encyclopedia page for a concept like «دلوقتي». */
 export default function ConceptPage({ conceptId }: { conceptId: string }) {
@@ -116,11 +117,11 @@ export default function ConceptPage({ conceptId }: { conceptId: string }) {
                 <span className="font-semibold">{t('conceptStandard')}:</span> {phrase.standard}
               </p>
               <p dir="ltr" lang="en" className="text-start text-sm text-slate-500">{phrase.english}</p>
-              {note && <p className="mt-1 text-xs text-slate-500">{note}</p>}
+              {note && <p className="mt-1 text-xs text-slate-500">{ltrNumbers(note)}</p>}
               {note && <NoteSources sources={phrase.noteSources} lang={lang} />}
               {phrase.example && (
                 <p className="mt-2 rounded-xl bg-sand-100 px-3 py-2 text-sm text-slate-700">
-                  <span className="font-semibold">{t('example')}:</span> {phrase.example}
+                  <span className="font-semibold">{t('example')}:</span> {ltrNumbers(phrase.example)}
                 </p>
               )}
             </li>
