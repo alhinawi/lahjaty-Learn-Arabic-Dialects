@@ -11,6 +11,8 @@ vi.mock('./store', async (importOriginal) => {
 })
 
 const render = (dialectId: string, phraseId: string) => renderToStaticMarkup(createElement(SharePage, { dialectId, phraseId }))
+/** Rendered notes carry a left-to-right mark before numbers like 1972-73, so they read in order inside Arabic. */
+const withoutBidiMarks = (html: string) => html.replace(/\u200E/g, '')
 afterEach(() => { vi.restoreAllMocks(); useApp.setState({ lang: 'ar', showTranslit: true }) })
 
 describe('shared famous-phrase context', () => {
@@ -19,7 +21,7 @@ describe('shared famous-phrase context', () => {
       useApp.setState({ lang })
       for (const { dialectId, phrase } of content.allFamous.filter(({ phrase }) => phrase.noteSources)) {
         const html = render(dialectId, phrase.id)
-        expect(html).toContain(renderToStaticMarkup(createElement('p', {}, lang === 'ar' ? phrase.noteAr! : phrase.note!)).slice(3, -4))
+        expect(withoutBidiMarks(html)).toContain(renderToStaticMarkup(createElement('p', {}, lang === 'ar' ? phrase.noteAr! : phrase.note!)).slice(3, -4))
         expect(html).toContain(lang === 'ar' ? 'عن التعبير' : 'About this expression')
         expect(html).toContain('aria-labelledby="shared-note-title"')
         expect(html).toContain('<details')

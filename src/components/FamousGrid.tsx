@@ -10,6 +10,7 @@ import MyDialectLine from './MyDialectLine'
 import NoteSources from './NoteSources'
 import PlayButton from './PlayButton'
 import { useHydrated } from '../lib/useHydrated'
+import { ltrNumbers } from '../lib/bidi'
 
 /**
  * The encyclopedia's front door: today's famous phrase, then the most famous phrase of every
@@ -79,7 +80,7 @@ export default function FamousGrid() {
             {t('standardEq')}: {today.phrase.standard}
           </p>
         )}
-        {note && <p className="mt-1 text-xs text-slate-500">{note}</p>}
+        {note && <p className="mt-1 text-xs text-slate-500">{ltrNumbers(note)}</p>}
         {note && <NoteSources sources={today.phrase.noteSources} lang={lang} />}
       </div>
 

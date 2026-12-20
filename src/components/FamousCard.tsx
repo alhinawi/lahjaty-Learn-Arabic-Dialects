@@ -11,6 +11,7 @@ import MyDialectLine from './MyDialectLine'
 import NoteSources from './NoteSources'
 import PlayButton from './PlayButton'
 import ShareButton from './ShareButton'
+import { ltrNumbers } from '../lib/bidi'
 
 interface Props {
   phrase: FamousPhrase
@@ -69,14 +70,14 @@ export default function FamousCard({ phrase, dialectId, showDialect = false, anc
         )}
       </dl>
 
-      {note && <p className="mt-2 text-xs text-slate-500">{note}</p>}
+      {note && <p className="mt-2 text-xs text-slate-500">{ltrNumbers(note)}</p>}
       {note && <NoteSources sources={phrase.noteSources} lang={lang} />}
 
       {phrase.example && (
         <p className="mt-2 flex items-start gap-1.5 rounded-xl bg-sand-50 px-3 py-2 text-sm text-slate-700">
           <Quote className="mt-1 h-3.5 w-3.5 shrink-0 text-slate-500" aria-label={t('example')} />
           <span dir="rtl" lang="ar" className="dialect-text">
-            {phrase.example}
+            {ltrNumbers(phrase.example)}
           </span>
         </p>
       )}

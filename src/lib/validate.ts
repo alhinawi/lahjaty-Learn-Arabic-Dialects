@@ -6,6 +6,7 @@ const PHRASE_ID = /^[a-z0-9_]+\.[a-z0-9_]+$/
 const DIALECT_ID = /^[a-z0-9_-]+$/
 const FAMOUS_ID = /^famous\.[a-z0-9_]+$/
 const WORD_GROUPS = new Set(['egypt', 'sudan', 'levant', 'iraq', 'gulf', 'yemen', 'maghreb'])
+const ARABIC_INDIC = /[\u0660-\u0669]/
 
 /** Returns a list of problems. An empty list means the content is valid. */
 export function validateContent(content: Content, voices?: VoicesManifest, famous?: FamousContent): string[] {
@@ -74,6 +75,9 @@ export function validateContent(content: Content, voices?: VoicesManifest, famou
       famousIds.set(d, ids)
     }
   }
+
+  for (const path of arabicIndicDigitPaths(content)) errors.push(`${path}: numbers are written with Latin digits, even in Arabic text`)
+  for (const path of arabicIndicDigitPaths(famous)) errors.push(`${path}: numbers are written with Latin digits, even in Arabic text`)
 
   if (voices) {
     const voiceIds = new Set<string>()
@@ -163,7 +167,18 @@ export function validateDictionary(content: Content, index: DictIndex, files: Di
       }
     }
   }
+  for (const path of arabicIndicDigitPaths(files)) errors.push(`${path}: numbers are written with Latin digits, even in Arabic text`)
   return errors
+}
+
+/** Paths of every string that contains an Arabic-Indic digit (0-9 in Arabic form), for the Latin-digit rule. */
+export function arabicIndicDigitPaths(value: unknown, path = ''): string[] {
+  if (typeof value === 'string') return ARABIC_INDIC.test(value) ? [path || '(root)'] : []
+  if (Array.isArray(value)) return value.flatMap((v, i) => arabicIndicDigitPaths(v, `${path}[${i}]`))
+  if (value && typeof value === 'object') {
+    return Object.entries(value as Record<string, unknown>).flatMap(([k, v]) => arabicIndicDigitPaths(v, path ? `${path}.${k}` : k))
+  }
+  return []
 }
 
 /** Dictionary words that can have audio in a dialect: every word written for it (Standard Arabic: all of them). */

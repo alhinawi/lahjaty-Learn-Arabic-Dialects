@@ -11,6 +11,7 @@ import { ogImageFor } from '../lib/og'
 import { useApp } from '../lib/store'
 import NotFoundPage from './NotFoundPage'
 import WithdrawnFeshlum from '../components/WithdrawnFeshlum'
+import { ltrNumbers } from '../lib/bidi'
 
 /** The page behind a shared phrase link: the phrase big, its meaning, and the way to the rest. */
 export default function SharePage({ dialectId = '', phraseId = '' }: { dialectId?: string; phraseId?: string }) {
@@ -84,14 +85,14 @@ export default function SharePage({ dialectId = '', phraseId = '' }: { dialectId
       {note && (
         <section aria-labelledby="shared-note-title" className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
           <h1 id="shared-note-title" className="text-base font-bold text-slate-900">{t('phraseContext')}</h1>
-          <p className="mt-2 text-sm text-slate-600">{note}</p>
+          <p className="mt-2 text-sm text-slate-600">{ltrNumbers(note)}</p>
           <NoteSources sources={famous?.noteSources} lang={lang} />
         </section>
       )}
       {famous?.example && (
         <section aria-labelledby="shared-example-title" className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
           <h2 id="shared-example-title" className="text-base font-bold text-slate-900">{t('example')}</h2>
-          <p dir="rtl" lang="ar" className="dialect-text mt-2 text-lg leading-relaxed text-slate-700">{famous.example}</p>
+          <p dir="rtl" lang="ar" className="dialect-text mt-2 text-lg leading-relaxed text-slate-700">{ltrNumbers(famous.example)}</p>
         </section>
       )}
       <div className="grid gap-2 sm:grid-cols-2">
