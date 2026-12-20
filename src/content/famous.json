@@ -2563,7 +2563,19 @@
         "standard": "حجر رشيد",
         "noteAr": "الحجر اللي فك بيه شامبليون الهيروغليفية، اتلقى في رشيد بالبحيرة سنة 1799",
         "note": "The Rosetta Stone, key to deciphering hieroglyphs, was found in Rashid in Beheira in 1799",
-        "example": "حجر رشيد أشهر أثر اتلقى في البحيرة"
+        "example": "حجر رشيد موجود في المتحف البريطاني",
+        "noteSources": [
+          {
+            "title": "State Information Service: the Rosetta Stone was discovered in Rosetta in 1799",
+            "titleAr": "الهيئة العامة للاستعلامات: اكتشاف حجر رشيد في رشيد سنة 1799",
+            "url": "https://www.sis.gov.eg/Story/158316/July-19-marks-discovery-of-Egypt%E2%80%99s-Rosetta-Stone-222-years-ago/?lang=en-us"
+          },
+          {
+            "title": "Bibliotheca Alexandrina: the Rosetta Stone and the ancient Egyptian language",
+            "titleAr": "مكتبة الإسكندرية: حجر رشيد واللغة المصرية القديمة",
+            "url": "https://www.bibalex.org/learnhieroglyphs/Home/Page_Ar.aspx?name=RosettaStone"
+          }
+        ]
       },
       {
         "id": "famous.lake_mariout",
@@ -2579,18 +2591,42 @@
         "text": "بحيرة إدكو",
         "english": "Lake Edku",
         "standard": "بحيرة إدكو",
-        "noteAr": "بحيرة ساحلية في البحيرة شرق الإسكندرية، مشهورة بالصيد وقريبة من رشيد",
-        "note": "Lake Edku is a coastal lagoon in Beheira east of Alexandria, known for fishing, near Rosetta",
-        "example": "سمك بحيرة إدكو طازة على طول"
+        "noteAr": "بحيرة إدكو في محافظة البحيرة، من بحيرات الصيد المهمة في مصر، والدولة بتطوّرها لزيادة الإنتاج السمكي",
+        "note": "Lake Edku in Beheira Governorate is one of Egypt's important fishing lakes, and the state is developing it to raise fish production",
+        "example": "سمك بحيرة إدكو طازة على طول",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: developing Lake Edku in Beheira",
+            "titleAr": "بوابة الأهرام: تفاصيل تطوير بحيرة إدكو بمحافظة البحيرة",
+            "url": "https://gate.ahram.org.eg/News/4738711.aspx"
+          },
+          {
+            "title": "Akhbar El-Youm: Lake Edku produces 170,000 tonnes of fish a year",
+            "titleAr": "أخبار اليوم: بحيرة إدكو تنتج 170 ألف طن أسماك سنويا",
+            "url": "https://akhbarelyom.com/news/newdetails/4287595/1/%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D8%B1%D8%AF%D8%A7%D8%AF%D9%87%D8%A7-%D9%85%D9%86-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%D9%87%D8%A7-%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D8%AF%D9%83%D9%88-%D8%AA%D9%86%D8%AA"
+          }
+        ]
       },
       {
         "id": "famous.damanhur",
         "text": "دمنهور",
         "english": "Damanhur",
         "standard": "دمنهور",
-        "noteAr": "دمنهور عاصمة محافظة البحيرة على فرع رشيد، واسمها من المصرية القديمة (مدينة حورس)",
-        "note": "Damanhur, Beheira's capital on the Rosetta branch, keeps its ancient Egyptian name (city of Horus)",
-        "example": "دمنهور نص الطريق بين القاهرة وإسكندرية"
+        "noteAr": "دمنهور عاصمة محافظة البحيرة، واسمها بيرجع لمدينة المعبود حورس في مصر القديمة",
+        "note": "Damanhur is the capital of Beheira Governorate, and its name goes back to the ancient Egyptian city of the god Horus",
+        "example": "أنا رايح دمنهور بكرة الصبح",
+        "noteSources": [
+          {
+            "title": "State Information Service: Beheira Governorate, its capital is Damanhour",
+            "titleAr": "الهيئة العامة للاستعلامات: محافظة البحيرة وعاصمتها دمنهور",
+            "url": "https://www.sis.gov.eg/Story/170578/Beheira-Governorate?lang=en-us"
+          },
+          {
+            "title": "Akhbar El-Youm: Horus at the heart of Damanhur",
+            "titleAr": "أخبار اليوم: حورس في قلب دمنهور.. حكاية مدينة ارتبط اسمها بعبادة إله السماء",
+            "url": "https://akhbarelyom.com/news/newdetails/4924753/1/%D8%AD%D9%88%D8%B1%D8%B3-%D9%81%D9%8A-%D9%82%D9%84%D8%A8-%D8%AF%D9%85%D9%86%D9%87%D9%88%D8%B1"
+          }
+        ]
       },
       {
         "id": "famous.rosetta_city",
