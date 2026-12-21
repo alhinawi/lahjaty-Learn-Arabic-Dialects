@@ -1005,9 +1005,21 @@
         "text": "قلعة صلاح الدين",
         "english": "the Cairo Citadel",
         "standard": "قلعة صلاح الدين",
-        "noteAr": "قلعة صلاح الدين على جبل المقطم، وفيها مسجد محمد علي بمآذنه العالية",
-        "note": "Saladin's Citadel sits on the Muqattam hill and holds the Muhammad Ali Mosque with its tall minarets",
-        "example": "من القلعة تشوف القاهرة كلها"
+        "noteAr": "قلعة صلاح الدين على جبل المقطم، وفيها مسجد محمد علي",
+        "note": "Saladin's Citadel sits on the Muqattam hill and holds the Muhammad Ali Mosque",
+        "example": "من القلعة تشوف القاهرة كلها",
+        "noteSources": [
+          {
+            "title": "Egyptian Monuments (Ministry of Tourism and Antiquities): the Citadel of Saladin",
+            "titleAr": "اكتشف الآثار المصرية: قلعة صلاح الدين الأيوبي",
+            "url": "https://egymonuments.gov.eg/ar/archaeological-sites/cairo-citadel"
+          },
+          {
+            "title": "Cairo Governorate: the Citadel of Saladin",
+            "titleAr": "محافظة القاهرة: قلعة صلاح الدين",
+            "url": "https://www.cairo.gov.eg/ar/tourism/tourism-destinations/cultural/saladin-citadel/"
+          }
+        ]
       },
       {
         "id": "famous.pyramids",
@@ -1016,25 +1028,61 @@
         "standard": "أهرامات الجيزة",
         "noteAr": "أهرامات الجيزة، آخر عجائب الدنيا السبع القديمة الباقية، عمرها أكتر من 4500 سنة",
         "note": "The Giza Pyramids are the last surviving wonder of the ancient world, over 4,500 years old",
-        "example": "الأهرامات بانت من الفضاء كمان"
+        "example": "روحنا الأهرامات وطلعنا جوه الهرم الأكبر",
+        "noteSources": [
+          {
+            "title": "Egyptian Monuments (Ministry of Tourism and Antiquities): the Great Pyramid",
+            "titleAr": "اكتشف الآثار المصرية: الهرم الأكبر",
+            "url": "https://egymonuments.gov.eg/ar/monuments/the-great-pyramid/"
+          },
+          {
+            "title": "State Information Service: the Pyramids",
+            "titleAr": "الهيئة العامة للاستعلامات: الأهرامات",
+            "url": "https://www.sis.gov.eg/Story/121619/%D8%A7%D9%84%D8%A3%D9%87%D8%B1%D8%A7%D9%85%D8%A7%D8%AA?lang=ar"
+          }
+        ]
       },
       {
         "id": "famous.hussein_mosque",
         "text": "مسجد الحسين",
         "english": "Al-Hussein Mosque",
         "standard": "مسجد الحسين",
-        "noteAr": "مسجد الحسين في قلب القاهرة القديمة، وساحته ملتقى الناس في المواسم",
-        "note": "Al-Hussein Mosque sits in the heart of old Cairo, its square a meeting place on every occasion",
-        "example": "ليلة القدر عند الحسين شيء تاني"
+        "noteAr": "مسجد الحسين في قلب القاهرة القديمة، جنب خان الخليلي والجامع الأزهر، واتبنى في العهد الفاطمي سنة 1154",
+        "note": "Al-Hussein Mosque sits in the heart of old Cairo, beside Khan el-Khalili and Al-Azhar, and was built in the Fatimid era in 1154",
+        "example": "ليلة القدر عند الحسين شيء تاني",
+        "noteSources": [
+          {
+            "title": "State Information Service: Al-Hussein Mosque",
+            "titleAr": "الهيئة العامة للاستعلامات: مسجد الحسين",
+            "url": "https://www.sis.gov.eg/Story/181785/Al-Hussein-Mosque?lang=en-us"
+          },
+          {
+            "title": "Cairo Governorate: Khan el-Khalili (Al-Hussein Mosque section)",
+            "titleAr": "محافظة القاهرة: خان الخليلي (قسم مسجد الحسين)",
+            "url": "https://www.cairo.gov.eg/ar/tourism/tourism-destinations/cultural/khan-al-khalili/"
+          }
+        ]
       },
       {
         "id": "famous.sultan_hassan",
         "text": "مسجد السلطان حسن",
         "english": "Sultan Hassan Mosque",
         "standard": "مسجد السلطان حسن",
-        "noteAr": "مسجد السلطان حسن، من أعظم العمارة المملوكية في القاهرة، قبالة مسجد الرفاعي",
-        "note": "The Sultan Hassan Mosque is a masterpiece of Mamluk Cairo, facing the Rifa'i Mosque",
-        "example": "السلطان حسن تحت القلعة على طول"
+        "noteAr": "مسجد السلطان حسن، من أضخم مساجد مصر وأعلاها بنيانًا، اتبنى سنة 1356، وقباله جامع الرفاعي",
+        "note": "The Sultan Hassan Mosque is one of Egypt's most massive and tallest mosques, built in 1356, facing the Rifa'i Mosque",
+        "example": "السلطان حسن تحت القلعة على طول",
+        "noteSources": [
+          {
+            "title": "Egyptian Monuments (Ministry of Tourism and Antiquities): the mosque and madrasa of Sultan Hassan",
+            "titleAr": "اكتشف الآثار المصرية: مسجد ومدرسة السلطان حسن",
+            "url": "https://egymonuments.gov.eg/ar/monuments/mosque-and-madrasa-of-sultan-hassan"
+          },
+          {
+            "title": "Youm7: the Rifa'i and Sultan Hassan mosques on Salah al-Din square",
+            "titleAr": "اليوم السابع: مسجدا الرفاعي والسلطان حسن بميدان القلعة",
+            "url": "https://www.youm7.com/story/2023/5/27/%D9%85%D8%B3%D8%AC%D8%AF%D8%A7-%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%89-%D9%88%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D8%AD%D8%B3%D9%86-%D9%85%D9%86%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D8%A8%D9%85%D9%8A%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9/6192401"
+          }
+        ]
       },
       {
         "id": "famous.amr_mosque",
@@ -1043,7 +1091,19 @@
         "standard": "مسجد عمرو بن العاص",
         "noteAr": "مسجد عمرو بن العاص في مصر القديمة، أول مسجد اتبنى في مصر وأفريقيا",
         "note": "The Amr ibn al-As Mosque in Old Cairo was the first mosque built in Egypt and Africa",
-        "example": "مسجد عمرو بن العاص في الفسطاط"
+        "example": "مسجد عمرو بن العاص في الفسطاط",
+        "noteSources": [
+          {
+            "title": "Egyptian Monuments (Ministry of Tourism and Antiquities): the mosque of Amr ibn al-As",
+            "titleAr": "اكتشف الآثار المصرية: جامع عمرو بن العاص",
+            "url": "https://egymonuments.gov.eg/ar/monuments/the-mosque-of-amr-ibn-al-as"
+          },
+          {
+            "title": "Ministry of Awqaf: the mosque of Amr ibn al-As",
+            "titleAr": "وزارة الأوقاف: مسجد سيدنا عمرو بن العاص",
+            "url": "https://awkafonline.gov.eg/about/mosques/48/%D9%85%D8%B3%D8%AC%D8%AF-%D8%B3%D9%8A%D8%AF%D9%86%D8%A7-%D8%B9%D9%85%D8%B1%D9%88-%D8%A8%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5"
+          }
+        ]
       }
     ],
     "alx": [
