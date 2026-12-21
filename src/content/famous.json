@@ -921,36 +921,84 @@
         "text": "خان الخليلي",
         "english": "Khan el-Khalili",
         "standard": "خان الخليلي",
-        "noteAr": "أشهر سوق أثري في القاهرة القديمة، جنبه قهوة الفيشاوي",
-        "note": "Khan el-Khalili is Cairo's most famous historic bazaar, home to the legendary El Fishawy coffeehouse",
-        "example": "لازم تعدي على خان الخليلي وانت في القاهرة"
+        "noteAr": "خان الخليلي، سوق في حي الحسين عمره أكتر من 600 سنة، ومنسوب للأمير جهاركس الخليلي اللي بنى الخان سنة 1382",
+        "note": "Khan el-Khalili is a bazaar in the Hussein district, over 600 years old, named after Prince Jarkas al-Khalili, who built the khan in 1382",
+        "example": "لازم تعدي على خان الخليلي وانت في القاهرة",
+        "noteSources": [
+          {
+            "title": "Cairo Governorate: Khan el-Khalili",
+            "titleAr": "محافظة القاهرة: خان الخليلي",
+            "url": "https://www.cairo.gov.eg/ar/tourism/tourism-destinations/cultural/khan-al-khalili/"
+          },
+          {
+            "title": "Street Story (Egyptian government): the story of Khan el-Khalili street",
+            "titleAr": "حكاية شارع: خان الخليلي",
+            "url": "https://streetstory.gov.eg/%d8%a7%d8%b3%d9%85%d8%a7%d8%a1-%d8%a7%d9%84%d8%b4%d9%88%d8%a7%d8%b1%d8%b9/%d8%ae%d8%a7%d9%86-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d9%84%d9%8a/"
+          }
+        ]
       },
       {
         "id": "famous.cairo_tower",
         "text": "برج القاهرة",
         "english": "Cairo Tower",
         "standard": "برج القاهرة",
-        "noteAr": "أطول بناء في مصر زمان، على جزيرة الزمالك، من فوقه بتشوف القاهرة كلها",
-        "note": "Cairo Tower on Zamalek island was for decades Egypt's tallest structure, with a view over the whole city",
-        "example": "من برج القاهرة بتشوف النيل والأهرامات يوم الصفا"
+        "noteAr": "برج القاهرة على جزيرة الزمالك، ارتفاعه 187 متر، وأطول من الهرم الأكبر بحوالي 43 متر",
+        "note": "Cairo Tower stands on Zamalek island; at 187 metres it is about 43 metres taller than the Great Pyramid",
+        "example": "طلعنا برج القاهرة وشربنا شاي فوق",
+        "noteSources": [
+          {
+            "title": "Cairo Governorate: Cairo Tower",
+            "titleAr": "محافظة القاهرة: برج القاهرة",
+            "url": "https://www.cairo.gov.eg/ar/culture/cairo-history/modern-landmarks/cairo-tower/"
+          },
+          {
+            "title": "National Media Authority: 1961, the opening of Cairo Tower",
+            "titleAr": "الهيئة الوطنية للإعلام: 1961 افتتاح برج القاهرة",
+            "url": "https://www.maspero.eg/same-day/2024/04/11/769737/1961-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.al_azhar",
         "text": "الأزهر الشريف",
         "english": "Al-Azhar",
         "standard": "الأزهر الشريف",
-        "noteAr": "الأزهر الشريف، أقدم جامعة إسلامية في العالم، في قلب القاهرة التاريخية",
-        "note": "Al-Azhar in historic Cairo is the oldest Islamic university in the world",
-        "example": "الأزهر مناره على كل مصر"
+        "noteAr": "الأزهر الشريف في قلب القاهرة القديمة، اتبنى سنة 970 وافتتح للصلاة سنة 972، وأقدم جامعة إسلامية في العالم",
+        "note": "Al-Azhar in the heart of old Cairo was built in 970 and opened for prayer in 972; it is the oldest Islamic university in the world",
+        "example": "الأزهر مناره على كل مصر",
+        "noteSources": [
+          {
+            "title": "Al-Azhar: the history of the Al-Azhar Mosque",
+            "titleAr": "الأزهر الشريف: تاريخ الجامع الأزهر",
+            "url": "https://azhar.eg/alazhar/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%A7%D8%B2%D9%87%D8%B1"
+          },
+          {
+            "title": "Sky News Arabia: Al-Azhar, the oldest Islamic university the world has known",
+            "titleAr": "سكاي نيوز عربية: الأزهر.. أقدم جامعة إسلامية عرفها العالم",
+            "url": "https://www.skynewsarabia.com/program/ramadantoday/1433445-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D8%A3%D9%82%D8%AF%D9%85-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D8%B9%D8%B1%D9%81%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85"
+          }
+        ]
       },
       {
         "id": "famous.muizz_street",
         "text": "شارع المعز",
         "english": "Al-Muizz street",
         "standard": "شارع المعز لدين الله",
-        "noteAr": "شارع المعز لدين الله، أكبر متحف مفتوح للعمارة الإسلامية في العالم",
-        "note": "Al-Muizz street is the largest open-air museum of Islamic architecture in the world",
-        "example": "الليل في المعز غير"
+        "noteAr": "شارع المعز لدين الله، أكبر متحف مفتوح للآثار الإسلامية في العالم، وبيمتد من باب الفتوح لباب زويلة",
+        "note": "Al-Muizz street is the largest open-air museum of Islamic antiquities in the world, running from Bab el-Futuh to Bab Zuweila",
+        "example": "الليل في المعز غير",
+        "noteSources": [
+          {
+            "title": "Egyptian Monuments (Ministry of Tourism and Antiquities): Al-Muizz street",
+            "titleAr": "اكتشف الآثار المصرية: شارع المعز",
+            "url": "https://egymonuments.gov.eg/ar/archaeological-sites/al-muizz-street"
+          },
+          {
+            "title": "Cairo Governorate: Al-Muizz street",
+            "titleAr": "محافظة القاهرة: شارع المعز",
+            "url": "https://cairo.gov.eg/ar/tourism/tourism-destinations/cultural/al-muizz-street/"
+          }
+        ]
       },
       {
         "id": "famous.cairo_citadel",
