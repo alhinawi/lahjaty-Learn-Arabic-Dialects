@@ -3160,9 +3160,21 @@
         "text": "دمياط الجديدة",
         "english": "New Damietta",
         "standard": "دمياط الجديدة",
-        "noteAr": "دمياط الجديدة مدينة ساحلية حديثة على البحر المتوسط قريب من راس البر",
-        "note": "New Damietta is a modern coastal city on the Mediterranean near Ras El-Bar",
-        "example": "دمياط الجديدة بحرها قريب ونضيف"
+        "noteAr": "دمياط الجديدة مدينة على ساحل البحر المتوسط، اتعملت بقرار جمهوري سنة 1980، وعلى حوالي 4.5 كم من ميناء دمياط",
+        "note": "New Damietta is a city on the Mediterranean coast, created by decree in 1980 and about 4.5 km from Damietta port",
+        "example": "دمياط الجديدة قريبة من ميناء دمياط",
+        "noteSources": [
+          {
+            "title": "New Urban Communities Authority: New Damietta",
+            "titleAr": "هيئة المجتمعات العمرانية الجديدة: دمياط الجديدة",
+            "url": "https://lands.nuca.gov.eg/ar/ViewCity.aspx?ID=006"
+          },
+          {
+            "title": "Sout Al-Balad: New Damietta, an integrated industrial and commercial city",
+            "titleAr": "صدى البلد: دمياط الجديدة.. مدينة صناعية وتجارية متكاملة",
+            "url": "https://www.elbalad.news/4130262"
+          }
+        ]
       },
       {
         "id": "famous.faraskur",
@@ -3212,8 +3224,20 @@
         "english": "El-Zarqa (Damietta)",
         "standard": "الزرقا",
         "noteAr": "الزرقا مدينة في جنوب دمياط",
-        "note": "El-Zarqa is a town in southern Damietta",
-        "example": "الزرقا بلد النسيج في دمياط"
+        "note": "El-Zarqa is a city in southern Damietta",
+        "example": "روحنا الزرقا وزرنا أهلنا",
+        "noteSources": [
+          {
+            "title": "State Information Service: Damietta Governorate",
+            "titleAr": "الهيئة العامة للاستعلامات: محافظة دمياط",
+            "url": "https://www.sis.gov.eg/Story/233694/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7?lang=ar"
+          },
+          {
+            "title": "Sout Al-Balad: El-Zarqa, a historic city",
+            "titleAr": "صدى البلد: الزرقا.. مدينة تاريخية على أرض مصرية",
+            "url": "https://www.elbalad.news/4019412"
+          }
+        ]
       },
       {
         "id": "famous.mit_abu_ghaleb",
@@ -3541,9 +3565,21 @@
         "text": "بيلا",
         "english": "Bila",
         "standard": "بيلا",
-        "noteAr": "بيلا، مدينة ومركز بمحافظة كفر الشيخ",
-        "note": "Bila is a city and district in Kafr El-Sheikh Governorate",
-        "example": "بيلا من مراكز كفر الشيخ"
+        "noteAr": "بيلا مدينة ومركز في كفر الشيخ، اسمها كان «بيلاق» أيام الفراعنة وبقى «بيلا»",
+        "note": "Bila is a city and district in Kafr El-Sheikh; its name was \"Bilaq\" in Pharaonic times and became Bila",
+        "example": "بيلا مشهورة بالفسيخ",
+        "noteSources": [
+          {
+            "title": "Sout Al-Balad: why Bila in Kafr El-Sheikh is called Bila",
+            "titleAr": "صدى البلد: سبب تسمية مدينة بيلا في كفر الشيخ",
+            "url": "https://www.elbalad.news/3977195"
+          },
+          {
+            "title": "Youm7: the head of Bila city and district in Kafr El-Sheikh",
+            "titleAr": "اليوم السابع: رئيس مركز ومدينة بيلا بكفر الشيخ",
+            "url": "https://www.youm7.com/story/2026/7/6/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%8A%D9%83%D8%B1%D9%85-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%B1%D9%83%D8%B2-%D9%88%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A8%D9%8A%D9%84%D8%A7-%D9%84%D8%A8%D9%84%D9%88%D8%BA%D9%87%D8%A7-%D8%A7%D9%84%D8%B3%D9%86/7473170"
+          }
+        ]
       },
       {
         "id": "famous.qallin",
