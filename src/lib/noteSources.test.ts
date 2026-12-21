@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the three hundred and twenty scoped context notes at two sources each', () => {
+  it('keeps the three hundred and twenty-four scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], 
@@ -28,6 +28,7 @@ describe('note source metadata', () => {
       ['ghr', 'famous.tanta'], ['ghr', 'famous.basyoun'], ['ghr', 'famous.qutur'], ['ghr', 'famous.el_santa'],
       ['bhr', 'famous.wadi_natrun'], ['bhr', 'famous.rosetta_stone'], ['bhr', 'famous.lake_mariout'],
       ['bhr', 'famous.lake_edku'], ['bhr', 'famous.damanhur'], ['bhr', 'famous.rosetta_city'], ['bhr', 'famous.kafr_el_dawwar'],
+      ['bhr', 'famous.nubaria'], ['bhr', 'famous.itay_el_barud'], ['bhr', 'famous.abu_homs'], ['bhr', 'famous.dilingat'],
       ['dmt', 'famous.el_warsha'], ['dmt', 'famous.el_mobilia'], ['dmt', 'famous.ras_el_bar'], ['dmt', 'famous.el_meshabbek'],
       ['dmt', 'famous.gibna_domyati'], ['dmt', 'famous.damietta_port'], ['dmt', 'famous.ezbet_el_borg'], ['dmt', 'famous.masjid_al_bahr'],
       ['dmt', 'famous.damietta_furniture_city'], ['dmt', 'famous.kafr_el_bateekh'], ['dmt', 'famous.faraskur'], ['dmt', 'famous.kafr_saad'],

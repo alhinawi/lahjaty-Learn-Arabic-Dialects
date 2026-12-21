@@ -2699,36 +2699,84 @@
         "text": "النوبارية",
         "english": "Nubaria",
         "standard": "النوبارية",
-        "noteAr": "النوبارية، مدينة جديدة في صحراء البحيرة الغربية، بلد استصلاح الأرض",
-        "note": "Nubaria is a new city in Beheira's western desert, a land-reclamation town",
-        "example": "أرض النوبارية كانت صحرا وبقت مزارع"
+        "noteAr": "النوبارية، مدينة في البحيرة على أطراف الصحرا الغربية، قامت مع مشروع ري غرب النوبارية",
+        "note": "Nubaria is a town in Beheira at the edge of the Western Desert, which grew with the West Nubaria irrigation project",
+        "example": "أرض النوبارية كانت صحرا وبقت مزارع",
+        "noteSources": [
+          {
+            "title": "Sout Al-Balad: Nubaria, a town named after a modern Egyptian prime minister",
+            "titleAr": "صدى البلد: لكل اسم حكاية.. النوبارية مدينة على اسم رئيس وزراء مصر الحديثة",
+            "url": "https://www.elbalad.news/4043702"
+          },
+          {
+            "title": "Egyptian Cabinet: the prime minister tours agricultural projects in Beheira",
+            "titleAr": "رئاسة مجلس الوزراء: رئيس الوزراء يتفقد مشروعات للإنتاج الزراعي بمحافظة البحيرة",
+            "url": "https://www.cabinet.gov.eg/News/Details/74831"
+          }
+        ]
       },
       {
         "id": "famous.itay_el_barud",
         "text": "إيتاي البارود",
         "english": "Itay El Barud",
         "standard": "إيتاي البارود",
-        "noteAr": "إيتاي البارود، مدينة قديمة على فرع رشيد، عرفت أيام زمان بسوق القطن",
-        "note": "Itay El Barud is an old town on the Rosetta branch, once known for its cotton market",
-        "example": "إيتاي البارود على طريق القاهرة إسكندرية الزراعي"
+        "noteAr": "إيتاي البارود، مركز تجاري في البحيرة، وفيه محلج قطن",
+        "note": "Itay El Barud is a commercial center in Beheira with a cotton gin",
+        "example": "القطن بيروح محلج إيتاي البارود",
+        "noteSources": [
+          {
+            "title": "Beheira Governorate: Itay El Barud district",
+            "titleAr": "محافظة البحيرة: إيتاي البارود",
+            "url": "https://behira.gov.eg/Public/CenterDetails.aspx?id=9"
+          },
+          {
+            "title": "Al-Gomhuria: cotton delivered to the Itay El Barud gin",
+            "titleAr": "الجمهورية: توريد 33 ألف كيس قطن لمحلج إيتاي البارود",
+            "url": "https://www.gomhuriaonline.com/5070714"
+          }
+        ]
       },
       {
         "id": "famous.abu_homs",
         "text": "أبو حمص",
         "english": "Abu Homs",
         "standard": "أبو حمص",
-        "noteAr": "أبو حمص، مدينة في وسط البحيرة، على ترعة النوبارية القديمة",
-        "note": "Abu Homs is a town in central Beheira on the old Nubaria canal",
-        "example": "أبو حمص بين دمنهور وكفر الدوار"
+        "noteAr": "أبو حمص، مركز في البحيرة، فيه وقرى مركزه 47 تل أثري، منهم تل كوم تقالة",
+        "note": "Abu Homs is a district in Beheira whose town and villages hold 47 archaeological tells, among them Tell Kom Tqala",
+        "example": "في أبو حمص تلال أثرية كتير",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: the names of Beheira's towns and their antiquities",
+            "titleAr": "بوابة الأهرام: أسماء مدن البحيرة وأهم آثارها",
+            "url": "https://gate.ahram.org.eg/News/5285773.aspx"
+          },
+          {
+            "title": "Beheira Governorate: Tell Kom Tqala archaeological site",
+            "titleAr": "محافظة البحيرة: تل كوم تقالة الأثري",
+            "url": "https://behira.gov.eg/Public/AttractionDetails.aspx?id=23"
+          }
+        ]
       },
       {
         "id": "famous.dilingat",
         "text": "الدلنجات",
         "english": "El-Dilingat",
         "standard": "الدلنجات",
-        "noteAr": "الدلنجات، مدينة في شرق البحيرة على ترعة الرياح البحيري",
-        "note": "El-Dilingat is a town in eastern Beheira on the Rayah El-Beheiry canal",
-        "example": "الدلنجات بلد السمك على الرياح"
+        "noteAr": "الدلنجات، مركز زراعي في البحيرة، اسمها من عرب نزلوا من «دلنجة»، وعدّى عليها عمرو بن العاص في الفتح سنة 20 هـ",
+        "note": "El-Dilingat is a farming district in Beheira; its name comes from Arab settlers from Dilinja, and Amr ibn al-Aas passed through it in the conquest, in 20 AH",
+        "example": "الدلنجات بلد زراعية وفيها تلال أثرية",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: the names of Beheira's towns and their antiquities",
+            "titleAr": "بوابة الأهرام: أسماء مدن البحيرة وأهم آثارها",
+            "url": "https://gate.ahram.org.eg/News/5285773.aspx"
+          },
+          {
+            "title": "Beheira Governorate: El-Dilingat district",
+            "titleAr": "محافظة البحيرة: الدلنجات",
+            "url": "https://behira.gov.eg/Public/CenterDetails.aspx?id=7"
+          }
+        ]
       }
     ],
     "dmt": [
