@@ -3495,7 +3495,19 @@
         "standard": "مطوبس",
         "noteAr": "مطوبس مدينة في شمال غرب كفر الشيخ على فرع رشيد",
         "note": "Mutubas is a town in north-western Kafr El-Sheikh, on the Rosetta branch of the Nile",
-        "example": "مطوبس ع البحر، سمكها مشهور"
+        "example": "مطوبس ع البحر، سمكها مشهور",
+        "noteSources": [
+          {
+            "title": "Al-Masry Al-Youm: 13 facts about Mutubas in Kafr El-Sheikh",
+            "titleAr": "المصري اليوم: أبرز 13 معلومة عن مطوبس بكفر الشيخ",
+            "url": "https://lite.almasryalyoum.com/main/304779/"
+          },
+          {
+            "title": "Al-Ahram Gate: the Nile's Rosetta branch at Mutubas, Fuwwah and Desouk",
+            "titleAr": "بوابة الأهرام: نهر النيل فرع رشيد بمراكز مطوبس وفوه ودسوق",
+            "url": "https://gate.ahram.org.eg/News/1395677.aspx"
+          }
+        ]
       },
       {
         "id": "famous.tell_el_farain",
@@ -3588,7 +3600,19 @@
         "standard": "قلين",
         "noteAr": "قلين، مدينة ومركز بمحافظة كفر الشيخ",
         "note": "Qallin is a city and district in Kafr El-Sheikh Governorate",
-        "example": "قلين من مراكز كفر الشيخ"
+        "example": "قلين من مراكز كفر الشيخ",
+        "noteSources": [
+          {
+            "title": "Kafr El-Sheikh Governorate: the updated strategic plan for Qallin city",
+            "titleAr": "محافظة كفر الشيخ: المخطط الاستراتيجي المحدث لمدينة قلين",
+            "url": "https://kfs.gov.eg/posts/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D9%83%D9%81%D8%B1%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A5%D8%B3%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AE%D8%B7%D8%B7-%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%89-%D8%A7%D9%84%D9%85%D8%AD%D8%AF%D8%AB-%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%82%D9%84%D9%8A%D9%86-%D8%AA%D9%84%D8%A8%D9%8A%D8%A9-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%8A%D8%A9"
+          },
+          {
+            "title": "Al-Ahram Gate: the governor inspects the local unit of Qallin district and city",
+            "titleAr": "بوابة الأهرام: محافظ كفر الشيخ يتفقد الوحدة المحلية لمركز ومدينة قلين",
+            "url": "https://gate.ahram.org.eg/News/4909779.aspx"
+          }
+        ]
       },
       {
         "id": "famous.el_riyad_kfs",
@@ -3597,7 +3621,19 @@
         "standard": "الرياض",
         "noteAr": "الرياض، مدينة ومركز بمحافظة كفر الشيخ",
         "note": "El-Riyad is a city and district in Kafr El-Sheikh Governorate",
-        "example": "الرياض من مراكز كفر الشيخ"
+        "example": "الرياض من مراكز كفر الشيخ",
+        "noteSources": [
+          {
+            "title": "Youm7: Wael Farag appointed head of El-Riyad district and city in Kafr El-Sheikh",
+            "titleAr": "اليوم السابع: وائل فرج رئيساً لمركز ومدينة الرياض بكفر الشيخ",
+            "url": "https://www.youm7.com/story/2025/10/29/%D9%88%D8%A7%D8%A6%D9%84-%D9%81%D8%B1%D8%AC-%D8%B1%D8%A6%D9%8A%D8%B3%D8%A7%D9%8B-%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D9%88%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A8%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE/7176767"
+          },
+          {
+            "title": "Al-Masry Al-Youm: the governor inspects the technology centre and local unit in El-Riyad",
+            "titleAr": "المصري اليوم: محافظ كفرالشيخ يتفقد المركز التكنولوجي والوحدة المحلية بمدينة الرياض",
+            "url": "https://www.almasryalyoum.com/news/details/3250232"
+          }
+        ]
       }
     ],
     "sai": [
