@@ -5623,7 +5623,19 @@
         "standard": "أريحا",
         "noteAr": "شمال غرب مدينة أريحا يقع موقع أريحا القديمة/تل السلطان الأثري، المدرج على قائمة التراث العالمي.",
         "note": "The UNESCO-listed archaeological site of Ancient Jericho/Tell es-Sultan lies northwest of present-day Jericho.",
-        "example": "موز أريحا أحلى موز"
+        "example": "موز أريحا أحلى موز",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage Centre: Ancient Jericho/Tell es-Sultan",
+            "titleAr": "اليونسكو: أريحا القديمة / تل السلطان",
+            "url": "https://whc.unesco.org/en/list/1687/"
+          },
+          {
+            "title": "Travel Palestine (Palestinian Ministry of Tourism): Ancient Jericho/Tell es-Sultan",
+            "titleAr": "سفر فلسطين (وزارة السياحة والآثار): أريحا القديمة / تل السلطان",
+            "url": "https://www.travelpalestine.ps/ar/Article/381/%D8%A3%D8%B1%D9%8A%D8%AD%D8%A7-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9--%D8%AA%D9%84-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86"
+          }
+        ]
       },
       {
         "id": "famous.gaza",
@@ -5639,9 +5651,21 @@
         "text": "سبسطية",
         "english": "Sebastia",
         "standard": "سبسطية",
-        "noteAr": "سبسطية، بلدة أثرية قرب نابلس، بأعمدتها الرومانية وآثارها القديمة",
-        "note": "Sebastia is an archaeological village near Nablus with Roman columns and ancient ruins",
-        "example": "أعمدة سبسطية من زمن الرومان"
+        "noteAr": "سبسطية، بلدة أثرية قرب نابلس، فيها شارع الأعمدة وآثار قديمة",
+        "note": "Sebastia is an archaeological village near Nablus, with a colonnaded street and ancient ruins",
+        "example": "شارع الأعمدة في سبسطية",
+        "noteSources": [
+          {
+            "title": "Wafa: Sebastia, a history that needs promoting",
+            "titleAr": "وفا: سبسطية.. تاريخ بحاجة لترويج",
+            "url": "https://www.wafa.ps/news/2022/5/20/%D8%B3%D8%A8%D8%B3%D8%B7%D9%8A%D8%A9-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A8%D8%AD%D8%A7%D8%AC%D8%A9-%D9%84%D8%AA%D8%B1%D9%88%D9%8A%D8%AC-48277"
+          },
+          {
+            "title": "ICOMOS Palestine: Sebastia city",
+            "titleAr": "إيكوموس فلسطين: مدينة سبسطية",
+            "url": "https://palestine.icomos.org/ar/sebastia_city/"
+          }
+        ]
       },
       {
         "id": "famous.jenin",
@@ -5650,7 +5674,19 @@
         "standard": "جنين",
         "noteAr": "جنين، مدينة الشمال وسهول مرج ابن عامر، مشهورة بزيتونها",
         "note": "Jenin is the northern city by the Marj Ibn Amer plains, known for its olives",
-        "example": "زيتون جنين من أجود الزيتون"
+        "example": "زيتون جنين من أجود الزيتون",
+        "noteSources": [
+          {
+            "title": "Travel Palestine (Palestinian Ministry of Tourism): Jenin",
+            "titleAr": "سفر فلسطين (وزارة السياحة والآثار): جنين",
+            "url": "https://www.travelpalestine.ps/ar/Category/10/%D8%AC%D9%86%D9%8A%D9%86"
+          },
+          {
+            "title": "Wafa Info: Jenin",
+            "titleAr": "وفا: جنين",
+            "url": "https://info.wafa.ps/Pages/Details/33102"
+          }
+        ]
       },
       {
         "id": "famous.bethlehem",
