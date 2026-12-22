@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the three hundred and thirty-nine scoped context notes at two sources each', () => {
+  it('keeps the three hundred and forty-two scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -57,7 +57,8 @@ describe('note source metadata', () => {
       ['leb', 'famous.byblos'], ['leb', 'famous.jeita'], ['leb', 'famous.saida'],
       ['leb', 'famous.tripoli_lb'], ['leb', 'famous.jounieh'], ['leb', 'famous.tyre'],
       ['psu', 'famous.kunafa_nabulsiyye'], ['psu', 'famous.musakhan'],
-      ['psr', 'famous.maqluba'], ['psr', 'famous.khubz_taboon'], ['psr', 'famous.al_khalil'], ['psr', 'famous.bethlehem'],
+      ['psr', 'famous.maqluba'], ['psr', 'famous.khubz_taboon'], ['psr', 'famous.al_khalil'], ['psr', 'famous.jericho'],
+      ['psr', 'famous.sebastia'], ['psr', 'famous.jenin'], ['psr', 'famous.bethlehem'],
       ['jor', 'famous.mansaf'], ['jor', 'famous.shai_maramiyeh'], ['jor', 'famous.petra'],
       ['jor', 'famous.jerash'], ['jor', 'famous.wadi_rum'], ['jor', 'famous.ajloun_castle'],
       ['jor', 'famous.dead_sea_jo'], ['jor', 'famous.amman_citadel'], ['jor', 'famous.umm_qais'],
