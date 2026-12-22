@@ -5390,7 +5390,19 @@
         "standard": "عكا",
         "noteAr": "عكا، مدينة الأسوار على البحر، سورها وقف قدام نابليون",
         "note": "Acre, the walled city on the sea, whose walls withstood Napoleon",
-        "example": "سور عكا شامخ على البحر"
+        "example": "سور عكا شامخ على البحر",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage Centre: Old City of Acre",
+            "titleAr": "اليونسكو: مدينة عكا القديمة",
+            "url": "https://whc.unesco.org/en/list/1042/"
+          },
+          {
+            "title": "Al Jazeera: how Palestine defeated Napoleon at the walls of Acre",
+            "titleAr": "الجزيرة نت: كيف هزمت فلسطين نابليون عند أسوار عكّا؟",
+            "url": "https://www.aljazeera.net/history/2021/10/3/%d9%83%d9%8a%d9%81-%d9%87%d8%b2%d9%85%d8%aa-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86-%d9%86%d8%a7%d8%a8%d9%84%d9%8a%d9%88%d9%86-%d8%b9%d9%86%d8%af-%d8%a3%d8%b3%d9%88%d8%a7%d8%b1"
+          }
+        ]
       },
       {
         "id": "famous.haifa",
@@ -5399,16 +5411,40 @@
         "standard": "حيفا",
         "noteAr": "حيفا، مدينة الجبل والبحر، وفيها حدائق الكرمل المعلقة",
         "note": "Haifa is the city of mountain and sea, with the hanging Carmel gardens",
-        "example": "حيفا جبلها نازل على البحر"
+        "example": "حيفا جبلها نازل على البحر",
+        "noteSources": [
+          {
+            "title": "Wafa Info: historic Palestinian cities",
+            "titleAr": "وفا: مدن فلسطين التاريخية",
+            "url": "https://info.wafa.ps/pages/details/33095"
+          },
+          {
+            "title": "Bahá'í World Centre: the Bahá'í gardens in Haifa",
+            "titleAr": "المركز البهائي العالمي: حدائق البهائيين في حيفا",
+            "url": "https://ganbahai.org.il/ar/visit-us-haifa/"
+          }
+        ]
       },
       {
         "id": "famous.jaffa_city",
         "text": "يافا",
         "english": "Jaffa",
         "standard": "يافا",
-        "noteAr": "يافا، بلد البرتقال، وميناؤها من أقدم موانئ البحر المتوسط",
-        "note": "Jaffa is the city of oranges, and its harbor among the Mediterranean's oldest",
-        "example": "يافا القديمة على تل مطل على البحر"
+        "noteAr": "يافا، بلد البرتقال، ومن أقدم مدن الساحل الفلسطيني وموانيه.",
+        "note": "Jaffa is the city of oranges, and one of the oldest cities and ports on the Palestinian coast.",
+        "example": "يافا القديمة على تل مطل على البحر",
+        "noteSources": [
+          {
+            "title": "Wafa Info: historic Palestinian cities",
+            "titleAr": "وفا: مدن فلسطين التاريخية",
+            "url": "https://info.wafa.ps/pages/details/33095"
+          },
+          {
+            "title": "Al Jazeera Encyclopedia: Jaffa",
+            "titleAr": "موسوعة الجزيرة نت: يافا",
+            "url": "https://www.aljazeera.net/encyclopedia/2014/11/20/%d9%8a%d8%a7%d9%81%d8%a7"
+          }
+        ]
       },
       {
         "id": "famous.nazareth",
@@ -5424,9 +5460,21 @@
         "text": "رام الله",
         "english": "Ramallah",
         "standard": "رام الله",
-        "noteAr": "رام الله، مدينة في وسط الضفة، مركزها دوار المنارة",
-        "note": "Ramallah in the central West Bank, its center is al-Manara Square",
-        "example": "دوار المنارة وسط رام الله"
+        "noteAr": "رام الله، ومركزها ميدان المنارة.",
+        "note": "Ramallah, whose center is al-Manara Square.",
+        "example": "دوار المنارة وسط رام الله",
+        "noteSources": [
+          {
+            "title": "Ramallah Municipality: the history of the municipality",
+            "titleAr": "بلدية رام الله: تاريخ البلدية",
+            "url": "https://www.ramallah.ps/ar/Article/3217/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D8%A9"
+          },
+          {
+            "title": "Al-Haya Al-Jadida: why is al-Manara called that?",
+            "titleAr": "الحياة الجديدة: لماذا سميت المنارة بهذا الاسم؟",
+            "url": "https://www.alhaya.ps/ar/Article/34153"
+          }
+        ]
       },
       {
         "id": "famous.tiberias",
