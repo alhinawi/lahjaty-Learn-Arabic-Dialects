@@ -5564,7 +5564,19 @@
         "standard": "الكوفية الفلسطينية",
         "noteAr": "الكوفية من رموز الهوية الفلسطينية؛ ومن منتجيها مصنع الحرباوي في الخليل، الذي تأسس عام 1961.",
         "note": "The keffiyeh is a symbol of Palestinian identity; Hebron's Hirbawi factory began producing it in 1961.",
-        "example": "جدي ما بينزل من البيت من غير الكوفية"
+        "example": "جدي ما بينزل من البيت من غير الكوفية",
+        "noteSources": [
+          {
+            "title": "BBC Arabic: social media helps revive the last keffiyeh factory in Palestine",
+            "titleAr": "بي بي سي عربي: وسائل التواصل الاجتماعي تساهم في إحياء آخر مصنع للكوفية في فلسطين",
+            "url": "https://www.bbc.com/arabic/business/2011/08/110809_keffiyeh_factory"
+          },
+          {
+            "title": "Al Jazeera Mubasher: the keffiyeh factory in Hebron",
+            "titleAr": "الجزيرة مباشر: مصنع الكوفية الفلسطينية في الخليل",
+            "url": "https://www.aljazeeramubasher.net/news/2023/8/6/%d8%b1%d9%85%d8%b2-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d9%81%d8%a7%d8%b6%d8%a9-%d9%85%d8%b5%d9%86%d8%b9-%d9%84%d9%84%d9%83%d9%88%d9%81%d9%8a%d8%a9"
+          }
+        ]
       },
       {
         "id": "famous.khubz_taboon",
@@ -5644,7 +5656,19 @@
         "standard": "غزة",
         "noteAr": "غزة مدينة فلسطينية على ساحل البحر المتوسط.",
         "note": "Gaza is a Palestinian city on the Mediterranean coast.",
-        "example": "غزة هاشم، مدينة عريقة على البحر"
+        "example": "غزة هاشم، مدينة عريقة على البحر",
+        "noteSources": [
+          {
+            "title": "Travel Palestine (Palestinian Ministry of Tourism): Gaza",
+            "titleAr": "سفر فلسطين (وزارة السياحة والآثار): غزة",
+            "url": "https://www.travelpalestine.ps/ar/Category/34/%D8%BA%D8%B2%D8%A9"
+          },
+          {
+            "title": "Al Jazeera Encyclopedia: Gaza",
+            "titleAr": "موسوعة الجزيرة نت: غزة",
+            "url": "https://www.aljazeera.net/encyclopedia/2025/6/18/2174"
+          }
+        ]
       },
       {
         "id": "famous.sebastia",
@@ -5716,7 +5740,19 @@
         "standard": "نابلس",
         "noteAr": "نابلس، جبل النار، مدينة الكنافة والصابون النابلسي",
         "note": "Nablus, the Mountain of Fire, is the city of knafeh and Nabulsi soap",
-        "example": "كنافة نابلس ما إلها مثيل"
+        "example": "كنافة نابلس ما إلها مثيل",
+        "noteSources": [
+          {
+            "title": "Nablus Municipality: the political conditions of the city",
+            "titleAr": "بلدية نابلس: الأوضاع السياسية للمدينة",
+            "url": "https://nablus.org/index.php/ar/2016-09-27-11-41-57/15-nabluscity-ar/400-2158714002"
+          },
+          {
+            "title": "Travel Palestine (Palestinian Ministry of Tourism): Nablus",
+            "titleAr": "سفر فلسطين (وزارة السياحة والآثار): نابلس",
+            "url": "https://www.travelpalestine.ps/ar/Category/13/%D9%86%D8%A7%D8%A8%D9%84%D8%B3"
+          }
+        ]
       }
     ],
     "jor": [
