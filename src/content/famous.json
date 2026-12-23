@@ -5340,9 +5340,21 @@
         "text": "برتقال يافا",
         "english": "Jaffa oranges",
         "standard": "برتقال يافا",
-        "noteAr": "أشهر محصول فلسطيني قبل 1948 وصار رمز للمدينة",
-        "note": "Jaffa oranges were Palestine's most famous export and remain a symbol of the city and of Palestinian heritage",
-        "example": "برتقال يافا انشهر بكل الدنيا"
+        "noteAr": "برتقال يافا، اللي شهر يافا في كل الأقطار العربية قبل 1948، وصار علامة من علامات فلسطين",
+        "note": "Jaffa oranges made Jaffa's name across the Arab world before 1948, and became one of the marks of Palestine",
+        "example": "برتقال يافا انشهر بكل الأقطار العربية",
+        "noteSources": [
+          {
+            "title": "Al Jazeera: the Jaffa oranges documentary",
+            "titleAr": "الجزيرة: وثائقي برتقال يافا",
+            "url": "https://www.aljazeera.net/arts/2023/4/19/%d8%a8%d8%b1%d8%aa%d9%82%d8%a7%d9%84-%d9%8a%d8%a7%d9%81%d8%a7-%d8%b0%d9%83%d8%b1%d9%8a%d8%a7%d8%aa-%d9%85%d9%84%d9%88%d9%86%d8%a9-%d8%aa%d8%b9%d9%8a%d8%af-%d8%a5%d9%84%d9%89"
+          },
+          {
+            "title": "Al-Rai: Jaffa oranges, a symbol of Palestine exported to the whole world",
+            "titleAr": "الرأي: برتقال يافا، رمز فلسطين الذي كان يُصدَّر إلى كل العالم",
+            "url": "https://alrai.com/article/10819990/%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%88%D9%81%D9%86%D9%88%D9%86/%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%D9%8A%D8%A7%D9%81%D8%A7-%D8%B1%D9%85%D8%B2-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86-%D8%A7%D9%84%D8%B0%D9%8A-%D9%83%D8%A7%D9%86-%D9%8A%D8%B5%D8%AF%D8%B1-%D8%A5%D9%84%D9%89-%D9%83%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%88%D8%B3%D8%B1%D9%82%D9%87-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84"
+          }
+        ]
       },
       {
         "id": "famous.musakhan",
@@ -5475,9 +5487,21 @@
         "text": "الناصرة",
         "english": "Nazareth",
         "standard": "الناصرة",
-        "noteAr": "الناصرة، مدينة الجليل، وكنيسة البشارة فيها من أشهر الكنائس",
-        "note": "Nazareth is the city of the Galilee, home of the Basilica of the Annunciation",
-        "example": "سوق الناصرة القديم في البلدة القديمة"
+        "noteAr": "الناصرة، مدينة الجليل، وكنيسة البشارة فيها من أبرز كنائس العالم",
+        "note": "Nazareth is a city of the Galilee, home of the Basilica of the Annunciation, one of the most prominent churches in the world",
+        "example": "سوق الناصرة القديم في البلدة القديمة",
+        "noteSources": [
+          {
+            "title": "Al-Quds Al-Arabi: Palestinian Nazareth, the city of the Annunciation",
+            "titleAr": "القدس العربي: الناصرة الفلسطينية مدينة البشارة والمسجد الأبيض",
+            "url": "https://www.alquds.co.uk/%EF%BB%BF%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%A8%D8%B4%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7/"
+          },
+          {
+            "title": "Arab48: who will save Nazareth's old-city market?",
+            "titleAr": "عرب 48: الناصرة.. من ينقذ سوق البلدة القديمة؟",
+            "url": "https://www.arab48.com/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/2019/01/08/%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D8%A9-%D9%85%D9%86-%D9%8A%D9%86%D9%82%D8%B0-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.ramallah",
@@ -5505,9 +5529,21 @@
         "text": "طبريا",
         "english": "Tiberias",
         "standard": "طبريا",
-        "noteAr": "طبريا، مدينة قديمة على بحيرة طبريا، عرفت بمياهها الحارة",
-        "note": "Tiberias is an old city on the Sea of Galilee, known for its hot springs",
-        "example": "بحيرة طبريا أخفض بحيرة عذبة في العالم"
+        "noteAr": "طبريا، مدينة على بحيرة طبريا، والينابيع المعدنية الحارة جنبها",
+        "note": "Tiberias is a city on the Sea of Galilee, with hot mineral springs beside it",
+        "example": "بحيرة طبريا أخفض بحيرة عذبة في العالم",
+        "noteSources": [
+          {
+            "title": "Al-Mawsu'a al-Arabiyya: Tiberias",
+            "titleAr": "الموسوعة العربية: طبريا",
+            "url": "https://arab-ency.com.sy/details/10267"
+          },
+          {
+            "title": "Arabi21: the Sea of Galilee, the lowest freshwater lake in the world",
+            "titleAr": "عربي21: بحيرة طبريا أخفض بحيرة مياه عذبة في العالم",
+            "url": "https://arabi21.com/story/1589368/%D8%B7%D8%A8%D8%B1%D9%8A%D8%A7-%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D8%A7%D9%84%D8%B9%D8%B0%D8%A8%D8%A9-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D9%84%D8%AC%D9%81%D8%A7%D9%81"
+          }
+        ]
       }
     ],
     "psr": [
