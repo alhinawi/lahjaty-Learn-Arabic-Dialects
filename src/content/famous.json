@@ -13537,99 +13537,231 @@
         "text": "تمور سيوة",
         "english": "Siwa dates",
         "standard": "تمور واحة سيوة",
-        "noteAr": "تمر سيوة من أحسن تمر في مصر، والواحة كلها نخيل",
-        "note": "Siwa's dates are among Egypt's finest; the whole oasis is palm trees",
-        "example": "جبت معايا تمور سيوة من مطروح."
+        "noteAr": "تمر سيوة من أجود التمور في مصر، والواحة فيها حوالي مليون نخلة",
+        "note": "Siwa's dates are among Egypt's finest, and the oasis holds about a million palm trees",
+        "example": "جبت معايا تمور سيوة من مطروح.",
+        "noteSources": [
+          {
+            "title": "Al-Watan: Siwa, the oasis of a million palms, produces the finest date varieties",
+            "titleAr": "الوطن: التمر في مطروح.. «سيوة» واحة المليون نخلة تنتج أجود الأصناف والأنواع",
+            "url": "https://www.elwatannews.com/news/details/8371815"
+          },
+          {
+            "title": "Youm7: Siwa is one of Egypt's biggest date producers",
+            "titleAr": "اليوم السابع: طرح بلح سيوة فى الأسواق.. واحة سيوة من أكبر منتجى التمور بمصر",
+            "url": "https://www.youm7.com/story/2025/1/26/%D8%B7%D8%B1%D8%AD-%D8%A8%D9%84%D8%AD-%D8%B3%D9%8A%D9%88%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%85%D8%B9-%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%A8-%D8%B4%D9%87%D8%B1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D9%88%D8%A7%D8%AD%D8%A9/6857693"
+          }
+        ]
       },
       {
         "id": "famous.sadu",
         "text": "السدو",
         "english": "sadu weaving",
         "standard": "النسيج البدوي التقليدي",
-        "noteAr": "النسيج البدوي الملون اللي تتعمل منه بيوت الشعر والسجاد، مسجل في اليونسكو",
-        "note": "Sadu is the traditional geometric Bedouin weaving used for tents and rugs, listed by UNESCO",
-        "example": "الحرمة الكبيرة لسه بتغزل السدو"
+        "noteAr": "النسيج البدوي الملون اللي بتتعمل منه بيوت الشعر والسجاد",
+        "note": "The coloured Bedouin weaving used for tents (bayt al-sha'ar) and rugs",
+        "example": "الحرمة الكبيرة لسه بتغزل السدو",
+        "noteSources": [
+          {
+            "title": "Al-Masry Al-Youm: Bedouin carpets, an Egyptian heritage that reaches the world's hotels",
+            "titleAr": "المصري اليوم: الملك تشارلز أشهر المعجبين به.. السجاد البدوى.. تراث مصرى يغزو فنادق العالم",
+            "url": "https://www.almasryalyoum.com/news/details/2757768"
+          },
+          {
+            "title": "Asharq Al-Awsat: hand-woven carpets come back to life in western Egypt",
+            "titleAr": "الشرق الأوسط: عودة الحياة للسجاد اليدوي في غرب مصر",
+            "url": "https://aawsat.com/home/article/867771/%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D9%84%D9%84%D8%B3%D8%AC%D8%A7%D8%AF-%D8%A7%D9%84%D9%8A%D8%AF%D9%88%D9%8A-%D9%81%D9%8A-%D8%BA%D8%B1%D8%A8-%D9%85%D8%B5%D8%B1"
+          }
+        ]
       },
       {
         "id": "famous.jabal_dakrur",
         "text": "جبل الدكرور",
         "english": "Jebel Dakrur",
         "standard": "جبل الدكرور",
-        "noteAr": "جبل سيوة المشهور بحمامات الرمل السخنة اللي بتعالج المفاصل",
-        "note": "Jebel Dakrur in Siwa is famous for its healing hot-sand baths, a tradition every summer",
-        "example": "أهل سيوة بيروحوا جبل الدكرور لحمامات الرمل"
+        "noteAr": "جبل الدكرور في سيوة مشهور بحمامات الرمل السخنة اللي بتتستخدم لتخفيف آلام المفاصل، وموسم العلاج بالدفن في الرمال بيبدأ أول يوليو كل سنة",
+        "note": "Jebel Dakrur in Siwa is known for its hot-sand baths, used to ease joint pain; the burial-in-sand season starts every July",
+        "example": "أهل سيوة بيروحوا جبل الدكرور لحمامات الرمل",
+        "noteSources": [
+          {
+            "title": "Youm7: the hot-sand baths of Jebel Dakrur and the therapeutic season in Siwa",
+            "titleAr": "اليوم السابع: التداوى بالطبيعة ينعش موسم السياحة العلاجية فى واحة سيوة.. حمامات رمال جبل الدكرور",
+            "url": "https://www.youm7.com/story/2025/8/23/%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%89-%D8%A8%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9-%D9%8A%D9%86%D8%B9%D8%B4-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC%D9%8A%D8%A9-%D9%81%D9%89-%D9%88%D8%A7%D8%AD%D8%A9-%D8%B3%D9%8A%D9%88%D8%A9-%D8%AD%D9%85%D8%A7%D9%85%D8%A7%D8%AA/7097998"
+          },
+          {
+            "title": "Akhbar El-Yom: Jebel Dakrur hosts the patients as the burial season begins in Siwa",
+            "titleAr": "أخبار اليوم: جبل الدكرور يحتضن المرضى.. بدء موسم العلاج بالدفن في سيوة",
+            "url": "https://akhbarelyom.com/news/newdetails/3773325/1/%D8%AC%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%83%D8%B1%D9%88%D8%B1-%D9%8A%D8%AD%D8%AA%D8%B6%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%B6%D9%89-%D8%A8%D8%AF%D8%A1-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC"
+          }
+        ]
       },
       {
         "id": "famous.shali_fortress",
         "text": "قلعة شالي",
         "english": "Shali fortress",
         "standard": "قلعة شالي",
-        "noteAr": "البلدة القديمة في سيوة مبنية من الكرشيف (طين وملح)، بقاياها لسه شامخة",
-        "note": "Shali is Siwa's old fortress town built of karsheef (mud and salt), its ruins still standing",
-        "example": "السياح بيطلعوا شالي وقت الغروب"
+        "noteAr": "شالي، البلدة القديمة في سيوة، مبنية من الكرشيف، وهو طين مشبع بالملح",
+        "note": "Shali is Siwa's old town, built of karsheef, mud soaked in salt",
+        "example": "السياح بيطلعوا شالي وقت الغروب",
+        "noteSources": [
+          {
+            "title": "Egyptian Ministry of Tourism and Antiquities: Shali village in Siwa Oasis",
+            "titleAr": "وزارة السياحة والآثار: قرية شالي بواحة سيوة",
+            "url": "https://egymonuments.gov.eg/ar/archaeological-sites/shali-village-in-siwa-oasis"
+          },
+          {
+            "title": "Al Jazeera: Shali fortress, the fortified town above the oasis of sunset",
+            "titleAr": "الجزيرة نت: قلعة شالي.. المدينة الحصينة فوق واحة الغروب",
+            "url": "https://www.aljazeera.net/lifestyle/2022/5/25/%d9%82%d9%84%d8%b9%d8%a9-%d8%b4%d8%a7%d9%84%d9%8a"
+          }
+        ]
       },
       {
         "id": "famous.gebel_mawta",
         "text": "جبل الموتى",
         "english": "Gebel al-Mawta",
         "standard": "جبل الموتى",
-        "noteAr": "جبل الموتى في سيوة، مقابر محفورة في الصخر من زمن الفراعنة، قريب من شالي",
-        "note": "Gebel al-Mawta in Siwa is a hill of rock-cut pharaonic tombs, right by Shali",
-        "example": "جبل الموتى جنب قلعة شالي"
+        "noteAr": "جبل الموتى في سيوة، على بعد حوالي 2 كيلومتر من المدينة، فيه آلاف المقابر المنقورة في الصخر، وكان الجبانة الرئيسية للواحة في العصور القديمة",
+        "note": "Gebel al-Mawta in Siwa, about 2 km from the town, holds thousands of rock-cut tombs and was the oasis's main necropolis in ancient times",
+        "example": "السياح بيروحوا جبل الموتى يشوفوا المقابر المنقورة",
+        "noteSources": [
+          {
+            "title": "Egyptian Ministry of Tourism and Antiquities: the tombs of Gebel al-Mawta",
+            "titleAr": "وزارة السياحة والآثار: مقابر جبل الموتى",
+            "url": "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%85%D9%82%D8%A7%D8%A8%D8%B1-%D8%AC%D8%A8%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%AA%D9%89/"
+          },
+          {
+            "title": "Ahram Gate: the tombs of Gebel al-Mawta in Siwa",
+            "titleAr": "بوابة الأهرام: اكتشفت بالصدفة خلال الحرب العالمية.. أشهر مقابر جبل الموتى في سيوة",
+            "url": "https://gate.ahram.org.eg/News/3803435.aspx"
+          }
+        ]
       },
       {
         "id": "famous.siwa_olives",
         "text": "زيتون سيوة",
         "english": "Siwa olives",
         "standard": "زيتون سيوة",
-        "noteAr": "زيتون سيوة من أجود أنواع الزيتون، وزيتها من أحسن الزيوت",
-        "note": "Siwa olives are among the finest, and their oil among the best",
-        "example": "زيتون سيوة للمخلل مالوش حل"
+        "noteAr": "زيتون سيوة وزيت زيتونها من أجود الأنواع في مصر",
+        "note": "Siwa's olives and olive oil are among Egypt's finest",
+        "example": "زيتون سيوة للمخلل مالوش حل",
+        "noteSources": [
+          {
+            "title": "Youm7: the olive harvest and oil pressing in Matrouh and Siwa",
+            "titleAr": "اليوم السابع: بشائر موسم حصاد الزيتون واستخلاص أجود الزيوت بمطروح",
+            "url": "https://www.youm7.com/story/2026/9/17/%D8%A8%D8%B4%D8%A7%D8%A6%D8%B1-%D9%85%D9%88%D8%B3%D9%85-%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D9%88%D8%A7%D8%B3%D8%AA%D8%AE%D9%84%D8%A7%D8%B5-%D8%A3%D8%AC%D9%88%D8%AF-%D8%A7%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%A8%D9%85%D8%B7%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A8%D9%87%D8%A7/7547038"
+          },
+          {
+            "title": "Al-Ard: the olive harvest in Matrouh and Siwa opens export horizons",
+            "titleAr": "الأرض: حصاد الزيتون في مطروح وسيوة يفتح آفاق التصدير الدولية",
+            "url": "https://www.elaard.com/127962"
+          }
+        ]
       },
       {
         "id": "famous.salloum",
         "text": "السلوم",
         "english": "Salloum",
         "standard": "السلوم",
-        "noteAr": "السلوم، آخر مدن مصر غربًا على الحدود مع ليبيا",
-        "note": "Salloum is Egypt's westernmost town on the Libyan border",
-        "example": "من السلوم تشوف ليبيا"
+        "noteAr": "السلوم، آخر مركز في مطروح، على الحدود المصرية الليبية",
+        "note": "Salloum is the last district of Matrouh, on the Egyptian-Libyan border",
+        "example": "الطريق من مطروح للسلوم طويل",
+        "noteSources": [
+          {
+            "title": "Al-Masry Al-Youm: Salloum, the town guarding Egypt's western border",
+            "titleAr": "المصري اليوم: «السلوم»: مدينة تحرس حدود مصر الغربية",
+            "url": "https://www.almasryalyoum.com/news/details/171690"
+          },
+          {
+            "title": "Youm7: the story of Salloum joining Egypt",
+            "titleAr": "اليوم السابع: قصة انضمام السلوم إلى مصر فى الذكرى الـ109 للمدينة الحدودية",
+            "url": "https://www.youm7.com/story/2021/4/9/%D9%82%D8%B5%D8%A9-%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B3%D9%84%D9%88%D9%85-%D8%A5%D9%84%D9%89-%D9%85%D8%B5%D8%B1-%D9%81%D9%89-%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D9%80109-%D9%84%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF%D9%8A%D8%A9/5274367"
+          }
+        ]
       },
       {
         "id": "famous.dabaa",
         "text": "الضبعة",
         "english": "El-Dabaa",
         "standard": "الضبعة",
-        "noteAr": "الضبعة، بلدة على الساحل غرب مطروح، فيها مشروع المحطة النووية",
-        "note": "El-Dabaa is a coastal town west of Matrouh, site of the nuclear power plant project",
-        "example": "الضبعة بقت معروفة بالمحطة النووية"
+        "noteAr": "الضبعة، بلدة على ساحل مطروح، فيها مشروع المحطة النووية",
+        "note": "El-Dabaa is a town on the Matrouh coast, home to Egypt's nuclear power plant project",
+        "example": "الضبعة بقت معروفة بالمحطة النووية",
+        "noteSources": [
+          {
+            "title": "Nuclear Power Plants Authority: the El-Dabaa nuclear power plant project",
+            "titleAr": "هيئة المحطات النووية لتوليد الكهرباء: مشروع محطة الضبعة للطاقة النووية",
+            "url": "https://nppa.gov.eg/ElDabaa"
+          },
+          {
+            "title": "Al Jazeera Encyclopedia: El-Dabaa, Egypt's nuclear project",
+            "titleAr": "الجزيرة نت: محطة الضبعة.. مشروع مصر النووي",
+            "url": "https://www.aljazeera.net/encyclopedia/2024/2/13/%d9%85%d8%ad%d8%b7%d8%a9-%d8%a7%d9%84%d8%b6%d8%a8%d8%b9%d8%a9-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%85%d8%b5%d8%b1-%d8%a7%d9%84%d9%86%d9%88%d9%88%d9%8a"
+          }
+        ]
       },
       {
         "id": "famous.fatnas",
         "text": "جزيرة فطناس",
         "english": "Fatnas Island",
         "standard": "جزيرة فطناس",
-        "noteAr": "جزيرة فطناس في سيوة، أشهر مكان تشوف منه الغروب على البحيرة",
-        "note": "Fatnas Island in Siwa is the famous sunset spot over the salt lake",
-        "example": "الغروب من فطناس مايتوصفش"
+        "noteAr": "جزيرة فطناس في سيوة، على بحيرة سيوة المالحة، ومن أشهر أماكن الغروب فيها",
+        "note": "Fatnas Island in Siwa, on the salty Siwa lake, is one of the oasis's best-known sunset spots",
+        "example": "الغروب من فطناس مايتوصفش",
+        "noteSources": [
+          {
+            "title": "Al-Watan: Fatnas, the best place to watch the sunset in Siwa",
+            "titleAr": "الوطن: «فطناس» أجمل مكان لمشاهدة الغروب في سيوة",
+            "url": "https://www.elwatannews.com/news/details/6979600"
+          },
+          {
+            "title": "Al-Masry Al-Youm: Fatnas island, the sunset island",
+            "titleAr": "المصري اليوم: جزيرة «فطناس».. قبلة الباحثين عن «سحر البدايات»",
+            "url": "https://www.almasryalyoum.com/news/details/4179819"
+          }
+        ]
       },
       {
         "id": "famous.ras_el_hekma",
         "text": "رأس الحكمة",
         "english": "Ras El-Hekma",
         "standard": "رأس الحكمة",
-        "noteAr": "رأس الحكمة، خليج على الساحل الشمالي شرق مطروح، مياهه من أصفى مياه المتوسط",
-        "note": "Ras El-Hekma is a bay on the North Coast east of Matrouh with some of the clearest Mediterranean water",
-        "example": "مية رأس الحكمة زي الزجاج"
+        "noteAr": "رأس الحكمة، منطقة على الساحل الشمالي في مطروح، فيها مشروع مدينة جديد",
+        "note": "Ras El-Hekma is an area on the North Coast in Matrouh, site of a new city project",
+        "example": "الساحل الشمالي بقى فيه مدن جديدة زي رأس الحكمة",
+        "noteSources": [
+          {
+            "title": "General Organization for Physical Planning: the Ras El-Hekma development project in Matrouh",
+            "titleAr": "الهيئة العامة للتخطيط العمراني: مشروع تنمية منطقة رأس الحكمة بمحافظة مطروح",
+            "url": "https://gopp.gov.eg/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%aa%d9%86%d9%85%d9%8a%d8%a9-%d9%85%d9%86%d8%b7%d9%82%d8%a9-%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d8%ad%d9%83%d9%85%d8%a9-%d8%a8%d9%85%d8%ad%d8%a7%d9%81%d8%b8%d8%a9-%d9%85/"
+          },
+          {
+            "title": "Egyptian Cabinet: the Prime Minister follows up the Ras El-Hekma project on the North Coast",
+            "titleAr": "رئاسة مجلس الوزراء: رئيس الوزراء يتابع مستجدات تنفيذ مشروع رأس الحكمة بالساحل الشمالي",
+            "url": "https://www.cabinet.gov.eg/News/Details/85002"
+          }
+        ]
       },
       {
         "id": "famous.rommel_beach",
         "text": "شاطئ رومل",
         "english": "Rommel Beach",
         "standard": "شاطئ رومل",
-        "noteAr": "شاطئ رومل في مرسى مطروح، سمي على اسم الجنرال الألماني في الحرب العالمية",
-        "note": "Rommel Beach in Marsa Matrouh is named after the WWII German general",
-        "example": "شاطئ رومل من أجمل شواطئ مطروح"
+        "noteAr": "شاطئ روميل في مرسى مطروح، بيتقال إنه اتسمى على اسم الجنرال الألماني روميل اللي اختبأ في كهف هناك في الحرب العالمية التانية",
+        "note": "Rommel Beach in Marsa Matrouh is said to be named after the German general Rommel, who hid in a cave there in World War II",
+        "example": "السياح بيروحوا شاطئ رومل عشان الكهف",
+        "noteSources": [
+          {
+            "title": "Sada El-Balad: Rommel Beach in Matrouh, where the Desert Fox hid in World War II",
+            "titleAr": "صدى البلد: لكل اسم حكاية.. شاطئ روميل بمطروح.. هنا اختبأ ثعلب الصحراء في الحرب العالمية الثانية",
+            "url": "https://www.elbalad.news/3976202"
+          },
+          {
+            "title": "Youm7: why Matrouh's beaches carry these names",
+            "titleAr": "اليوم السابع: أم الرخم والغرام وروميل.. تعرف على سبب تسمية شواطئ مطروح بهذا الاسم",
+            "url": "https://www.youm7.com/story/2019/7/11/%D8%A3%D9%85-%D8%A7%D9%84%D8%B1%D8%AE%D9%85-%D9%88%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85-%D9%88%D8%B1%D9%88%D9%85%D9%8A%D9%84-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%B3%D8%A8%D8%A8-%D8%AA%D8%B3%D9%85%D9%8A%D8%A9-%D8%B4%D9%88%D8%A7%D8%B7%D8%A6-%D9%85%D8%B7%D8%B1%D9%88%D8%AD/4326937"
+          }
+        ]
       }
     ]
   }
