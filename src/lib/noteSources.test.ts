@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the three hundred and fifty-one scoped context notes at two sources each', () => {
+  it('keeps the three hundred and fifty-four scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -56,9 +56,10 @@ describe('note source metadata', () => {
       ['leb', 'famous.raouche'], ['leb', 'famous.baalbek'], ['leb', 'famous.lebanon_cedar'],
       ['leb', 'famous.byblos'], ['leb', 'famous.jeita'], ['leb', 'famous.saida'],
       ['leb', 'famous.tripoli_lb'], ['leb', 'famous.jounieh'], ['leb', 'famous.tyre'],
-      ['psu', 'famous.kunafa_nabulsiyye'], ['psu', 'famous.musakhan'], ['psu', 'famous.bab_al_amoud'],
-      ['psu', 'famous.mount_gerizim'], ['psu', 'famous.akka'],
-      ['psu', 'famous.haifa'], ['psu', 'famous.jaffa_city'], ['psu', 'famous.ramallah'],
+      ['psu', 'famous.kunafa_nabulsiyye'], ['psu', 'famous.yafa_oranges'], ['psu', 'famous.musakhan'],
+      ['psu', 'famous.bab_al_amoud'], ['psu', 'famous.mount_gerizim'], ['psu', 'famous.akka'],
+      ['psu', 'famous.haifa'], ['psu', 'famous.jaffa_city'], ['psu', 'famous.nazareth'],
+      ['psu', 'famous.ramallah'], ['psu', 'famous.tiberias'],
       ['psr', 'famous.maqluba'], ['psr', 'famous.el_kuffiyeh'], ['psr', 'famous.khubz_taboon'], ['psr', 'famous.al_khalil'],
       ['psr', 'famous.jericho'], ['psr', 'famous.gaza'], ['psr', 'famous.sebastia'], ['psr', 'famous.jenin'],
       ['psr', 'famous.bethlehem'], ['psr', 'famous.nablus'],
