@@ -13364,45 +13364,105 @@
         "text": "قناة السويس الجديدة",
         "english": "The New Suez Canal",
         "standard": "قناة السويس الجديدة المفتوحة سنة 2015",
-        "noteAr": "التفريعة الجديدة للقناة اللي اتفتحت سنة 2015، فخر مدن القناة",
-        "note": "The canal's new lane opened in 2015, a point of pride for the Canal cities",
-        "example": "السفن دلوقتي بتعدي من قناة السويس الجديدة في الاتجاهين."
+        "noteAr": "التفريعة الجديدة للقناة اللي اتفتحت سنة 2015، وبتخلي السفن تعدي في الاتجاهين من غير توقف",
+        "note": "The canal's new lane opened in 2015 and lets ships pass in both directions without stopping",
+        "example": "السفن دلوقتي بتعدي من قناة السويس الجديدة في الاتجاهين.",
+        "noteSources": [
+          {
+            "title": "BBC Arabic: Egypt opens the Suez Canal expansion",
+            "titleAr": "بي بي سي عربي: مصر تفتتح مشروع توسعة قناة السويس",
+            "url": "https://www.bbc.com/arabic/middleeast/2015/08/150805_egypt_new_suez_canal"
+          },
+          {
+            "title": "Egyptian Presidency: opening of the New Suez Canal",
+            "titleAr": "رئاسة الجمهورية: افتتاح قناة السويس الجديدة",
+            "url": "https://www.presidency.eg/ar/%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A%D8%A9/%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9/"
+          }
+        ]
       },
       {
         "id": "famous.el_qantara",
         "text": "القنطرة",
         "english": "El-Qantara",
         "standard": "القنطرة",
-        "noteAr": "المدينة اللي بتوصل أفريقيا بآسيا على قناة السويس، عندها الكوبري والمعدية",
-        "note": "El-Qantara is where Africa meets Asia across the Suez Canal, with its famous bridge and ferry",
-        "example": "عدينا القنطرة واحنا رايحين سيناء"
+        "noteAr": "القنطرة في الإسماعيلية على قناة السويس، وفيها كوبري عائم ومعدية بيعدّوا بيهم الناحية التانية لسيناء",
+        "note": "El-Qantara in Ismailia sits on the Suez Canal, with a floating bridge and a ferry across to the Sinai side",
+        "example": "عدينا القنطرة واحنا رايحين سيناء",
+        "noteSources": [
+          {
+            "title": "Egyptian Presidency: the Martyr Abanoub Gerges floating bridge at Qantara West",
+            "titleAr": "رئاسة الجمهورية: إنشاء كوبري الشهيد أبانوب جرجس العائم بالقنطرة غرب الإسماعيلية",
+            "url": "https://www.presidency.eg/AR/%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A%D8%A9/%D9%83%D9%88%D8%A8%D8%B1%D9%8A-%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF-%D8%A3%D8%A8%D8%A7%D9%86%D9%88%D8%A8-%D8%AC%D8%B1%D8%AC%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D9%85-%D8%A8%D8%A7%D9%84%D9%82%D9%86%D8%B7%D8%B1%D8%A9-%D8%BA%D8%B1%D8%A8/"
+          },
+          {
+            "title": "Youm7: the Qantara East ferry, the only crossing for pupils and teachers",
+            "titleAr": "اليوم السابع: معدية القنطرة شرق طريق العبور الوحيد لطلاب المدارس والمعلمين",
+            "url": "https://www.youm7.com/story/2017/9/18/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D9%85%D8%B9%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D9%86%D8%B7%D8%B1%D8%A9-%D8%B4%D8%B1%D9%82-%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D9%84%D9%88%D8%AD%D9%8A%D8%AF-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86/3416564"
+          }
+        ]
       },
       {
         "id": "famous.bitter_lakes",
         "text": "البحيرات المرة",
         "english": "the Bitter Lakes",
         "standard": "البحيرات المرة",
-        "noteAr": "البحيرتان المالحتان اللي قناة السويس بتعدي فيهم بين الإسماعيلية والسويس",
-        "note": "The Bitter Lakes are the salt lakes the Suez Canal crosses between Ismailia and Suez",
-        "example": "السفن بتستنى في البحيرات المرة"
+        "noteAr": "البحيرات المرة، بحيرات مالحة على قناة السويس، مساحتها مع بعض حوالي 250 كيلومتر مربع",
+        "note": "The Bitter Lakes are salt lakes on the Suez Canal, together about 250 square kilometres",
+        "example": "شفنا البحيرات المرة واحنا في الطريق",
+        "noteSources": [
+          {
+            "title": "Sout Al-Omma: 8 facts about the Bitter Lakes on the Suez Canal",
+            "titleAr": "صوت الأمة: 8 معلومات عن البحيرات المرة بقناة السويس",
+            "url": "https://www.soutalomma.com/Article/637249/8-%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%B9%D9%86-%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B1%D8%A9-%D8%A8%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3"
+          },
+          {
+            "title": "Al-Borsa: where are the Bitter Lakes?",
+            "titleAr": "جريدة البورصة: أين توجد البحيرات المرة؟",
+            "url": "https://www.alborsaanews.com/2014/12/06/628024"
+          }
+        ]
       },
       {
         "id": "famous.ain_sokhna",
         "text": "العين السخنة",
         "english": "Ain Sokhna",
         "standard": "العين السخنة",
-        "noteAr": "منتجع العين السخنة على خليج السويس، أقرب شط للقاهرة",
-        "note": "Ain Sokhna on the Gulf of Suez is the closest beach resort to Cairo",
-        "example": "الويك إند أهل القاهرة بينزلوا العين السخنة"
+        "noteAr": "العين السخنة على خليج السويس، من أقرب المصايف للقاهرة",
+        "note": "Ain Sokhna, on the Gulf of Suez, is one of the closest resorts to Cairo",
+        "example": "الويك إند أهل القاهرة بينزلوا العين السخنة",
+        "noteSources": [
+          {
+            "title": "State Information Service: El-Ain El-Sukhna",
+            "titleAr": "هيئة الاستعلامات: العين السخنة",
+            "url": "https://www.sis.gov.eg/Story/190134/El-Ain-El-Sukhna?lang=en-us%2F"
+          },
+          {
+            "title": "Al-Nahar: Ain Sokhna's location, the closest resort to Cairo",
+            "titleAr": "النهار: موقع العين السخنة.. أقرب مصيف للقاهرة!",
+            "url": "https://www.alnaharegypt.com/1121174"
+          }
+        ]
       },
       {
         "id": "famous.galala_city",
         "text": "مدينة الجلالة",
         "english": "Galala City",
         "standard": "مدينة الجلالة",
-        "noteAr": "مدينة الجلالة الجديدة فوق جبل الجلالة على خليج السويس، بتلفريك وجامعة وإطلالة بحر",
-        "note": "New Galala City sits on Mount Galala above the Gulf of Suez, with a cable car, a university and sea views",
-        "example": "الجلالة بقت منطقة سهر جديدة"
+        "noteAr": "مدينة الجلالة الجديدة فوق هضبة الجلالة بين العين السخنة والزعفرانة، وفيها جامعة وتلفريك",
+        "note": "New Galala City sits on the Galala plateau between Ain Sokhna and Zaafarana, with a university and a cable car",
+        "example": "طلعنا الجلالة بالعربية من العين السخنة",
+        "noteSources": [
+          {
+            "title": "Egyptian Presidency: laying the foundation stone of Galala City",
+            "titleAr": "رئاسة الجمهورية: وضع حجر أساس مدينة الجلالة",
+            "url": "https://www.presidency.eg/ar/%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A%D8%A9/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D9%84%D8%A9-1/"
+          },
+          {
+            "title": "Masrawy: a 15-minute ride inside the Galala cable car",
+            "titleAr": "مصراوي: رحلة الـ15 دقيقة.. مصراوي داخل تلفريك الجلالة",
+            "url": "https://www.masrawy.com/news/news_egypt/details/2019/5/2/1560971/%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D9%8015-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D9%85%D8%B5%D8%B1%D8%A7%D9%88%D9%8A-%D8%AF%D8%A7%D8%AE%D9%84-%D8%AA%D9%84%D9%81%D8%B1%D9%8A%D9%83-%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D9%84%D8%A9-%D8%B5%D9%88%D8%B1-%D9%88%D9%81%D9%8A%D8%AF%D9%8A%D9%88-"
+          }
+        ]
       },
       {
         "id": "famous.port_tawfik",
@@ -13439,9 +13499,21 @@
         "text": "التل الكبير",
         "english": "Tell El-Kebir",
         "standard": "التل الكبير",
-        "noteAr": "التل الكبير في الإسماعيلية، فيها صارت معركة 1882 المشهورة",
-        "note": "Tell El-Kebir in Ismailia is where the famous 1882 battle took place",
-        "example": "معركة التل الكبير في كتب التاريخ"
+        "noteAr": "التل الكبير في الإسماعيلية، فيها اتغلب الجيش المصري في معركة 1882",
+        "note": "Tell El-Kebir in Ismailia is where the Egyptian army was defeated in the 1882 battle",
+        "example": "معركة التل الكبير في كتب التاريخ",
+        "noteSources": [
+          {
+            "title": "Cairo Governorate portal: the battle of Tell El-Kebir and the start of the British occupation",
+            "titleAr": "بوابة محافظة القاهرة: معركة التل الكبير وبداية الاحتلال الإنجليزي لمصر",
+            "url": "https://www.cairo.gov.eg/ar/more/events/september/the-battle-of-the-great-hill-and-the-beginning-of-the-english-occupation-of-egypt/"
+          },
+          {
+            "title": "Youm7: all about the battle of Tell El-Kebir",
+            "titleAr": "اليوم السابع: كل ما تريد معرفته عن معركة التل الكبير",
+            "url": "https://www.youm7.com/story/2018/9/13/%D8%B3-%D9%88-%D8%AC-%D9%83%D9%84-%D9%85%D8%A7-%D8%AA%D8%B1%D9%8A%D8%AF-%D9%85%D8%B9%D8%B1%D9%81%D8%AA%D9%87-%D8%B9%D9%86-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D9%84/3947228"
+          }
+        ]
       },
       {
         "id": "famous.abu_suweir",
