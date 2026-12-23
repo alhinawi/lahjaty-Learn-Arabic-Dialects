@@ -5370,18 +5370,42 @@
         "text": "باب العامود",
         "english": "Damascus Gate",
         "standard": "باب العامود",
-        "noteAr": "أشهر أبواب القدس القديمة، مدرجاته ساحة الناس في رمضان والأعياد",
-        "note": "Damascus Gate is the most famous gate of Jerusalem's Old City, its steps a gathering place in Ramadan and on feast days",
-        "example": "في رمضان القدس كلها بتكون عند باب العامود"
+        "noteAr": "باب العامود، أشهر أبواب القدس القديمة، وساحته ملتقى أهلها في رمضان",
+        "note": "Damascus Gate is the most famous gate of Jerusalem's Old City, its square a meeting place for Jerusalemites in Ramadan",
+        "example": "في رمضان القدس كلها بتكون عند باب العامود",
+        "noteSources": [
+          {
+            "title": "Al Jazeera Documentary: Damascus Gate, the most important of Jerusalem's gates and the best known",
+            "titleAr": "الجزيرة الوثائقية: باب العامود.. أهم أبواب القدس وأكثرها شهرة",
+            "url": "https://www.aljazeera.net/doc/2022/5/11/%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d9%88%d8%af-%d8%a3%d9%87%d9%85-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8-%d8%a7%d9%84%d9%82%d8%af%d8%b3-%d9%88%d8%a3%d9%83%d8%ab%d8%b1%d9%87%d8%a7-%d8%b4%d9%87"
+          },
+          {
+            "title": "Arab48: Jerusalemites gather at Damascus Gate through the nights of Ramadan",
+            "titleAr": "عرب 48: المقدسيون يجتمعون في باب العامود خلال ليالي رمضان",
+            "url": "https://www.arab48.com/%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A7%D8%AA/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/2024/03/21/%D9%85%D9%82%D8%AF%D8%B3%D9%8A%D9%88%D9%86-%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%86%D9%82%D9%88%D8%B5%D8%A9-%D9%81%D9%8A-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%88%D8%AF-%D8%A5%D8%AB%D8%B1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.mount_gerizim",
         "text": "جبل جرزيم",
         "english": "Mount Gerizim",
         "standard": "جبل جرزيم",
-        "noteAr": "جبل جرزيم في نابلس، جبل البركة عند السامريين، مطل على البلدة القديمة",
-        "note": "Mount Gerizim overlooks Nablus's old city and is the Samaritans' mount of blessing",
-        "example": "من جرزيم تشوف نابلس كلها"
+        "noteAr": "جبل جرزيم جنوب نابلس، جبل البركة والموضع المقدس عند السامريين",
+        "note": "Mount Gerizim, south of Nablus, is the Samaritans' sacred mountain and their mount of blessing",
+        "example": "بنطلع على جبل جرزيم من نابلس",
+        "noteSources": [
+          {
+            "title": "Travel Palestine (Palestinian Ministry of Tourism): Mount Gerizim and the Samaritan sect",
+            "titleAr": "دليل فلسطين السياحي: جبل جرزيم والطائفة السامرية",
+            "url": "https://www.travelpalestine.ps/ar/Site/96"
+          },
+          {
+            "title": "UNESCO World Heritage Centre: Mount Gerizim and the Samaritans (tentative list)",
+            "titleAr": "اليونسكو: جبل جرزيم والسامريون (القائمة الإرشادية)",
+            "url": "https://whc.unesco.org/en/tentativelists/5706/"
+          }
+        ]
       },
       {
         "id": "famous.akka",
