@@ -12947,9 +12947,21 @@
         "text": "المدينة القديمة",
         "english": "Tripoli's Old Town",
         "standard": "المدينة القديمة طرابلس",
-        "noteAr": "أزقة وأسواق طرابلس القديمة حوالين السرايا الحمراء، فيها الجامع الكبير والقوس الروماني",
-        "note": "Tripoli's Old Town around the Red Castle holds the Great Mosque, the Roman arch and the old souqs",
-        "example": "المدينة القديمة فيها أحلى حلى وصناعة تقليدية"
+        "noteAr": "المدينة القديمة في طرابلس فيها أسواقها القديمة وجامع الناقة وبرج الساعة وقوس ماركوس أوريليوس",
+        "note": "Tripoli's Old Town has its old souqs, the al-Naqah Mosque, the Clock Tower and the Arch of Marcus Aurelius",
+        "example": "المدينة القديمة فيها ورش حرف تقليدية",
+        "noteSources": [
+          {
+            "title": "Old City Administration: Tripoli's Old Town landmarks",
+            "titleAr": "جهاز إدارة المدينة القديمة: معالم المدينة القديمة",
+            "url": "https://www.otcab.gov.ly/"
+          },
+          {
+            "title": "ICESCO Heritage Portal: the Arch of Marcus Aurelius in Tripoli",
+            "titleAr": "بوابة التراث للإيسيسكو: قوس ماركوس أوريليوس في طرابلس",
+            "url": "https://iwh.icesco.org/marcus-aurelius-arch-site-in-tripoli/"
+          }
+        ]
       },
       {
         "id": "famous.sabratha",
@@ -12977,9 +12989,21 @@
         "text": "زوارة",
         "english": "Zuwara",
         "standard": "زوارة",
-        "noteAr": "زوارة غرب طرابلس، مدينة ساحلية أمازيغية بشواطئ بيضاء مشهورة",
-        "note": "Zuwara west of Tripoli is a coastal Amazigh town famous for its white beaches",
-        "example": "شواطئ زوارة من أحسن شواطئ ليبيا"
+        "noteAr": "زوارة مدينة ساحلية أمازيغية غرب طرابلس، قريبة من الحدود التونسية",
+        "note": "Zuwara is a coastal Amazigh city west of Tripoli, near the Tunisian border",
+        "example": "أهل زوارة بيتكلموا أمازيغي",
+        "noteSources": [
+          {
+            "title": "Al Jazeera Encyclopedia: Zuwara",
+            "titleAr": "موسوعة الجزيرة نت: زوارة",
+            "url": "https://www.aljazeera.net/encyclopedia/2014/11/17/%d8%b2%d9%88%d8%a7%d8%b1%d8%a9"
+          },
+          {
+            "title": "SWI swissinfo.ch: the Amazigh language goes public in Libya",
+            "titleAr": "SWI swissinfo.ch: اللغة الأمازيغية إلى العلن في ليبيا",
+            "url": "https://www.swissinfo.ch/ara/%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%a7%d8%b2%d9%8a%d8%ba%d9%8a%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%84%d9%86-%d9%81%d9%8a-%d9%84%d9%8a%d8%a8%d9%8a%d8%a7-%d8%a8%d8%b9%d8%af-%d8%b9%d9%82%d9%88%d8%af-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d9%86%d8%b9-%d9%81%d9%8a-%d8%b9%d9%87%d8%af-%d8%a7%d9%84%d9%82%d8%b0%d8%a7%d9%81%d9%8a/48401322"
+          }
+        ]
       },
       {
         "id": "famous.ghadames",
@@ -13028,36 +13052,84 @@
         "text": "مصراتة",
         "english": "Misrata",
         "standard": "مصراتة",
-        "noteAr": "مصراتة، مدينة التجارة على البحر شرق طرابلس، وميناؤها من أهم موانئ ليبيا",
-        "note": "Misrata is a trading city on the sea east of Tripoli, its port among Libya's most important",
-        "example": "تجار مصراتة معروفين في كل ليبيا"
+        "noteAr": "مصراتة مدينة على البحر شرق طرابلس، وميناؤها من أفضل موانئ ليبيا",
+        "note": "Misrata is a city on the sea east of Tripoli, its port among the best in Libya",
+        "example": "ميناء مصراتة من زمان بيخدم التجارة",
+        "noteSources": [
+          {
+            "title": "Al Jazeera Encyclopedia: Misrata",
+            "titleAr": "موسوعة الجزيرة نت: مصراتة",
+            "url": "https://www.aljazeera.net/encyclopedia/2014/11/8/%d9%85%d8%b5%d8%b1%d8%a7%d8%aa%d8%a9"
+          },
+          {
+            "title": "Misrata Chamber of Commerce: the city of Misrata",
+            "titleAr": "غرفة التجارة والصناعة والزراعة مصراتة: مدينة مصراتة",
+            "url": "https://mcci.ly/arabic/%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d9%85%d8%b5%d8%b1%d8%a7%d8%aa%d8%a9/"
+          }
+        ]
       },
       {
         "id": "famous.zliten",
         "text": "زليتن",
         "english": "Zliten",
         "standard": "زليتن",
-        "noteAr": "زليتن، مدينة بين طرابلس ومصراتة، معروفة بجامع عبد السلام الأسمر",
-        "note": "Zliten, between Tripoli and Misrata, is known for the Abd al-Salam al-Asmar mosque",
-        "example": "زليتن تشتهر بالعصيدة"
+        "noteAr": "زليتن مدينة شرق طرابلس، فيها زاوية عبد السلام الأسمر",
+        "note": "Zliten, a city east of Tripoli, is home to the Abd al-Salam al-Asmar zawiya",
+        "example": "زاوية الأسمر في زليتن فيها مكتبة مخطوطات",
+        "noteSources": [
+          {
+            "title": "BBC Arabic: life returns quietly to Libya's best-known Sufi zawiya",
+            "titleAr": "BBC عربي: الحياة تعود بخجل إلى أشهر زاوية صوفية في ليبيا",
+            "url": "https://www.bbc.com/arabic/58309052"
+          },
+          {
+            "title": "France 24 Arabic: the Asmariya zawiya, Libya's foremost Sufi shrine",
+            "titleAr": "فرانس 24: زاوية الأسمرية.. أهم مزار صوفي في ليبيا",
+            "url": "https://www.france24.com/ar/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%B1%D9%8A%D8%A8%D9%88%D8%B1%D8%AA%D8%A7%D8%AC/20210903-%D8%B2%D8%A7%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%B1%D9%8A%D8%A9-%D8%A3%D9%87%D9%85-%D9%85%D8%B2%D8%A7%D8%B1-%D8%B5%D9%88%D9%81%D9%8A-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7"
+          }
+        ]
       },
       {
         "id": "famous.tajoura",
         "text": "تاجوراء",
         "english": "Tajoura",
         "standard": "تاجوراء",
-        "noteAr": "تاجوراء، مدينة قديمة شرق طرابلس على البحر، معروفة ببيوتها القديمة",
-        "note": "Tajoura is an old coastal town east of Tripoli, known for its old houses",
-        "example": "تاجوراء من أقدم ضواحي طرابلس"
+        "noteAr": "تاجوراء مدينة ساحلية شرق طرابلس، فيها جامع مراد آغا من القرن السادس عشر",
+        "note": "Tajoura is a coastal town east of Tripoli, with the 16th-century Murad Agha Mosque",
+        "example": "جامع مراد آغا في تاجوراء من العهد العثماني",
+        "noteSources": [
+          {
+            "title": "Tajoura Municipality: about the municipality",
+            "titleAr": "بلدية تاجوراء: عن البلدية",
+            "url": "https://tajoura.gov.ly/%d8%b9%d9%86-%d8%a7%d9%84%d8%a8%d9%84%d8%af%d9%8a%d8%a9/"
+          },
+          {
+            "title": "ICESCO Heritage Portal: Murad Agha Mosque",
+            "titleAr": "بوابة التراث للإيسيسكو: جامع مراد آغا",
+            "url": "https://iwh.icesco.org/murad-agha-mosque/"
+          }
+        ]
       },
       {
         "id": "famous.zawiya",
         "text": "الزاوية",
         "english": "Az-Zawiya",
         "standard": "الزاوية",
-        "noteAr": "الزاوية، مدينة ساحلية غرب طرابلس، فيها جامعة قديمة ومصفاة نفط",
-        "note": "Az-Zawiya is a coastal city west of Tripoli with an old university and an oil refinery",
-        "example": "الزاوية على الطريق الساحلي لزوارة"
+        "noteAr": "الزاوية مدينة ساحلية غرب طرابلس، فيها جامعة الزاوية ومصفاة لتكرير النفط",
+        "note": "Az-Zawiya is a coastal city west of Tripoli, with its university and an oil refinery",
+        "example": "الزاوية قريبة من طرابلس على الساحل",
+        "noteSources": [
+          {
+            "title": "Az-Zawiya Municipality: about the city of Az-Zawiya",
+            "titleAr": "بلدية الزاوية: حول مدينة الزاوية",
+            "url": "https://www.azzawiya.gov.ly/%D8%AD%D9%88%D9%84-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B2%D8%A7%D9%88%D9%8A%D8%A9/"
+          },
+          {
+            "title": "University of Zawiya: about the university",
+            "titleAr": "جامعة الزاوية: عن الجامعة",
+            "url": "https://www.zu.edu.ly/about-university"
+          }
+        ]
       }
     ],
     "ben": [
