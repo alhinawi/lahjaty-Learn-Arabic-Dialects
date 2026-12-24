@@ -12174,27 +12174,63 @@
         "text": "الناظور",
         "english": "Nador",
         "standard": "الناظور",
-        "noteAr": "الناظور، مدينة الريف الشرقي على بحيرة مارشيكا",
-        "note": "Nador is the eastern Rif's city on the Marchika lagoon",
-        "example": "الناظور على مارشيكا والبحر"
+        "noteAr": "الناظور، مدينة على بحيرة مارشيكا في شمال شرق المغرب",
+        "note": "Nador is a city on the Marchica lagoon in north-eastern Morocco",
+        "example": "الناظور على مارشيكا والبحر",
+        "noteSources": [
+          {
+            "title": "Marchica Lagoon Development Agency: the site",
+            "titleAr": "وكالة تهيئة موقع بحيرة مارتشيكا: الموقع",
+            "url": "https://agencemarchica.gov.ma/ar/%d8%a7%d9%84%d9%85%d8%b4%d8%b1%d9%88%d8%b9/situation/"
+          },
+          {
+            "title": "Oriental Eco: the Marchica agency works on Nador's corniche around the lagoon",
+            "titleAr": "أوريونتال إيكو: وكالة مارتشيكا تواصل أشغال تأهيل كورنيش الناظور وتعزيز المساحات الخضراء بمحيط البحيرة",
+            "url": "https://orientaleco.com/%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d9%85%d8%a7%d8%b1%d8%aa%d8%b4%d9%8a%d9%83%d8%a7-%d8%aa%d9%88%d8%a7%d8%b5%d9%84-%d8%a3%d8%b4%d8%ba%d8%a7%d9%84-%d8%aa%d8%a3%d9%87%d9%8a%d9%84-%d9%83%d9%88%d8%b1%d9%86/"
+          }
+        ]
       },
       {
         "id": "famous.ouazzane",
         "text": "وزان",
         "english": "Ouazzane",
         "standard": "وزان",
-        "noteAr": "وزان، مدينة الأولياء والزيتون في جنوب جبال الريف",
-        "note": "Ouazzane is the city of saints and olives at the southern foot of the Rif",
-        "example": "زيت وزان من أحسن الزيتون"
+        "noteAr": "وزان، مدينة الزاوية الصوفية والزيتون في شمال المغرب",
+        "note": "Ouazzane is a town of the Sufi zaouia and olives in northern Morocco",
+        "example": "زيت وزان من أحسن الزيتون",
+        "noteSources": [
+          {
+            "title": "Al Jazeera: Ouazzane, an old Sufi town",
+            "titleAr": "الجزيرة نت: وزان المغربية.. مدينة تصوف عريقة يهددها النسيان والإهمال",
+            "url": "https://www.aljazeera.net/misc/2020/1/20/%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d9%88%d8%b2%d8%a7%d9%86-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%ad%d8%b6%d8%a7%d8%b1%d8%a9-%d8%b9%d8%b1%d8%a7%d9%82%d8%a9"
+          },
+          {
+            "title": "Hespress: Ouazzane hosts the national olive exhibition",
+            "titleAr": "هسبريس: وزان تنظم المعرض الوطني للزيتون",
+            "url": "https://www.hespress.com/%d9%88%d8%b2%d8%a7%d9%86-%d8%aa%d9%86%d8%b8%d9%85-%d8%a7%d9%84%d9%85%d8%b9%d8%b1%d8%b6-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%84%d8%b2%d9%8a%d8%aa%d9%88%d9%86-1675674.html"
+          }
+        ]
       },
       {
         "id": "famous.larache",
         "text": "العرايش",
         "english": "Larache",
         "standard": "العرايش",
-        "noteAr": "العرايش، مدينة على مصب وادي لوكوس، عرفها الرومان والإسبان",
-        "note": "Larache sits at the mouth of the Loukkos river, with Roman and Spanish history",
-        "example": "العرايش مدينة هادية على البحر"
+        "noteAr": "العرايش، مدينة على مصب وادي لوكوس، وجنبها ليكسوس الرومانية",
+        "note": "Larache sits at the mouth of the Loukkos river, with the Roman site of Lixus just north of it",
+        "example": "العرايش مدينة هادية على البحر",
+        "noteSources": [
+          {
+            "title": "Larache News: the Loukkos river, the city's natural shield",
+            "titleAr": "العرائش نيوز: وادي لوكوس.. الدرع الطبيعي لمدينة العرائش",
+            "url": "https://larachenews.com/105573.html"
+          },
+          {
+            "title": "Hespress: the Lixus site, 4.5 km north of Larache",
+            "titleAr": "هسبريس: مآثر المغرب.. موقع ليكسوس يغوص بالزوار في الأزمنة الغابرة",
+            "url": "https://www.hespress.com/%D9%85%D8%A2%D8%AB%D8%B1-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%85%D9%88%D9%82%D8%B9-%D9%84%D9%8A%D9%83%D8%B3%D9%88%D8%B3-%D9%8A%D8%BA%D9%88%D8%B5-%D8%A8%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D8%B1-511425.html"
+          }
+        ]
       },
       {
         "id": "famous.martil",
@@ -12203,7 +12239,19 @@
         "standard": "مرتيل",
         "noteAr": "مرتيل، مصيف على البحر جنب تطوان، يعمر بالناس في الصيف",
         "note": "Martil is a beach resort next to Tetouan, packed in summer",
-        "example": "مرتيل في الصيف ما كاين فيها حتى بلاصة"
+        "example": "مرتيل في الصيف ما كاين فيها حتى بلاصة",
+        "noteSources": [
+          {
+            "title": "Commune of Martil: the town's advantages",
+            "titleAr": "جماعة مرتيل: المميزات",
+            "url": "https://martil.gov.ma/%d8%a7%d9%84%d9%85%d9%85%d9%8a%d8%b2%d8%a7%d8%aa/"
+          },
+          {
+            "title": "Press Tetouan: Martil's summer dynamics",
+            "titleAr": "بريس تطوان: مرتيل… ديناميكية صيفية",
+            "url": "https://presstetouan.com/%D9%85%D8%B1%D8%AA%D9%8A%D9%84-%D8%AF%D9%8A%D9%86%D8%A7%D9%85%D9%8A%D8%A9-%D8%B5%D9%8A%D9%81%D9%8A%D8%A9/"
+          }
+        ]
       },
       {
         "id": "famous.ketama",
