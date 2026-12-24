@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the three hundred and eighty-seven scoped context notes at two sources each', () => {
+  it('keeps the three hundred and eighty-eight scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -118,7 +118,7 @@ describe('note source metadata', () => {
       ['mar', 'famous.jemaa_el_fna'], ['mar', 'famous.hassan_ii_mosque'], ['mar', 'famous.marrakech'], ['mar', 'famous.fes'], ['mar', 'famous.agadir'], ['mar', 'famous.essaouira'],
       ['jeb', 'famous.shefshawen'], ['jeb', 'famous.tetouan'], ['jeb', 'famous.assilah'], ['jeb', 'famous.tangier'],
       ['jeb', 'famous.nador'], ['jeb', 'famous.ouazzane'], ['jeb', 'famous.larache'], ['jeb', 'famous.martil'], ['alg', 'famous.rai_music'], ['alg', 'famous.casbah_algiers'], ['alg', 'famous.maqam_echahid'], ['alg', 'famous.ketchaoua'], ['alg', 'famous.oran'], ['alg', 'famous.tipaza'], ['tun', 'famous.carthage'], ['tun', 'famous.zitouna'], ['tun', 'famous.kairouan'], ['tun', 'famous.sousse'], ['tun', 'famous.djerba'], ['tun', 'famous.monastir'],
-      ['has', 'famous.chinguetti'], ['has', 'famous.ouadane'], ['has', 'famous.nouakchott'], ['has', 'famous.banc_darguin'], ['has', 'famous.oualata'], ['has', 'famous.atar'], ['has', 'famous.tidjikja'], ['has', 'famous.nema'],
+      ['has', 'famous.chinguetti'], ['has', 'famous.ouadane'], ['has', 'famous.nouakchott'], ['has', 'famous.banc_darguin'], ['has', 'famous.oualata'], ['has', 'famous.atar'], ['has', 'famous.tidjikja'], ['has', 'famous.kiffa'], ['has', 'famous.nema'],
       ['cnl', 'famous.new_suez_canal'], ['cnl', 'famous.el_qantara'], ['cnl', 'famous.bitter_lakes'], ['cnl', 'famous.ain_sokhna'],
       ['cnl', 'famous.galala_city'], ['cnl', 'famous.fayed'], ['cnl', 'famous.tell_el_kebir'],
       ['bdw', 'famous.tamr_siwa'], ['bdw', 'famous.sadu'], ['bdw', 'famous.jabal_dakrur'], ['bdw', 'famous.shali_fortress'],

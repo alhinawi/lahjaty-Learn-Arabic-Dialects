@@ -13218,8 +13218,8 @@
         "text": "شتاري؟",
         "english": "What's new?",
         "standard": "ما الجديد؟",
-        "noteAr": "أشهر سؤال حساني عن الأخبار، أصله «شنو طرأ»",
-        "note": "The famous Hassaniya 'what's new?', from 'what happened'",
+        "noteAr": "سؤال حساني عن الأخبار، أصله «شنو طرأ»",
+        "note": "The Hassaniya 'what's new?', from 'what happened'",
         "example": "السلام عليكم، شتاري؟",
         "concept": "whats_up"
       },
@@ -13238,8 +13238,8 @@
         "text": "فيسع",
         "english": "Quickly",
         "standard": "بسرعة",
-        "noteAr": "أصلها «في الساعة»، ومشهورة في موريتانيا",
-        "note": "From 'in the hour'; well known in Mauritania",
+        "noteAr": "أصلها «في الساعة»",
+        "note": "From 'in the hour'",
         "example": "جي فيسع، الناس تستنّى",
         "concept": "fast"
       },
@@ -13257,9 +13257,9 @@
         "text": "أتاي",
         "english": "Tea",
         "standard": "شاي",
-        "noteAr": "الشاي الموريتاني بيتقدّم تلات كاسات، وكل كاس ليه طعم",
-        "note": "Mauritanian tea comes in three glasses, each with its own taste",
-        "example": "الكاس الثالث من أتاي أحلى واحد",
+        "noteAr": "الشاي الموريتاني، بيتشرب في كاسات صغيرة على مدار اليوم",
+        "note": "Mauritanian tea, drunk in small glasses through the day",
+        "example": "أتاي بعد الغدا عادة عندنا",
         "concept": "tea"
       },
       {
@@ -13267,8 +13267,8 @@
         "text": "مرحبا",
         "english": "Welcome",
         "standard": "أهلًا بك",
-        "noteAr": "ترحيب بالضيف، والكرم البدوي جزء من الحياة",
-        "note": "A welcome for a guest; Bedouin hospitality is a way of life",
+        "noteAr": "ترحيب بالضيف",
+        "note": "A welcome for a guest",
         "example": "مرحبا بيك، تفضّل أتاي",
         "concept": "welcome"
       },
@@ -13277,8 +13277,8 @@
         "text": "ألا الخير",
         "english": "Only good",
         "standard": "لا شيء إلا الخير",
-        "noteAr": "الردّ الحساني المشهور على «شتاري؟»",
-        "note": "The famous Hassaniya reply to 'shtari?'",
+        "noteAr": "الردّ الحساني على «شتاري؟»",
+        "note": "The Hassaniya reply to 'shtari?'",
         "example": "شتاري؟ ألا الخير",
         "concept": "how_is_it_going"
       },
@@ -13307,8 +13307,8 @@
         "text": "اشحالك",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "التحية الحسانية الأصلية، تسمعها في كل لقاء",
-        "note": "The original Hassaniya greeting, heard at every meeting",
+        "noteAr": "تحية حسانية",
+        "note": "A Hassaniya greeting",
         "example": "اشحالك يا ولد بلدي؟",
         "concept": "how_are_you"
       },
@@ -13464,9 +13464,21 @@
         "text": "كيفة",
         "english": "Kiffa",
         "standard": "كيفة",
-        "noteAr": "كيفة، عاصمة ولاية العصابة، معروفة بخرز كيفة التقليدي",
-        "note": "Kiffa, capital of Assaba, is famous for its traditional Kiffa beads",
-        "example": "خرز كيفة معروف في كل موريتانيا"
+        "noteAr": "كيفة عاصمة ولاية العصابة، ومنها جاء اسم خرز كيفة الزجاجي",
+        "note": "Kiffa, the capital of Assaba, gives its name to the powdered-glass Kiffa beads made there",
+        "example": "خرز كيفة من صنع نساء كيفة",
+        "noteSources": [
+          {
+            "title": "Mauritanian Ministry of Culture: Kiffa",
+            "titleAr": "وزارة الثقافة: كيفة من مركز إداري صغير إلى ثالث أكبر مدينة بالبلاد",
+            "url": "https://www.culture.gov.mr/index.php/ar/node/96"
+          },
+          {
+            "title": "Ornament Magazine bead dictionary: Kiffa beads",
+            "titleAr": "قاموس الخرز في مجلة أورنمنت: خرز كيفة",
+            "url": "https://www.ornamentmagazine.org/bead-dictionary-k"
+          }
+        ]
       },
       {
         "id": "famous.nema",
