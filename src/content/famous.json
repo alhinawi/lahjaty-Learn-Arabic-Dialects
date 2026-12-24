@@ -13319,7 +13319,19 @@
         "standard": "شنقيط",
         "noteAr": "مدينة المكتبات القديمة في الصحرا الموريتانية، تراث عالمي ومنارة العلم",
         "note": "Chinguetti, the desert library city of Mauritania, is a UNESCO site famed for its ancient manuscripts",
-        "example": "شنقيط كانت محطة قوافل الحج والعلم"
+        "example": "شنقيط كانت محطة قوافل الحج والعلم",
+        "noteSources": [
+          {
+            "title": "UNESCO: the desert libraries of Mauritania",
+            "titleAr": "اليونسكو: مكتبات الصحراء في موريتانيا",
+            "url": "https://www.unesco.org/en/culture-emergencies/heritage-emergency-fund/connecting-generations-through-safeguarding-and-enhancing-protection-desert-libraries-mauritania"
+          },
+          {
+            "title": "Al Jazeera: the Chinguetti manuscripts",
+            "titleAr": "الجزيرة: مخطوطات شنقيط في موريتانيا",
+            "url": "https://www.aljazeera.net/culture/2023/3/25/%d9%85%d8%ae%d8%b7%d9%88%d8%b7%d8%a7%d8%aa-%d8%b4%d9%86%d9%82%d9%8a%d8%b7-%d9%81%d9%8a-%d9%85%d9%88%d8%b1%d9%8a%d8%aa%d8%a7%d9%86%d9%8a%d8%a7-%d9%83%d9%86%d8%b2-%d8%ab%d9%85%d9%8a%d9%86"
+          }
+        ]
       },
       {
         "id": "famous.ouadane",
@@ -13328,25 +13340,61 @@
         "standard": "وادان",
         "noteAr": "مدينة القوافل القديمة في آدرار، أطلالها الحجرية تراث عالمي مثل شنقيط",
         "note": "Ouadane in the Adrar is an ancient caravan town whose stone ruins are UNESCO-listed, like Chinguetti",
-        "example": "وادان كانت محطة قوافل الملح والذهب"
+        "example": "وادان كانت محطة رئيسية لقوافل التجارة في الصحراء",
+        "noteSources": [
+          {
+            "title": "UNESCO: Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata",
+            "titleAr": "اليونسكو: قصور وادان وشنقيط وتشيت وولاتة القديمة",
+            "url": "https://whc.unesco.org/en/list/750/"
+          },
+          {
+            "title": "Al Jazeera: the historic city of Ouadane",
+            "titleAr": "الجزيرة: مدينة وادان التاريخية",
+            "url": "https://www.aljazeera.net/encyclopedia/2023/1/5/%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d9%88%d8%a7%d8%af%d8%a7%d9%86-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a%d8%a9-%d9%85%d9%86-%d9%81%d8%aa%d9%88%d8%ad%d8%a7%d8%aa-%d8%b9%d9%82%d8%a8%d8%a9"
+          }
+        ]
       },
       {
         "id": "famous.nouakchott",
         "text": "نواكشوط",
         "english": "Nouakchott",
         "standard": "نواكشوط",
-        "noteAr": "نواكشوط العاصمة على الأطلسي، أكبر مدن موريتانيا وسوقها الكبير",
-        "note": "Nouakchott on the Atlantic is Mauritania's capital and largest city, with its big central market",
-        "example": "سوق نواكشوط الكبير اسمه الكبيتال"
+        "noteAr": "نواكشوط العاصمة على الأطلسي، أكبر مدن موريتانيا، وسوقها النابض",
+        "note": "Nouakchott on the Atlantic is Mauritania's capital and largest city, with its busy market",
+        "example": "نواكشوط ما كانت قبل الخمسينيات غير قرية صغيرة",
+        "noteSources": [
+          {
+            "title": "Al Jazeera: Nouakchott, the Mauritanian capital",
+            "titleAr": "الجزيرة: العاصمة الموريتانية نواكشوط",
+            "url": "https://www.aljazeera.net/news/2011/4/10/%d8%a7%d9%84%d8%b9%d8%a7%d8%b5%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b1%d9%8a%d8%aa%d8%a7%d9%86%d9%8a%d8%a9-%d9%86%d9%88%d8%a7%d9%83%d8%b4%d9%88%d8%b7"
+          },
+          {
+            "title": "Mauritanian National Tourist Office: Nouakchott",
+            "titleAr": "المكتب الوطني للسياحة: انواكشوط",
+            "url": "https://visitmauritania.com/ar/%d8%a7%d9%86%d9%88%d8%a7%d9%83%d8%b4%d9%88%d8%b7/"
+          }
+        ]
       },
       {
         "id": "famous.banc_darguin",
         "text": "حوض أركين",
         "english": "Banc d'Arguin",
         "standard": "حوض أركين",
-        "noteAr": "محمية حوض أركين على الأطلسي، من أكبر محميات الطيور المهاجرة في أفريقيا، مسجلة في اليونسكو",
-        "note": "Banc d'Arguin on the Atlantic is among Africa's biggest migratory-bird sanctuaries, a UNESCO site",
-        "example": "حوض أركين مليان طيور وسمك"
+        "noteAr": "محمية حوض أركين على الأطلسي، محطة كبرى لملايين الطيور المهاجرة، مسجلة في اليونسكو",
+        "note": "Banc d'Arguin on the Atlantic is a major stopover for millions of migratory birds and a UNESCO natural site",
+        "example": "حوض أركين مليان طيور وسمك",
+        "noteSources": [
+          {
+            "title": "UNESCO: Banc d'Arguin National Park",
+            "titleAr": "اليونسكو: المنتزه الوطني بانك دارغوين",
+            "url": "https://whc.unesco.org/en/list/506/"
+          },
+          {
+            "title": "Al Jazeera: Banc d'Arguin",
+            "titleAr": "الجزيرة: حوض آرغين ثروة موريتانيا",
+            "url": "https://www.aljazeera.net/climate/2023/8/30/%d8%ad%d9%88%d8%b6-%d8%a2%d8%b1%d8%ba%d9%8a%d9%86-%d8%ab%d8%b1%d9%88%d8%a9-%d8%b7%d8%a8%d9%8a%d8%b9%d9%8a%d8%a9-%d8%a2%d8%b3%d8%b1%d8%a9-%d8%b9%d9%86%d8%af-%d9%85%d9%84%d8%aa%d9%82%d9%89"
+          }
+        ]
       },
       {
         "id": "famous.oualata",
@@ -13355,7 +13403,19 @@
         "standard": "ولاتة",
         "noteAr": "ولاتة، مدينة قديمة في الحوض الشرقي، مسجلة في اليونسكو مع شنقيط ووادان",
         "note": "Oualata is an ancient town in the Hodh Ech Chargui, UNESCO-listed with Chinguetti and Ouadane",
-        "example": "ولاتة من مدن الباظور القديمة"
+        "example": "ولاتة من مدن الباظور القديمة",
+        "noteSources": [
+          {
+            "title": "UNESCO: Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata",
+            "titleAr": "اليونسكو: قصور وادان وشنقيط وتشيت وولاتة القديمة",
+            "url": "https://whc.unesco.org/en/list/750/"
+          },
+          {
+            "title": "Mauritanian News Agency: Oualata, a historic city",
+            "titleAr": "الوكالة الموريتانية للأنباء: مدينة ولاته حاضرة التاريخ",
+            "url": "https://www.ami.mr/archives/95652"
+          }
+        ]
       },
       {
         "id": "famous.atar",
