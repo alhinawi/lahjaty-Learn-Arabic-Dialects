@@ -12817,8 +12817,8 @@
         "text": "شن حالك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "أشهر سؤال ليبي، وغالبًا بيتكرّر",
-        "note": "The famous Libyan greeting, often repeated",
+        "noteAr": "التحية الليبية، وغالبًا بتتكرر",
+        "note": "The Libyan greeting, often repeated",
         "example": "شن حالك؟ شن أحوالك؟",
         "concept": "how_are_you"
       },
@@ -12827,8 +12827,8 @@
         "text": "هلبة",
         "english": "A lot",
         "standard": "كثيرًا",
-        "noteAr": "أشهر كلمة ليبية للكمية",
-        "note": "The best-known Libyan word for lots",
+        "noteAr": "الكلمة الليبية للكمية",
+        "note": "The Libyan word for lots",
         "example": "فيه ناس هلبة في السوق",
         "concept": "alot"
       },
@@ -12847,8 +12847,8 @@
         "text": "باهي",
         "english": "Okay / Good",
         "standard": "حسنًا",
-        "noteAr": "موافقة ومدح مشهور في ليبيا",
-        "note": "A well-known Libyan okay and praise",
+        "noteAr": "موافقة ومدح بالليبي",
+        "note": "A Libyan yes, and praise",
         "example": "باهي، نتقابلوا بكرة",
         "concept": "okay"
       },
@@ -12867,8 +12867,8 @@
         "text": "يا راجل",
         "english": "Hey man",
         "standard": "يا رجل",
-        "noteAr": "نداء معتاد بين الرجال",
-        "note": "A usual call between men",
+        "noteAr": "نداء بين الرجال",
+        "note": "A call between men",
         "example": "يا راجل وينك من زمان؟",
         "concept": "buddy"
       },
@@ -12907,8 +12907,8 @@
         "text": "شاهي",
         "english": "Tea",
         "standard": "شاي",
-        "noteAr": "الشاهي الأحمر بالرغوة جزء من كل قعدة ليبية",
-        "note": "Strong red tea with foam is part of every Libyan gathering",
+        "noteAr": "شاي أحمر بالرغوة، بيتشرب في القعدات الليبية",
+        "note": "Strong red tea with foam, drunk at Libyan gatherings",
         "example": "نشربوا شاهي أحمر بعد الغدا",
         "concept": "tea"
       },
@@ -12917,9 +12917,21 @@
         "text": "البازين",
         "english": "Libyan barley dough dish",
         "standard": "طبق البازين الليبي",
-        "noteAr": "أشهر طبق ليبي، عجينة الشعير مع المرق في نص الطبق",
-        "note": "Libya's most famous dish: barley dough with sauce in the middle",
-        "example": "البازين يوم الجمعة عندنا عادة."
+        "noteAr": "البازين طبق ليبي تقليدي، عجينة الشعير مع المرق",
+        "note": "Bazin is a traditional Libyan dish of barley dough served with sauce",
+        "example": "البازين يوم الجمعة عندنا عادة",
+        "noteSources": [
+          {
+            "title": "Al Jazeera: bazin, a heritage dish and a symbol of Libyans' solidarity in Ramadan",
+            "titleAr": "الجزيرة نت: البازين.. وجبة تراثية وعنوان لتكافل الليبيين في رمضان",
+            "url": "https://www.aljazeera.net/culture/2025/3/17/%d8%a7%d9%84%d8%a8%d8%a7%d8%b2%d9%8a%d9%86-%d9%88%d8%ac%d8%a8%d8%a9-%d8%aa%d8%b1%d8%a7%d8%ab%d9%8a%d8%a9-%d9%88%d8%b9%d9%86%d9%88%d8%a7%d9%86-%d9%84%d8%aa%d9%83%d8%a7%d9%81%d9%84"
+          },
+          {
+            "title": "Al Arabiya: traditional Ramadan foods in Libya",
+            "titleAr": "العربية: مأكولات رمضان التقليدية تتحدى الأزمة المعيشية في ليبيا",
+            "url": "https://www.alarabiya.net/north-africa/2024/03/21/-%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AA%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D9%8A%D8%A9-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7"
+          }
+        ]
       },
       {
         "id": "famous.red_castle",
