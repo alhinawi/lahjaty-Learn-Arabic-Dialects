@@ -13422,9 +13422,21 @@
         "text": "أطار",
         "english": "Atar",
         "standard": "أطار",
-        "noteAr": "أطار، بوابة آدرار وواحتها الكبيرة في موريتانيا",
-        "note": "Atar is the gateway to the Adrar and its big oasis in Mauritania",
-        "example": "أطار سوقها سوق الباظور القديم"
+        "noteAr": "أطار عاصمة ولاية آدرار، مدينة واحة على هضبة آدرار",
+        "note": "Atar is the capital of the Adrar region and an oasis town on its plateau",
+        "example": "أطار عاصمة آدرار، وفيها واحة ونخيل",
+        "noteSources": [
+          {
+            "title": "Mauritanian Ministry of Culture: Atar",
+            "titleAr": "وزارة الثقافة: أطار مدينة الأولياء والمقاومة",
+            "url": "https://www.culture.gov.mr/ar/node/117"
+          },
+          {
+            "title": "Mauritanian National Tourist Office: Atar",
+            "titleAr": "المكتب الوطني للسياحة: أطار",
+            "url": "https://visitmauritania.com/ar/%D8%A3%D8%B7%D8%A7%D8%B1/"
+          }
+        ]
       },
       {
         "id": "famous.tidjikja",
@@ -13433,7 +13445,19 @@
         "standard": "تجكجة",
         "noteAr": "تجكجة، عاصمة ولاية تكانت، واحة النخيل في وسط موريتانيا",
         "note": "Tidjikja is the capital of Tagant, a palm oasis in central Mauritania",
-        "example": "تمر تجكجة من أحسن التمور"
+        "example": "تجكجة فيها واحات نخيل في الوادي",
+        "noteSources": [
+          {
+            "title": "Mauritanian Ministry of Culture: Tagant's administrative divisions",
+            "titleAr": "وزارة الثقافة: التقسيم الإداري لولاية تكانت",
+            "url": "https://www.culture.gov.mr/ar/node/10"
+          },
+          {
+            "title": "Mauritanian National Tourist Office: Tidjikja",
+            "titleAr": "المكتب الوطني للسياحة: تجكجه",
+            "url": "https://visitmauritania.com/ar/%D8%AA%D8%AC%D9%83%D8%AC%D9%87/"
+          }
+        ]
       },
       {
         "id": "famous.kiffa",
@@ -13451,7 +13475,19 @@
         "standard": "نعمة",
         "noteAr": "نعمة، عاصمة ولاية الحوض الشرقي في جنوب شرق موريتانيا",
         "note": "Nema is the capital of Hodh Ech Chargui in southeastern Mauritania",
-        "example": "نعمة آخر مدينة كبيرة قبل الحدود مع مالي"
+        "example": "نعمة عاصمة الحوض الشرقي وقريبة من الحدود مع مالي",
+        "noteSources": [
+          {
+            "title": "Mauritanian Ministry of Culture: Hodh Ech Chargui",
+            "titleAr": "وزارة الثقافة: مقاطعات وبلديات الحوض الشرقي",
+            "url": "https://www.culture.gov.mr/ar/node/86"
+          },
+          {
+            "title": "Mauritanian News Agency: Nema today and tomorrow",
+            "titleAr": "الوكالة الموريتانية للأنباء: مدينة النعمة الحاضر والمستقبل",
+            "url": "https://www.ami.mr/archives/115379"
+          }
+        ]
       }
     ],
     "cnl": [
