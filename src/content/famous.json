@@ -12926,9 +12926,21 @@
         "text": "السرايا الحمراء",
         "english": "the Red Castle (Assaraya Alhamra)",
         "standard": "السرايا الحمراء",
-        "noteAr": "قلعة طرابلس الكبيرة على البحر، أشهر معلم في العاصمة الليبية",
-        "note": "The Red Castle is Tripoli's iconic fortress on the seafront, overlooking the old medina",
-        "example": "السرايا الحمراء في قلب طرابلس"
+        "noteAr": "السرايا الحمراء قلعة طرابلس على الميناء، مبنية في سور المدينة القديمة",
+        "note": "The Red Castle is Tripoli's fortress on the harbour, built into the old city wall",
+        "example": "السرايا الحمراء في قلب طرابلس",
+        "noteSources": [
+          {
+            "title": "Libyan News Agency: the Red Castle, one of Tripoli's landmarks",
+            "titleAr": "وكالة الأنباء الليبية: السرايا الحمراء من أهم معالم مدينة طرابلس",
+            "url": "https://lana.gov.ly/post.php?id=93915&lang=ar"
+          },
+          {
+            "title": "Archnet: Saraya al-Hamra, Tripoli",
+            "titleAr": "أركنت: السرايا الحمراء في طرابلس",
+            "url": "https://www.archnet.org/sites/3504"
+          }
+        ]
       },
       {
         "id": "famous.old_town_tripoli",
@@ -12944,9 +12956,21 @@
         "text": "صبراتة",
         "english": "Sabratha",
         "standard": "صبراتة",
-        "noteAr": "مدينة أثرية رومانية غرب طرابلس، مسرحها من أجمل مسارح العالم القديم",
-        "note": "Sabratha west of Tripoli is a Roman city whose theatre is among the finest of the ancient world",
-        "example": "مسرح صبراتة على البحر مباشرة"
+        "noteAr": "صبراتة مدينة رومانية على الساحل الليبي، أعيد بناؤها في القرنين الثاني والثالث الميلاديين",
+        "note": "Sabratha is a Roman city on the Libyan coast, rebuilt in the 2nd and 3rd centuries",
+        "example": "صبراتة فيها آثار رومانية على البحر",
+        "noteSources": [
+          {
+            "title": "UNESCO: Archaeological Site of Sabratha",
+            "titleAr": "اليونسكو: موقع صبراتة الأثري",
+            "url": "https://whc.unesco.org/en/list/184/"
+          },
+          {
+            "title": "Libyan Ministry of Tourism: Sabratha",
+            "titleAr": "وزارة السياحة الليبية: صبراتة قصة تُروى على وقع الموج",
+            "url": "https://tourism.gov.ly/landmarks/%D8%B5%D8%A8%D8%B1%D8%A7%D8%AA%D8%A9-%D9%82%D8%B5%D8%A9-%D8%AA%D9%8F%D8%B1%D9%88%D9%89-%D8%B9%D9%84%D9%89-%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%85%D9%88%D8%AC/"
+          }
+        ]
       },
       {
         "id": "famous.zuwara",
@@ -12964,16 +12988,40 @@
         "standard": "غدامس",
         "noteAr": "غدامس، لؤلؤة الصحراء، مدينة قديمة مسقوفة مسجلة في اليونسكو",
         "note": "Ghadames, the pearl of the desert, is an ancient covered town on the UNESCO list",
-        "example": "غدامس بيوتها مسقوفة من الحر"
+        "example": "غدامس أزقتها مسقوفة",
+        "noteSources": [
+          {
+            "title": "UNESCO: Old Town of Ghadames",
+            "titleAr": "اليونسكو: مدينة غدامس القديمة",
+            "url": "https://whc.unesco.org/en/list/362/"
+          },
+          {
+            "title": "ALECSO: Ghadames, Libya",
+            "titleAr": "المنظمة العربية للتربية والثقافة والعلوم: مدينة غدامس - ليبيا",
+            "url": "https://www.alecso.org/nsite/ar/component/content/article/3688-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%BA%D8%AF%D8%A7%D9%85%D8%B3-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7?Itemid=101&catid=90"
+          }
+        ]
       },
       {
         "id": "famous.leptis",
         "text": "لبدة",
         "english": "Leptis Magna",
         "standard": "لبدة الكبرى",
-        "noteAr": "لبدة الكبرى قرب الخمس، مدينة رومانية كاملة، من أعظم آثار ليبيا",
-        "note": "Leptis Magna near Khoms is a complete Roman city, among Libya's greatest ruins",
-        "example": "مسرح لبدة لسه واقف من زمن الرومان"
+        "noteAr": "لبدة الكبرى على الساحل الليبي، من أبرز المدن الأثرية الرومانية",
+        "note": "Leptis Magna on the Libyan coast is one of the most prominent Roman archaeological cities",
+        "example": "لبدة فيها آثار رومانية محفوظة",
+        "noteSources": [
+          {
+            "title": "UNESCO: Archaeological Site of Leptis Magna",
+            "titleAr": "اليونسكو: موقع لبدة ماغنا الأثري",
+            "url": "https://whc.unesco.org/en/list/183/"
+          },
+          {
+            "title": "Libyan Ministry of Tourism: the Leptis Magna site",
+            "titleAr": "وزارة السياحة الليبية: موقع لبدة الأثري",
+            "url": "https://tourism.gov.ly/landmarks/%D8%A7%D8%AB%D8%A7%D8%B1-%D9%84%D8%A8%D8%AF%D8%A9/"
+          }
+        ]
       },
       {
         "id": "famous.misrata",
