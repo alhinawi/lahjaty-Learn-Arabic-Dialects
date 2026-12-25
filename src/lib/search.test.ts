@@ -83,3 +83,16 @@ describe('regional-word coverage', () => {
     expect(regionalMatchGroups(hit)).toEqual(['yemen'])
   })
 })
+
+describe('famous phrase aliases', () => {
+  it('finds a card by an alternate spelling of its headword', () => {
+    const hits = search('نجامينا')
+    const hit = hits.find((h) => h.kind === 'famous' && h.phrase.id === 'famous.ndjamena')
+    expect(hit).toBeDefined()
+    expect(hit && hit.kind === 'famous' && hit.dialectId).toBe('chd')
+  })
+  it('still finds the same card by its headword', () => {
+    const hits = search('نجمينا')
+    expect(hits.some((h) => h.kind === 'famous' && h.phrase.id === 'famous.ndjamena')).toBe(true)
+  })
+})

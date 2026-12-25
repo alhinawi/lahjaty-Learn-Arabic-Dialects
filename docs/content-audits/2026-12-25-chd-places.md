@@ -51,3 +51,14 @@ source at most so far and stay uncited rather than carrying a single citation.
 - `eslint`: clean
 - `tsc --noEmit`: clean
 - `vitest`: full suite green on the head of this branch
+
+## Follow-up: the alternate spelling stays findable
+
+Merging `ndjamena` and `njamena` left one card with one headword. People search the other
+spelling just as often, so `FamousPhrase` gained an optional `aliases` list: search aliases, never
+the headword. `famous.ndjamena` now carries `aliases: ["نجامينا"]`, `search()` indexes the aliases
+with the card's dialect, and the card shows them under the headword as "وتتكتب كذلك / Also spelled".
+`src/lib/search.test.ts` covers both directions: `نجامينا` and `نجمينا` each return the card.
+
+The same treatment applies to any other duplicate-spelling pair found later: one card, both
+spellings findable.
