@@ -15,6 +15,7 @@ import { useName, useT } from '../lib/i18n'
 import { searchDictionary, useAllEntries } from '../lib/dictionary'
 import type { DictHit } from '../lib/dictionary'
 import { hitTitle, regionalMatchGroups, regionLabel, search } from '../lib/search'
+import HitSubtitle from '../components/HitSubtitle'
 import type { SearchHit } from '../lib/search'
 import { variantsByDialect } from '../lib/conceptVariants'
 import { famousEntryHref } from '../lib/famousLinks'
@@ -101,10 +102,7 @@ function ResultCard({ hit }: { hit: SearchHit }) {
     <article className="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm">
       <header className="mb-2">
         <h2 className="text-base font-bold text-slate-900">{hitTitle(hit, lang)}</h2>
-        <p className="text-xs text-slate-500">
-          {english && <span dir="ltr">{english}</span>}
-          {standard && lang === 'en' && <span dir="rtl" lang="ar" className="ms-2">{standard}</span>}
-        </p>
+        <HitSubtitle english={english} standard={standard} lang={lang} />
         {matchedRegions.length > 0 && (
           <p className="mt-2 rounded-xl bg-brand-50 px-2.5 py-2 text-xs text-brand-800">
             <bdi dir="rtl" lang="ar" className="dialect-text font-bold">{hit.matched}</bdi>
