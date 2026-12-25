@@ -1542,7 +1542,6 @@
         "standard": "بلبيس",
         "noteAr": "فيها جامع سادات قريش، اللي كتير من المؤرخين بيعتبروه أول مسجد في مصر، ومئذنته مسجلة أثر من سنة 1951",
         "note": "Home to the Sadat Quraish mosque, which many historians consider the first mosque in Egypt; its minaret has been a listed monument since 1951",
-        "example": "بلبيس فيها جامع سادات قريش",
         "noteSources": [
           {
             "title": "Egyptian Ministry of Awqaf: Sadat Quraish mosque",
@@ -2015,7 +2014,6 @@
         "standard": "ميت أبو الكوم",
         "noteAr": "ميت أبو الكوم، قرية في المنوفية اتولد فيها الرئيس أنور السادات",
         "note": "Mit Abu El-Kom is a village in Monufia where President Anwar Sadat was born",
-        "example": "أنور السادات اتولد في ميت أبو الكوم",
         "noteSources": [
           {
             "title": "State Information Service: Anwar al-Sadat (1918-1981)",
@@ -2057,7 +2055,6 @@
         "standard": "شبين الكوم",
         "noteAr": "شبين الكوم، عاصمة محافظة المنوفية",
         "note": "Shebin El-Kom is the capital of Monufia Governorate",
-        "example": "شبين الكوم عاصمة المنوفية",
         "noteSources": [
           {
             "title": "State Information Service: Menoufia Governorate",
@@ -2120,7 +2117,6 @@
         "standard": "منوف",
         "noteAr": "منوف، مدينة في المنوفية كانت عاصمة المحافظة قبل شبين الكوم",
         "note": "Menouf is a city in Monufia that was the governorate capital before Shebin El-Kom",
-        "example": "منوف كانت عاصمة المنوفية زمان",
         "noteSources": [
           {
             "title": "Youm7: the Sidi Zowain mosque in the heart of Menouf, the governorate capital in the past",
@@ -2204,7 +2200,6 @@
         "standard": "بركة السبع",
         "noteAr": "بركة السبع، مدينة ومركز بمحافظة المنوفية، على طريق القاهرة إسكندرية الزراعي",
         "note": "Birket El-Sab is a town and district in Monufia Governorate, on the Cairo-Alexandria agricultural road",
-        "example": "بركة السبع على الطريق الزراعي",
         "noteSources": [
           {
             "title": "Al-Ahram: lighting maintenance on the Cairo-Alexandria agricultural road at Birket El-Sab, Monufia",
@@ -2504,7 +2499,6 @@
         "standard": "بسيون",
         "noteAr": "بسيون، مركز في الغربية، وفيه قرية صا الحجر الأثرية",
         "note": "Basyoun is a district in Gharbia, home to the ancient site at Sa El-Hagar",
-        "example": "آثار صا الحجر في مركز بسيون",
         "noteSources": [
           {
             "title": "State Information Service: Gharbia Governorate, the Sa El-Hagar site in Basyoun district",
@@ -2525,7 +2519,6 @@
         "standard": "قطور",
         "noteAr": "قطور مركز ومدينة في محافظة الغربية، واحد من مراكزها الثمانية",
         "note": "Qutur is a district and town in Gharbia Governorate, one of its eight districts",
-        "example": "قطور مركز من مراكز الغربية الثمانية",
         "noteSources": [
           {
             "title": "Al-Ahram: Qutur, one of Gharbia's eight districts",
@@ -2767,7 +2760,6 @@
         "standard": "رشيد",
         "noteAr": "رشيد في البحيرة، مدينة القلاع والمساجد والبيوت العثمانية على فرع النيل",
         "note": "Rosetta in Beheira is a town of Ottoman forts, mosques and houses on the Nile branch",
-        "example": "رشيد مدينة عريقة على النيل",
         "noteSources": [
           {
             "title": "Beheira Governorate: tourist sites, the Qaitbay fort and the Rosetta Stone in Rashid",
@@ -3162,7 +3154,6 @@
         "standard": "دمياط الجديدة",
         "noteAr": "دمياط الجديدة مدينة على ساحل البحر المتوسط، اتعملت بقرار جمهوري سنة 1980، وعلى حوالي 4.5 كم من ميناء دمياط",
         "note": "New Damietta is a city on the Mediterranean coast, created by decree in 1980 and about 4.5 km from Damietta port",
-        "example": "دمياط الجديدة قريبة من ميناء دمياط",
         "noteSources": [
           {
             "title": "New Urban Communities Authority: New Damietta",
@@ -4229,7 +4220,6 @@
         "standard": "رأس سدر",
         "noteAr": "راس سدر أول مدن جنوب سيناء جاي من القاهرة، ومصيف على خليج السويس",
         "note": "Ras Sedr is the first South Sinai town on the road from Cairo, a beach resort on the Gulf of Suez",
-        "example": "رأس سدر ساعتين من القاهرة",
         "noteSources": [
           {
             "title": "Cairo24: Ras Sedr, the first town of South Sinai",
@@ -4806,7 +4796,6 @@
         "standard": "باب الفرج",
         "noteAr": "باب الفرج من أبواب حلب التسعة، بشمال المدينة القديمة، انهدم سنة 1904 وصار الاسم لساحة ومفترق طرق مكانه",
         "note": "Bab al-Faraj was one of Aleppo's nine gates, on the north side of the old city; it was torn down in 1904 and the name passed to the square and junction there",
-        "example": "باب الفرج من أبواب حلب التسعة",
         "noteSources": [
           {
             "title": "Wikipedia: Bab al-Faraj (Aleppo)",
@@ -5052,7 +5041,6 @@
         "standard": "بعلبك",
         "noteAr": "بعلبك في البقاع، عُرفت قديمًا بهليوبوليس «مدينة الشمس»، وفيها من أكبر معابد الرومان وأحفظها، ومعبد باخوس فيها أكبر من البارثينون",
         "note": "Baalbek in the Beqaa, known in antiquity as Heliopolis, holds some of the largest and best-preserved Roman temples ever built; its Temple of Bacchus is larger than the Parthenon",
-        "example": "معبد باخوس في بعلبك أكبر من البارثينون",
         "noteSources": [
           {
             "title": "UNESCO: Baalbek",
@@ -5136,7 +5124,6 @@
         "standard": "صيدا",
         "noteAr": "قلعة صيدا البحرية بناها الصليبيون حوالي 1228 على صخرة في البحر نحو 80 متر من الشاطئ، لتحمي الميناء",
         "note": "Sidon's sea castle was built by the Crusaders around 1228 on a rock about 80 m offshore, to guard the harbour",
-        "example": "قلعة صيدا البحرية في قلب البحر",
         "noteSources": [
           {
             "title": "Archnet: Qala'at Saida al-Bahriyya",
@@ -5785,7 +5772,6 @@
         "standard": "سبسطية",
         "noteAr": "سبسطية، بلدة أثرية قرب نابلس، فيها شارع الأعمدة وآثار قديمة",
         "note": "Sebastia is an archaeological village near Nablus, with a colonnaded street and ancient ruins",
-        "example": "شارع الأعمدة في سبسطية",
         "noteSources": [
           {
             "title": "Wafa: Sebastia, a history that needs promoting",
@@ -6449,7 +6435,6 @@
         "standard": "ساحة التحرير",
         "noteAr": "ساحة التحرير في وسط بغداد، وفيها نصب الحرية اللي صممه جواد سليم واكتمل سنة 1961",
         "note": "Tahrir Square in central Baghdad holds the Freedom Monument, designed by Jawad Saleem and completed in 1961",
-        "example": "نصب الحرية في ساحة التحرير من رموز بغداد",
         "noteSources": [
           {
             "title": "Wikipedia: Freedom Monument (Baghdad)",
@@ -6470,7 +6455,6 @@
         "standard": "شارع الرشيد",
         "noteAr": "شارع الرشيد من شوارع بغداد التجارية القديمة، شُقّ في أواخر العهد العثماني وكان مركز التجارة في العاصمة",
         "note": "Al-Rashid Street is one of Baghdad's old commercial streets, laid out in the late Ottoman period, and was the trading heart of the capital",
-        "example": "شارع الرشيد قلب بغداد القديمة",
         "noteSources": [
           {
             "title": "Wikipedia: Al-Rashid Street, Baghdad",
@@ -7048,7 +7032,6 @@
         "standard": "الزبير",
         "noteAr": "الزبير جنوب البصرة، أسسها مهاجرون نجديون سنة 1003 هـ، وفيها قبر الزبير بن العوام، وصارت جزء من البصرة الكبيرة",
         "note": "Az Zubair, just south of Basra, was founded in 1003 AH as a Najdi settlement, holds the grave of Zubair ibn al-Awwam, and has merged into greater Basra",
-        "example": "الزبير صارت جزء من البصرة الكبيرة",
         "noteSources": [
           {
             "title": "Wikipedia: Az Zubayr",
@@ -7358,7 +7341,6 @@
         "standard": "سوق الزل",
         "noteAr": "سوق الزل في الرياض القديمة، سوق البشت والعود والتراث من 1901",
         "note": "Souk al-Zal in old Riyadh has sold bishts, oud and heritage goods since 1901",
-        "example": "البشت من سوق الزل",
         "noteSources": [
           {
             "title": "Wikipedia (ar): Souq al-Zal",
@@ -7985,8 +7967,7 @@
         "english": "Al-Aridhah",
         "standard": "العارضة",
         "noteAr": "العارضة، محافظة في منطقة جازان",
-        "note": "Al-Aridhah is a governorate in the Jizan region",
-        "example": "العارضة في منطقة جازان"
+        "note": "Al-Aridhah is a governorate in the Jizan region"
       }
     ],
     "shm": [
@@ -8166,7 +8147,6 @@
         "standard": "فيد",
         "noteAr": "فيد، بلدة أثرية شرق حايل، كانت محطة على طريق الحج بين الكوفة ومكة (درب زبيدة)",
         "note": "Faid is a historic town east of Ha'il, a stop on the pilgrimage road between Kufa and Makkah (Darb Zubaydah)",
-        "example": "فيد على درب زبيدة",
         "noteSources": [
           {
             "title": "Wikipedia (ar): Faid",
@@ -8514,7 +8494,6 @@
         "standard": "الأحمدي",
         "noteAr": "الأحمدي مدينة نفطية في جنوب الكويت، أنشأتها شركة نفط الكويت سنة 1946 لمساكن العاملين فيها",
         "note": "Ahmadi is an oil town in southern Kuwait, founded in 1946 by the Kuwait Oil Company to house its workers",
-        "example": "الأحمدي مدينة النفط في الكويت",
         "noteSources": [
           {
             "title": "UNESCO World Heritage Centre: Ahmadi Company Town",
@@ -9344,7 +9323,6 @@
         "standard": "شجرة الحياة",
         "noteAr": "شجرة عمرها أكثر من 400 سنة واقفة لحالها في صحرا البحرين، وما في مصدر ماي معروف قريب منها",
         "note": "Bahrain's Tree of Life has stood alone in the desert for over 400 years, with no known nearby water source",
-        "example": "شجرة الحياة من غرائب البحرين",
         "noteSources": [
           {
             "title": "Bahrain Tourism: Tree of Life",
@@ -9470,7 +9448,6 @@
         "standard": "الرفاع",
         "noteAr": "الرفاع، وفيها قلعة الشيخ سلمان بن أحمد الفاتح، بُنيت سنة 1812 وتطل على وادي الحنينية",
         "note": "Riffa holds Sheikh Salman bin Ahmed Al Fateh Fort, built in 1812 and overlooking Wadi Al-Hunainiyah",
-        "example": "قلعة الرفاع على حافة وادي الحنينية",
         "noteSources": [
           {
             "title": "Bahrain Tourism: Sheikh Salman Bin Ahmed Al-Fateh Fort",
@@ -9512,7 +9489,6 @@
         "standard": "سترة",
         "noteAr": "سترة، جزيرة جنوب المنامة فيها مصفاة النفط",
         "note": "Sitra is an island just south of Manama, home to Bahrain's oil refinery",
-        "example": "سترة فيها ميناء النفط",
         "noteSources": [
           {
             "title": "Wikipedia: Sitra",
@@ -10169,7 +10145,6 @@
         "standard": "البليد",
         "noteAr": "أرض البليد في صلالة، ميناء اللبان القديم، وهي أحد مواقع «أرض اللبان» المسجلة في اليونسكو",
         "note": "Al Baleed in Salalah was the old frankincense port and is one of the sites of the Land of Frankincense World Heritage listing",
-        "example": "في البليد متحف أرض اللبان",
         "noteSources": [
           {
             "title": "UNESCO: Land of Frankincense",
@@ -10376,7 +10351,6 @@
         "standard": "سوق الملح",
         "noteAr": "سوق الملح هو السوق الرئيسي في صنعاء القديمة، يمتد شمالًا من باب اليمن ويبيع البهارات والبن والخناجر الجنبية",
         "note": "Souk al-Milh, the Salt Market, is Old Sana'a's main souk, running north from Bab al-Yemen and selling spices, coffee and janbiya daggers",
-        "example": "سوق الملح أقدم سوق في صنعاء",
         "noteSources": [
           {
             "title": "EBSCO Research Starters: Sana'a, Yemen",
@@ -10397,7 +10371,6 @@
         "standard": "الجامع الكبير بصنعاء",
         "noteAr": "من أقدم جوامع الإسلام، في قلب صنعاء القديمة المسجلة في اليونسكو",
         "note": "The Great Mosque of Sana'a is among the oldest mosques in Islam, in the heart of the UNESCO-listed old city",
-        "example": "الجامع الكبير في قلب صنعاء القديمة",
         "noteSources": [
           {
             "title": "UNESCO: Old City of Sana'a (World Heritage List 385)",
@@ -10502,7 +10475,6 @@
         "standard": "قصر غمدان",
         "noteAr": "قصر غمدان قصر ملكي في صنعاء، أول ذكر له في النقوش من عهد الملك السبئي شعر أوتر في القرن الثالث الميلادي، وأطلاله كانت جنب الجامع الكبير",
         "note": "Ghumdan was a royal palace in Sana'a, first named in inscriptions from the reign of the Sabaean king Sha'r Awtar in the 3rd century CE, with its remains beside the Great Mosque",
-        "example": "مكان غمدان جنب الجامع الكبير في صنعاء القديمة",
         "noteSources": [
           {
             "title": "Ancient Arabia: Sanaa",
@@ -11067,8 +11039,7 @@
             "titleAr": "أركنت: المكلا",
             "url": "https://www.archnet.org/authorities/6451"
           }
-        ],
-        "example": "المكلا بوابة حضرموت على بحر العرب"
+        ]
       },
       {
         "id": "famous.sayun",
@@ -11612,7 +11583,6 @@
         "standard": "نجامينا عاصمة تشاد",
         "noteAr": "عاصمة تشاد وأكبر مدنها، على ضفة نهر شاري قبالة الكاميرون",
         "note": "Chad's capital and biggest city, on the Chari river facing Cameroon",
-        "example": "نجمينا على ضفة شاري",
         "noteSources": [
           {
             "title": "Al Jazeera: N'Djamena, the heart of Chad and the centre of its old civilisation",
@@ -11678,7 +11648,6 @@
         "standard": "أبشيه",
         "noteAr": "أبشيه عاصمة إقليم وداي في شرق تشاد، وكانت مقر سلطنة وداي",
         "note": "Abeche is the capital of Chad's eastern Ouaddai region and was the seat of the Ouaddai sultanate",
-        "example": "أبشيه بوابة شرق تشاد",
         "noteSources": [
           {
             "title": "Al Jazeera: Dar Ouaddai region in Chad, a place from which Islam and Arabic spread in central Africa",
@@ -11765,7 +11734,6 @@
         "standard": "أتي",
         "noteAr": "أتي، مدينة في وسط تشاد على نهر البطحاء، عاصمة إقليم البطحاء",
         "note": "Ati is a town in central Chad on the Batha river, capital of the Batha region",
-        "example": "أتي عاصمة إقليم البطحاء",
         "noteSources": [
           {
             "title": "Ahwal Chad: the president arrives in Batha, central Chad",
@@ -11786,7 +11754,6 @@
         "standard": "فايا لارجو",
         "noteAr": "فايا لارجو، مدينة واحة في شمال تشاد، عاصمة إقليم بوركو",
         "note": "Faya-Largeau is an oasis town in northern Chad and the capital of the Borkou region",
-        "example": "فايا لارجو عاصمة إقليم بوركو",
         "noteSources": [
           {
             "title": "Encyclopaedia Britannica: Faya",
@@ -12200,7 +12167,6 @@
         "standard": "تطوان",
         "noteAr": "مدينة أندلسية في شمال المغرب، ومدينتها القديمة مسجلة في تراث اليونسكو",
         "note": "An Andalusian city in northern Morocco whose old medina is UNESCO-listed",
-        "example": "تطوان مدينة أندلسية بامتياز",
         "noteSources": [
           {
             "title": "UNESCO World Heritage Centre: Medina of Tetouan (formerly Titawin)",
@@ -12281,7 +12247,6 @@
         "standard": "الناظور",
         "noteAr": "الناظور، مدينة على بحيرة مارشيكا في شمال شرق المغرب",
         "note": "Nador is a city on the Marchica lagoon in north-eastern Morocco",
-        "example": "الناظور على مارشيكا والبحر",
         "noteSources": [
           {
             "title": "Marchica Lagoon Development Agency: the site",
@@ -12549,7 +12514,6 @@
         "standard": "جامع كتشاوة",
         "noteAr": "جامع كتشاوة في أسفل القصبة، اتبنى سنة 1612، وتحوّل لكاتدرائية في العهد الفرنسي ورجع جامع سنة 1962",
         "note": "Ketchaoua Mosque in the lower Casbah was built in 1612, became a cathedral under French rule and was turned back into a mosque in 1962",
-        "example": "كتشاوة في قلب القصبة",
         "noteSources": [
           {
             "title": "Direction of Tourism and Handicrafts Algiers: Djamaa Ketchaoua",
@@ -12790,7 +12754,6 @@
         "standard": "جامع الزيتونة",
         "noteAr": "أقدم جامع في تونس العاصمة، في قلب المدينة العتيقة، وكان جامعة للعلم من قرون",
         "note": "The Zitouna Mosque in the heart of Tunis's old medina is the capital's oldest mosque and was a seat of learning for centuries",
-        "example": "الزيتونة قلب المدينة العتيقة",
         "noteSources": [
           {
             "title": "Agence de mise en valeur du patrimoine: az-Zaytuna Mosque",
@@ -13045,7 +13008,6 @@
         "standard": "السرايا الحمراء",
         "noteAr": "السرايا الحمراء قلعة طرابلس على الميناء، مبنية في سور المدينة القديمة",
         "note": "The Red Castle is Tripoli's fortress on the harbour, built into the old city wall",
-        "example": "السرايا الحمراء في قلب طرابلس",
         "noteSources": [
           {
             "title": "Libyan News Agency: the Red Castle, one of Tripoli's landmarks",
@@ -13368,7 +13330,6 @@
         "standard": "سوق الجريد",
         "noteAr": "سوق الجريد من أقدم معالم بنغازي، افتُتح سنة 1913 في العهد العثماني، ومن معالم المدينة القديمة",
         "note": "Souk el-Jarid is one of Benghazi's oldest landmarks, opened in 1913 under Ottoman rule and part of the old city",
-        "example": "سوق الجريد من أقدم أسواق بنغازي",
         "noteSources": [
           {
             "title": "An-Nahar: Benghazi's old Souk el-Jarid reopens, keeping its historic character",
@@ -13536,7 +13497,6 @@
         "standard": "القبة",
         "noteAr": "القبة، مدينة في الجبل الأخضر بين البيضاء ودرنة",
         "note": "Al-Qubbah is a Jabal al-Akhdar town between Bayda and Derna",
-        "example": "القبة في المنتصف بين البيضاء ودرنة",
         "noteSources": [
           {
             "title": "Journal of Tikrit University for Humanities: the strategic location of the Al-Qubbah municipality",
@@ -13648,7 +13608,6 @@
         "standard": "لا شيء إلا الخير",
         "noteAr": "الردّ الحساني على «شتاري؟»",
         "note": "The Hassaniya reply to 'shtari?'",
-        "example": "شتاري؟ ألا الخير",
         "concept": "how_is_it_going"
       },
       {
