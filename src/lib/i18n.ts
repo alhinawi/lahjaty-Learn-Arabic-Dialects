@@ -217,7 +217,6 @@ const ar = {
   searchBody: 'اكتب كلمة أو جملة وشاهدها بكل اللهجات جنبًا إلى جنب',
   searchCompare: 'افتح المقارنة',
   conceptOpen: 'صفحة المفهوم',
-  searchCount: '{n} نتيجة عن «{q}»',
   searchNone: 'لا نتائج عن «{q}». جرّب كلمة أخرى أو اكتبها بالإنجليزية.',
   egyptAbout: 'عن اللهجة في مصر',
   egyptLevelLanguage: 'لغة',
@@ -598,7 +597,6 @@ const en: Record<MessageKey, string> = {
   searchBody: 'Type a word or phrase and see it in every dialect side by side',
   searchCompare: 'Open in compare',
   conceptOpen: 'Concept page',
-  searchCount: '{n} results for “{q}”',
   searchNone: 'No results for “{q}”. Try another word or English.',
   egyptAbout: 'About it in Egypt',
   egyptLevelLanguage: 'Language',
@@ -772,6 +770,48 @@ export function translate(lang: Lang, key: MessageKey, vars?: Record<string, str
 export function useT() {
   const lang = useApp((s) => s.lang)
   return (key: MessageKey, vars?: Record<string, string | number>) => translate(lang, key, vars)
+}
+
+/** A count message, one string per plural category the language distinguishes. */
+export type PluralForms = { zero?: string; one: string; two?: string; few?: string; many?: string; other: string }
+
+const pluralAr: Record<'searchCount', PluralForms> = {
+  searchCount: {
+    zero: 'لا نتائج عن «{q}»',
+    one: 'نتيجة واحدة عن «{q}»',
+    two: 'نتيجتان عن «{q}»',
+    few: '{n} نتائج عن «{q}»',
+    many: '{n} نتيجة عن «{q}»',
+    other: '{n} نتيجة عن «{q}»',
+  },
+}
+
+const pluralEn: Record<'searchCount', PluralForms> = {
+  searchCount: {
+    one: '{n} result for “{q}”',
+    other: '{n} results for “{q}”',
+  },
+}
+
+export type PluralKey = keyof typeof pluralAr
+
+export const pluralMessages: Record<Lang, Record<PluralKey, PluralForms>> = { ar: pluralAr, en: pluralEn }
+
+/**
+ * Fills a count message with the form the language uses for `n`: English has one and other,
+ * Arabic also has zero, two, few (3-10) and many (11-99), so "1 نتيجة" and "نتيجتان" are wrong.
+ */
+export function translatePlural(lang: Lang, key: PluralKey, n: number, vars: Record<string, string | number> = {}): string {
+  const forms = pluralMessages[lang][key]
+  const category = new Intl.PluralRules(lang).select(n) as keyof PluralForms
+  let s = forms[category] ?? forms.other
+  for (const [k, v] of Object.entries({ n, ...vars })) s = s.replaceAll(`{${k}}`, String(v))
+  return s
+}
+
+export function usePlural() {
+  const lang = useApp((s) => s.lang)
+  return (key: PluralKey, n: number, vars?: Record<string, string | number>) => translatePlural(lang, key, n, vars)
 }
 
 /** Picks the Arabic or English field of a named item. */

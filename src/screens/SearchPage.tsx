@@ -11,7 +11,7 @@ import { useRouter, useSearchParams } from 'next/navigation'
 import PlayButton from '../components/PlayButton'
 import SearchBox from '../components/SearchBox'
 import { dialectsByRegion, dialectsInGroup, famousByConcept, getConcept, getDialect, groupWords, STANDARD_ID } from '../lib/content'
-import { useName, useT } from '../lib/i18n'
+import { useName, usePlural, useT } from '../lib/i18n'
 import { searchDictionary, useAllEntries } from '../lib/dictionary'
 import type { DictHit } from '../lib/dictionary'
 import { hitTitle, regionalMatchGroups, regionLabel, search } from '../lib/search'
@@ -202,12 +202,14 @@ function DictResult({ hit }: { hit: DictHit }) {
 
 export default function SearchPage() {
   const t = useT()
+  const tn = usePlural()
   const router = useRouter()
   const params = useSearchParams() ?? new URLSearchParams()
   const q = params.get('q') ?? ''
   const hits = useMemo(() => search(q, 20), [q])
   const { entries, failed, retry } = useAllEntries(!!q.trim())
   const dictHits = useMemo(() => (entries && q.trim() ? searchDictionary(entries, q, 8) : []), [entries, q])
+  const total = hits.length + dictHits.length
 
   return (
     <div className="space-y-4">
@@ -219,7 +221,7 @@ export default function SearchPage() {
       {q.trim() && failed && <DictionaryLoadError onRetry={retry} />}
       {q && (
         <p className="text-sm text-slate-600" aria-live="polite">
-          {hits.length + dictHits.length ? t('searchCount', { n: hits.length + dictHits.length, q }) : entries ? t('searchNone', { q }) : failed ? t('dictLoadFailed') : t('dictLoading')}
+          {total ? tn('searchCount', total, { q }) : entries ? t('searchNone', { q }) : failed ? t('dictLoadFailed') : t('dictLoading')}
         </p>
       )}
       <div className="space-y-3">
