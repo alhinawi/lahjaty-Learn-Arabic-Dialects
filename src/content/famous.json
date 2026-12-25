@@ -11610,54 +11610,105 @@
         "text": "نجمينا",
         "english": "N'Djamena, the capital",
         "standard": "نجامينا عاصمة تشاد",
-        "noteAr": "عاصمة تشاد وأكبر مدنها، على ضفة نهر شاري",
-        "note": "Chad's capital and biggest city, on the Chari river",
-        "example": "أهلي ساكنين في نجمينا من زمان."
+        "noteAr": "عاصمة تشاد وأكبر مدنها، على ضفة نهر شاري قبالة الكاميرون",
+        "note": "Chad's capital and biggest city, on the Chari river facing Cameroon",
+        "example": "نجمينا على ضفة شاري",
+        "noteSources": [
+          {
+            "title": "Al Jazeera: N'Djamena, the heart of Chad and the centre of its old civilisation",
+            "titleAr": "الجزيرة نت: إنجمينا.. قلب تشاد ومركز حضارتها وتاريخها العريق",
+            "url": "https://www.aljazeera.net/encyclopedia/2024/4/10/%D8%A5%D9%86%D8%AC%D9%85%D9%8A%D9%86%D8%A7-%D9%82%D9%84%D8%A8-%D8%AA%D8%B4%D8%A7%D8%AF-%D9%88%D9%85%D8%B1%D9%83%D8%B2-%D8%AD%D8%B6%D8%A7%D8%B1%D8%AA%D9%87%D8%A7"
+          },
+          {
+            "title": "France 24: Adil Qastal's diary from Chad, the Boko Haram threat on the bank of the Chari",
+            "titleAr": "فرانس 24: يوميات عادل قسطل من تشاد - خطر بوكو حرام على ضفة نهر شاري",
+            "url": "https://www.france24.com/ar/20150209-%D8%AA%D8%B4%D8%A7%D8%AF-%D8%A8%D9%88%D9%83%D9%88-%D8%AD%D8%B1%D8%A7%D9%85-%D9%86%D9%87%D8%B1-%D8%B4%D8%A7%D8%B1%D9%8A-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D9%86%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D8%A7-%D9%82%D8%B3%D8%B7%D9%84"
+          }
+        ]
       },
       {
         "id": "famous.lake_chad",
         "text": "بحيرة تشاد",
         "english": "Lake Chad",
         "standard": "بحيرة تشاد",
-        "noteAr": "البحيرة اللي الدولة اتسمت على اسمها، مصدر رزق لملايين الناس",
-        "note": "Lake Chad gave the country its name and supports millions of people across four countries",
-        "example": "الصيادين عايشين على بحيرة تشاد"
+        "noteAr": "بحيرة تشاد اللي الدولة اتسمت على اسمها، تتشاركها أربع دول ويعيش منها ملايين",
+        "note": "Lake Chad gave the country its name and is shared by Chad, Cameroon, Niger and Nigeria, supporting millions of people",
+        "example": "الصيادين عايشين على بحيرة تشاد",
+        "noteSources": [
+          {
+            "title": "Al Jazeera: Lake Chad, threatened by drought with disappearance",
+            "titleAr": "الجزيرة نت: بحيرة تشاد.. الجفاف يهددها بالاختفاء",
+            "url": "https://www.aljazeera.net/encyclopedia/2017/3/6/%d8%a8%d8%ad%d9%8a%d8%b1%d8%a9-%d8%aa%d8%b4%d8%a7%d8%af-%d8%a7%d9%84%d8%ac%d9%81%d8%a7%d9%81-%d9%8a%d9%87%d8%af%d8%af%d9%87%d8%a7-%d8%a8%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d9%81%d8%a7%d8%a1"
+          },
+          {
+            "title": "UK Permanent Committee on Geographical Names: Chad toponymic factfile",
+            "titleAr": "لجنة الأسماء الجغرافية البريطانية: ملف أسماء تشاد",
+            "url": "https://assets.publishing.service.gov.uk/media/6502d32897d3960014482e73/Chad_Toponymic_Factfile.pdf"
+          }
+        ]
       },
       {
         "id": "famous.zakouma",
         "text": "زاكوما",
         "english": "Zakouma National Park",
         "standard": "منتزه زاكوما الوطني",
-        "noteAr": "أشهر محمية في تشاد، فيها الفيلة والزراف وطيور ما تتلقاش في حتة ثانية",
-        "note": "Zakouma National Park is Chad's most famous wildlife reserve, home to elephants and rare birds",
-        "example": "زاكوما من أحسن محميات أفريقيا"
+        "noteAr": "منتزه زاكوما في جنوب شرق تشاد، فيه فيلة، وبتديره African Parks مع الحكومة",
+        "note": "Zakouma National Park in south-eastern Chad is home to elephants and is managed with African Parks",
+        "example": "الفيلة في زاكوما بتزيد",
+        "noteSources": [
+          {
+            "title": "African Parks: Zakouma National Park",
+            "titleAr": "أفريكان باركس: منتزه زاكوما الوطني",
+            "url": "https://www.africanparks.org/the-parks/zakouma"
+          },
+          {
+            "title": "Al-Araby: Zakouma, the open park",
+            "titleAr": "العربي الجديد: حديقة زاكوما المفتوحة",
+            "url": "https://www.alaraby.co.uk/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%B2%D8%A7%D9%83%D9%88%D9%85%D8%A7-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.abeche",
         "text": "أبشيه",
         "english": "Abeche",
         "standard": "أبشيه",
-        "noteAr": "أبشيه عاصمة الشرق التاريخية، مدينة السلطنات القديمة وأسواق القوافل",
-        "note": "Abeche is Chad's historic eastern capital, city of old sultanates and caravan markets",
-        "example": "أبشيه بوابة شرق تشاد"
+        "noteAr": "أبشيه عاصمة إقليم وداي في شرق تشاد، وكانت مقر سلطنة وداي",
+        "note": "Abeche is the capital of Chad's eastern Ouaddai region and was the seat of the Ouaddai sultanate",
+        "example": "أبشيه بوابة شرق تشاد",
+        "noteSources": [
+          {
+            "title": "Al Jazeera: Dar Ouaddai region in Chad, a place from which Islam and Arabic spread in central Africa",
+            "titleAr": "الجزيرة نت: ولاية دار وداي في تشاد.. بقعة انتشر منها الإسلام والعربية وسط أفريقيا",
+            "url": "https://www.ajnet.me/encyclopedia/2024/3/31/%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D8%AF%D8%A7%D8%B1-%D9%88%D8%AF%D8%A7%D9%8A-%D9%81%D9%8A-%D8%AA%D8%B4%D8%A7%D8%AF-%D8%A8%D9%82%D8%B9%D8%A9-%D8%A7%D9%86%D8%AA%D8%B4%D8%B1-%D9%85%D9%86%D9%87%D8%A7"
+          },
+          {
+            "title": "Encyclopaedia Britannica: Abeche",
+            "titleAr": "الموسوعة البريطانية: أبشيه",
+            "url": "https://www.britannica.com/place/Abeche"
+          }
+        ]
       },
       {
         "id": "famous.ennedi",
         "text": "إنيدي",
-        "english": "the Ennedi plateau",
+        "english": "the Ennedi massif",
         "standard": "هضبة إنيدي",
-        "noteAr": "هضبة إنيدي في شمال تشاد، كثبان وتكوينات صخرية وأقواس طبيعية، مسجلة في اليونسكو",
-        "note": "The Ennedi plateau in northern Chad is a land of dunes, rock formations and natural arches, a UNESCO site",
-        "example": "إنيدي أجمل صحراء تشاد"
-      },
-      {
-        "id": "famous.njamena",
-        "text": "نجامينا",
-        "english": "N'Djamena",
-        "standard": "نجامينا",
-        "noteAr": "نجامينا، عاصمة تشاد، على نهر شاري قبالة الكاميرون",
-        "note": "N'Djamena, Chad's capital, sits on the Chari river facing Cameroon",
-        "example": "نجامينا على ضفة شاري"
+        "noteAr": "هضبة إنيدي في شمال شرق تشاد، حجر رملي فيه أودية وأقواس طبيعية ونقوش صخرية، مسجلة في اليونسكو",
+        "note": "The Ennedi massif in north-eastern Chad is a sandstone plateau of canyons, arches and rock art, a UNESCO World Heritage Site",
+        "example": "إنيدي فيها نقوش صخرية قديمة",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage Centre: Ennedi Massif, natural and cultural landscape",
+            "titleAr": "مركز التراث العالمي لليونسكو: هضبة إنيدي، منظر طبيعي وثقافي",
+            "url": "https://whc.unesco.org/en/list/1475/"
+          },
+          {
+            "title": "African Parks: Ennedi Natural and Cultural Reserve",
+            "titleAr": "أفريكان باركس: محمية إنيدي الطبيعية والثقافية",
+            "url": "https://www.africanparks.org/the-parks/ennedi"
+          }
+        ]
       },
       {
         "id": "famous.sarh",
