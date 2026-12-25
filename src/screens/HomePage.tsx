@@ -12,11 +12,12 @@ import RegionsStrip from '../components/RegionsStrip'
 import GoalSuggestions from '../components/GoalSuggestions'
 import ProgressBar from '../components/ProgressBar'
 import { categories, phrases, phrasesInCategory } from '../lib/content'
-import { useName, useT } from '../lib/i18n'
+import { useName, useT, usePlural } from '../lib/i18n'
 import { useApp } from '../lib/store'
 
 export default function HomePage() {
   const t = useT()
+  const tn = usePlural()
   const name = useName()
   const dialectId = useApp((s) => s.dialectId)
   const learned = useApp((s) => s.learned)
@@ -72,7 +73,7 @@ export default function HomePage() {
                 <CategoryIcon id={c.id} className="h-5 w-5" />
               </span>
               <span className="text-xs leading-tight font-semibold text-slate-800">{name(c)}</span>
-              <span className="text-[10px] text-slate-500">{t('phrasesCount', { n: phrasesInCategory(c.id).length })}</span>
+              <span className="text-[10px] text-slate-500">{tn('phrasesCount', phrasesInCategory(c.id).length)}</span>
             </Link>
           ))}
         </div>

@@ -3,12 +3,13 @@
 import { ChevronLeft, Map } from 'lucide-react'
 import Link from 'next/link'
 import { dialectsInGroup, WORD_GROUPS } from '../lib/content'
-import { useT } from '../lib/i18n'
+import { useT, usePlural } from '../lib/i18n'
 import { GROUP_KEY } from '../screens/RegionsPage'
 
 /** A compact home-page strip into the seven region hubs. */
 export default function RegionsStrip() {
   const t = useT()
+  const tn = usePlural()
   return (
     <section>
       <div className="mb-3 flex items-end justify-between gap-2">
@@ -29,7 +30,7 @@ export default function RegionsStrip() {
               className="lift block rounded-2xl border border-slate-200 bg-white px-4 py-2.5 text-center shadow-sm hover:border-sun-400"
             >
               <span dir="rtl" lang="ar" className="dialect-text block text-base font-bold text-brand-800">{t(GROUP_KEY[group])}</span>
-              <span className="block text-[11px] font-semibold text-slate-500">{t('regionDialectCount', { n: dialectsInGroup(group).length })}</span>
+              <span className="block text-[11px] font-semibold text-slate-500">{tn('regionDialectCount', dialectsInGroup(group).length)}</span>
             </Link>
           </li>
         ))}

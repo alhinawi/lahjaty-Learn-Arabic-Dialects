@@ -9,7 +9,7 @@ import FamousCard from '../components/FamousCard'
 import { famousEntryAnchor } from '../lib/famousLinks'
 import { famousFor, getDialect, groupWords, regions, wordGroup } from '../lib/content'
 import { egyptNodeForDialect } from '../lib/egypt'
-import { useName, useT } from '../lib/i18n'
+import { useName, useT, usePlural } from '../lib/i18n'
 import { useApp } from '../lib/store'
 import NotFoundPage from './NotFoundPage'
 import { GROUP_KEY } from './RegionsPage'
@@ -42,6 +42,7 @@ export default function DialectPage({ dialectId }: { dialectId: string }) {
     }
   }, [dialectId, lang])
   const t = useT()
+  const tn = usePlural()
   const name = useName()
   const router = useRouter()
   const learning = useApp((s) => s.dialectId)
@@ -129,7 +130,7 @@ export default function DialectPage({ dialectId }: { dialectId: string }) {
             ))}
           </ul>
           <Link href={`/regions/${group}/`} className="inline-flex items-center gap-1 text-sm font-semibold text-brand-700">
-            {t('dialectRegionWordsAll', { n: regionWords.length })}
+            {tn('dialectRegionWordsAll', regionWords.length)}
             <ChevronLeft className="h-4 w-4 ltr:rotate-180" aria-hidden />
           </Link>
         </section>

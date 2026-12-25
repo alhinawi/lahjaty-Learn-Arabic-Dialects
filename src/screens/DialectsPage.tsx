@@ -5,7 +5,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { audioCount, dialectsByRegion, searchDialects } from '../lib/content'
-import { useName, useT } from '../lib/i18n'
+import { useName, useT, usePlural } from '../lib/i18n'
 import { useApp } from '../lib/store'
 import { dialectReturnPath } from '../lib/dialectReturn'
 import DialectMap from '../components/DialectMap'
@@ -13,6 +13,7 @@ import { GROUP_KEY, REGION_HUBS } from '../lib/regionsMeta'
 
 export default function DialectsPage() {
   const t = useT()
+  const tn = usePlural()
   const name = useName()
   const router = useRouter()
   const params = useSearchParams() ?? new URLSearchParams()
@@ -82,7 +83,7 @@ export default function DialectsPage() {
                     <span className="block text-xs text-slate-500">
                       {(lang === 'ar' ? d.country : d.countryEn) || '\u00a0'}
                     </span>
-                    {audio > 0 && <span className="mt-1 block text-[10px] text-brand-600">{t('audioCount', { n: audio })}</span>}
+                    {audio > 0 && <span className="mt-1 block text-[10px] text-brand-600">{tn('audioCount', audio)}</span>}
                     {isSelected && (
                       <span className="absolute top-2 end-2 rounded-full bg-brand-600 p-0.5 text-white" title={t('selected')}>
                         <Check className="h-3.5 w-3.5" aria-hidden />

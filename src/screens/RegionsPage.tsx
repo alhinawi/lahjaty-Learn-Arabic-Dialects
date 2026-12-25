@@ -3,7 +3,7 @@
 import { ChevronLeft, Map } from 'lucide-react'
 import Link from 'next/link'
 import { dialectsInGroup, groupWords, WORD_GROUPS } from '../lib/content'
-import { useT } from '../lib/i18n'
+import { useT, usePlural } from '../lib/i18n'
 import { GROUP_KEY } from '../lib/regionsMeta'
 
 export { GROUP_KEY }
@@ -11,6 +11,7 @@ export { GROUP_KEY }
 /** The macro-regions of the Arabic dialect world, each with its dialects and signature words. */
 export default function RegionsPage() {
   const t = useT()
+  const tn = usePlural()
   const groups = WORD_GROUPS.map((group) => ({
     group,
     dialects: dialectsInGroup(group),
@@ -37,7 +38,7 @@ export default function RegionsPage() {
               <span dir="rtl" lang="ar" className="dialect-text text-xl font-bold text-brand-800">{t(GROUP_KEY[group])}</span>
               <span className="mt-auto flex items-center justify-between pt-2 text-[11px] font-semibold text-brand-700">
                 <span>
-                  {t('regionDialectCount', { n: dialects.length })} · {t('regionWordCount', { n: words.length })}
+                  {tn('regionDialectCount', dialects.length)} · {tn('regionWordCount', words.length)}
                 </span>
                 <ChevronLeft className="h-3.5 w-3.5 ltr:rotate-180" aria-hidden />
               </span>

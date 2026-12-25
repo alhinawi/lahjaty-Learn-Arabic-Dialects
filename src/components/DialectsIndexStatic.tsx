@@ -2,7 +2,7 @@ import { Search } from 'lucide-react'
 import Link from 'next/link'
 import { audioCount, dialects, dialectsByRegion, regions } from '../lib/content'
 import { MAP_H, MAP_W, project, regionColors, regionLabels, regionShapes, regionShort, toPath } from '../lib/geo'
-import { translate } from '../lib/i18n'
+import { translate, translatePlural } from '../lib/i18n'
 import { GROUP_KEY, REGION_HUBS } from '../lib/regionsMeta'
 import type { RegionId } from '../lib/types'
 
@@ -99,7 +99,7 @@ export default function DialectsIndexStatic() {
                   >
                     <span className="block font-bold text-slate-900">{d.name}</span>
                     <span className="block text-xs text-slate-500">{d.country || ' '}</span>
-                    {audio > 0 && <span className="mt-1 block text-[10px] text-brand-600">{t('audioCount', { n: audio })}</span>}
+                    {audio > 0 && <span className="mt-1 block text-[10px] text-brand-600">{translatePlural('ar', 'audioCount', audio)}</span>}
                   </Link>
                 </li>
               )
