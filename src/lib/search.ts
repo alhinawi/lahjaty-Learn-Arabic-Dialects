@@ -87,6 +87,7 @@ function build(): Doc[] {
       [normalize(phrase.english), phrase.english, undefined],
       [normalize(phrase.standard), phrase.standard, undefined],
     ]
+    for (const alias of phrase.aliases ?? []) fields.push([normalize(alias), alias, dialectId])
     const doc = phrase.concept ? byConcept.get(phrase.concept) : undefined
     if (doc) {
       doc.fields.push(...fields)

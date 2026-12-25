@@ -53,6 +53,12 @@ export default function FamousCard({ phrase, dialectId, showDialect = false, anc
 
       <MyDialectLine text={mine} />
 
+      {!!phrase.aliases?.length && (
+        <p className="mt-1 text-xs text-slate-500">
+          {t('alsoSpelled')}: <span dir="rtl" lang="ar" className="dialect-text text-slate-700">{phrase.aliases.join('، ')}</span>
+        </p>
+      )}
+
       <dl className="mt-3 space-y-1.5 text-sm">
         <div className="flex gap-2">
           <dt className="shrink-0 text-slate-500">{t('meaning')}</dt>

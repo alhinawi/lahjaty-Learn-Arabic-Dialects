@@ -104,6 +104,8 @@ export interface FamousPhrase {
   example?: string
   concept?: string
   noteSources?: NoteSource[]
+  /** Other spellings people search for. They are search aliases, never the headword. */
+  aliases?: string[]
 }
 
 export interface FamousContent {
