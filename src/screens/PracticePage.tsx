@@ -7,11 +7,12 @@ import ProfileCard from '../components/ProfileCard'
 import DialectChip from '../components/DialectChip'
 import { categories, getDialect, phrases } from '../lib/content'
 import { currentStreak, dayKey, dueCount } from '../lib/srs'
-import { useName, useT } from '../lib/i18n'
+import { useName, useT, usePlural } from '../lib/i18n'
 import { useApp } from '../lib/store'
 
 export default function PracticePage() {
   const t = useT()
+  const tn = usePlural()
   const name = useName()
   const dialectId = useApp((s) => s.dialectId)
   const best = useApp((s) => s.bestScores)
@@ -34,7 +35,7 @@ export default function PracticePage() {
       title: t('modeCards'),
       body: t('modeCardsBody'),
       best: undefined as number | undefined,
-      extra: due > 0 ? t('cardsDue', { n: due }) : undefined,
+      extra: due > 0 ? tn('cardsDue', due) : undefined,
     },
     {
       to: '/practice/meaning',
@@ -68,7 +69,7 @@ export default function PracticePage() {
         <h1 className="text-xl font-bold">{t('practiceTitle')}</h1>
         <span className="inline-flex items-center gap-1 rounded-full bg-sun-100 px-3 py-1 text-sm font-bold text-amber-800" title={t('streakTitle')}>
           <Flame className="h-4 w-4" aria-hidden />
-          {t('streakDays', { n: days })}
+          {tn('streakDays', days)}
         </span>
       </div>
       <ProfileCard />

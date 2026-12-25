@@ -6,7 +6,7 @@ import Link from 'next/link'
 import BadgeIcon from '../components/BadgeIcon'
 import StreakCalendar from '../components/StreakCalendar'
 import { getDialect } from '../lib/content'
-import { useName, useT } from '../lib/i18n'
+import { useName, useT, usePlural } from '../lib/i18n'
 import type { MessageKey } from '../lib/i18n'
 import { currentStreak, dayKey } from '../lib/srs'
 import { useApp } from '../lib/store'
@@ -15,6 +15,7 @@ import { useProgress } from '../lib/useProgress'
 /** Everything the visitor did, from this browser: level, stats, practice calendar and badges. */
 export default function ProfilePage() {
   const t = useT()
+  const tn = usePlural()
   const name = useName()
   const streak = useApp((s) => s.streak)
   const myDialectId = useApp((s) => s.myDialectId)
@@ -60,7 +61,7 @@ export default function ProfilePage() {
           <div className="flex items-center justify-between text-xs text-cream-100">
             <span className="flex items-center gap-1">
               <Sparkles className="h-3.5 w-3.5 text-sun-300" aria-hidden />
-              {t('xpPoints', { n: stats.xp })}
+              {tn('xpPoints', stats.xp)}
             </span>
             <span>{t('xpToNext', { n: level.to - stats.xp, level: level.level + 1 })}</span>
           </div>
@@ -70,7 +71,7 @@ export default function ProfilePage() {
         </div>
         <div className="relative mt-4 flex items-center gap-2 rounded-2xl bg-white/10 p-3 ring-1 ring-white/10">
           <Flame className={`h-6 w-6 ${days > 0 ? 'text-sun-300' : 'text-cream-200'}`} aria-hidden />
-          <p className="text-sm font-semibold">{days > 0 ? t('streakDays', { n: days }) : t('streakNone')}</p>
+          <p className="text-sm font-semibold">{days > 0 ? tn('streakDays', days) : t('streakNone')}</p>
         </div>
       </section>
 

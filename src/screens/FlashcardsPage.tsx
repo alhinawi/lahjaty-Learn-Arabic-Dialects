@@ -9,7 +9,7 @@ import PlayButton from '../components/PlayButton'
 import { PageSkeleton } from '../components/Skeleton'
 import { useHydrated } from '../lib/useHydrated'
 import { getDialect, getPhrase, phrases, STANDARD_ID } from '../lib/content'
-import { useName, useT } from '../lib/i18n'
+import { useName, useT, usePlural } from '../lib/i18n'
 import { baseInMyDialect } from '../lib/myDialect'
 import { currentStreak, dayKey, sessionCards } from '../lib/srs'
 import { useApp } from '../lib/store'
@@ -27,6 +27,7 @@ export default function FlashcardsPage() {
 
 function FlashcardSession() {
   const t = useT()
+  const tn = usePlural()
   const name = useName()
   const dialectId = useApp((s) => s.dialectId)
   const myDialectId = useApp((s) => s.myDialectId)
@@ -72,7 +73,7 @@ function FlashcardSession() {
         <h1 className="text-xl font-bold">{t('modeCards')}</h1>
         <span className="inline-flex items-center gap-1 rounded-full bg-sun-100 px-3 py-1 text-sm font-bold text-amber-800" title={t('streakTitle')}>
           <Flame className="h-4 w-4" aria-hidden />
-          {t('streakDays', { n: days })}
+          {tn('streakDays', days)}
         </span>
       </div>
       <DialectChip next="/practice/cards" />

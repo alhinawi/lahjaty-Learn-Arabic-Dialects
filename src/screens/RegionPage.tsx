@@ -5,12 +5,13 @@ import Link from 'next/link'
 import FamousCard from '../components/FamousCard'
 import { dialectsInGroup, famousFor, groupWords } from '../lib/content'
 import type { WordGroup } from '../lib/types'
-import { useName, useT } from '../lib/i18n'
+import { useName, useT, usePlural } from '../lib/i18n'
 import { GROUP_KEY } from './RegionsPage'
 
 /** One macro-region: its dialects and the signature word it uses for each meaning. */
 export default function RegionPage({ group }: { group: WordGroup }) {
   const t = useT()
+  const tn = usePlural()
   const name = useName()
   const groupDialects = dialectsInGroup(group)
   const words = groupWords(group)
@@ -37,7 +38,7 @@ export default function RegionPage({ group }: { group: WordGroup }) {
         </span>
         <h1 className="dialect-text mt-3 text-3xl font-bold">{t(GROUP_KEY[group])}</h1>
         <p className="mt-2 text-xs font-semibold text-sun-300">
-          {t('regionDialectCount', { n: groupDialects.length })} · {t('regionWordCount', { n: words.length })}
+          {tn('regionDialectCount', groupDialects.length)} · {tn('regionWordCount', words.length)}
         </p>
       </header>
 

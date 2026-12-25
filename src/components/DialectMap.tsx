@@ -5,7 +5,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { dialects, getDialect, regions } from '../lib/content'
 import { MAP_H, MAP_W, project, regionColors, regionLabels, regionShapes, regionShort, toPath } from '../lib/geo'
-import { useName, useT } from '../lib/i18n'
+import { useName, useT, usePlural } from '../lib/i18n'
 import { useApp } from '../lib/store'
 import type { RegionId } from '../lib/types'
 
@@ -15,6 +15,7 @@ const shapePaths = Object.fromEntries(mapped.map((r) => [r.id, toPath(regionShap
 /** An illustrated map of the Arab world: tap a region to see its dialects. */
 export default function DialectMap({ compact = false }: { compact?: boolean }) {
   const t = useT()
+  const tn = usePlural()
   const name = useName()
   const lang = useApp((s) => s.lang)
   const learning = getDialect(useApp((s) => s.dialectId))
@@ -133,7 +134,7 @@ export default function DialectMap({ compact = false }: { compact?: boolean }) {
         <div className="mb-2 flex items-center gap-2">
           <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: color }} />
           <h3 className="font-bold">{name(activeRegion)}</h3>
-          <span className="text-xs text-slate-500">{t('mapDialects', { n: inRegion.length })}</span>
+          <span className="text-xs text-slate-500">{tn('mapDialects', inRegion.length)}</span>
         </div>
         <ul className="flex flex-wrap gap-1.5">
           {inRegion.map((d) => (

@@ -5,7 +5,7 @@ import ConceptPage from '../screens/ConceptPage'
 import ConceptsPage from '../screens/ConceptsPage'
 import { concepts, famousByConcept, STANDARD_ID } from './content'
 import { conceptDialectCount } from './conceptVariants'
-import { translate } from './i18n'
+import { translatePlural } from './i18n'
 
 const escape = (text: string) => renderToStaticMarkup(createElement('p', {}, text)).slice(3, -4)
 describe('distinct concept dialect counts', () => {
@@ -23,7 +23,7 @@ describe('distinct concept dialect counts', () => {
       if (!rows.length) continue
       const html = renderToStaticMarkup(createElement(ConceptPage, { conceptId: c.id }))
       const count = new Set(rows.map((v) => v.dialectId)).size
-      expect(html).toContain(escape(translate('ar', 'conceptDialectCount', { n: count })))
+      expect(html).toContain(escape(translatePlural('ar', 'conceptDialectCount', count)))
       expect((html.match(/<li /g) ?? []).length).toBe(rows.length)
       for (const { dialectId, phrase } of rows) expect(html).toContain(`/share/${dialectId}/${phrase.id}`)
     }
@@ -36,7 +36,7 @@ describe('distinct concept dialect counts', () => {
       if (!rows.length) continue
       const card = html.split('<li>').find((s) => (s.includes(`href="/concepts/${c.id}"`) || s.includes(`href="/concepts/${c.id}/"`)))!
       expect(card, c.id).toBeDefined()
-      expect(card, c.id).toContain(escape(translate('ar', 'conceptDialectCount', { n: conceptDialectCount(rows) })))
+      expect(card, c.id).toContain(escape(translatePlural('ar', 'conceptDialectCount', conceptDialectCount(rows))))
     }
   })
 })

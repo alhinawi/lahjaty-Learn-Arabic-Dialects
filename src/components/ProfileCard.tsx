@@ -2,12 +2,13 @@
 
 import { ChevronLeft, Trophy } from 'lucide-react'
 import Link from 'next/link'
-import { useT } from '../lib/i18n'
+import { useT, usePlural } from '../lib/i18n'
 import { useProgress } from '../lib/useProgress'
 
 /** A short line with the visitor's level and badges, leading to the profile page. */
 export default function ProfileCard() {
   const t = useT()
+  const tn = usePlural()
   const { level, badges, stats } = useProgress()
   const unlocked = badges.filter((b) => b.unlocked).length
   const pct = Math.round(((stats.xp - level.from) / (level.to - level.from)) * 100)
@@ -18,7 +19,7 @@ export default function ProfileCard() {
       </span>
       <span className="min-w-0 flex-1">
         <span className="block font-bold text-slate-900">{t('profileCardTitle')}</span>
-        <span className="block text-xs text-slate-600">{t('profileCardBody', { level: level.level, n: unlocked })}</span>
+        <span className="block text-xs text-slate-600">{tn('profileCardBody', unlocked, { level: level.level })}</span>
         <span className="mt-1.5 block h-1.5 overflow-hidden rounded-full bg-slate-100">
           <span className="block h-full rounded-full bg-gradient-to-r from-sun-400 to-sun-500" style={{ width: `${pct}%` }} />
         </span>

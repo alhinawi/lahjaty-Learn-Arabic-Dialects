@@ -137,7 +137,7 @@ function ResultCard({ hit }: { hit: SearchHit }) {
 
 /** A macro-region: its name and a taste of what's on its hub page. */
 function RegionResult({ hit }: { hit: Extract<SearchHit, { kind: 'region' }> }) {
-  const t = useT()
+  const tn = usePlural()
   const lang = useApp((s) => s.lang)
   const dialects = dialectsInGroup(hit.group)
   const words = groupWords(hit.group)
@@ -149,7 +149,7 @@ function RegionResult({ hit }: { hit: Extract<SearchHit, { kind: 'region' }> }) 
       <span className="min-w-0 flex-1">
         <span dir={lang === 'ar' ? 'rtl' : 'ltr'} className="dialect-text block truncate text-base font-bold text-slate-900">{regionLabel(hit.group, lang)}</span>
         <span className="text-xs text-slate-500">
-          {t('regionDialectCount', { n: dialects.length })} · {t('regionWordCount', { n: words.length })}
+          {tn('regionDialectCount', dialects.length)} · {tn('regionWordCount', words.length)}
         </span>
       </span>
       <ChevronLeft className="h-4 w-4 shrink-0 text-slate-500 ltr:rotate-180" aria-hidden />

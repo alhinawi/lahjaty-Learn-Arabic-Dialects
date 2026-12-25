@@ -2,7 +2,7 @@
 
 import { useMemo } from 'react'
 import { practiceDaySet } from '../lib/achievements'
-import { useT } from '../lib/i18n'
+import { useT, usePlural } from '../lib/i18n'
 import { addDays, dayKey } from '../lib/srs'
 import { useApp } from '../lib/store'
 import { useHydrated } from '../lib/useHydrated'
@@ -12,6 +12,7 @@ const WEEKS = 15
 /** The last few months as a grid, one square a day, filled on days with practice. */
 export default function StreakCalendar() {
   const t = useT()
+  const tn = usePlural()
   const lang = useApp((s) => s.lang)
   const streak = useApp((s) => s.streak)
   const practiceDays = useApp((s) => s.practiceDays)
@@ -47,7 +48,7 @@ export default function StreakCalendar() {
   return (
     <div>
       <div className="no-scrollbar overflow-x-auto" dir="ltr">
-        <div className="flex min-w-max justify-end gap-1" role="img" aria-label={t('calendarLabel', { n: active })}>
+        <div className="flex min-w-max justify-end gap-1" role="img" aria-label={tn('calendarLabel', active)}>
           {columns.map((col, i) => (
             <div key={i} className="flex flex-col gap-1">
               {col.map(({ day, on, future }) => (
@@ -64,7 +65,7 @@ export default function StreakCalendar() {
         </div>
       </div>
       <div className="mt-2 flex items-center justify-between text-xs text-slate-500">
-        <span>{t('calendarActive', { n: active })}</span>
+        <span>{tn('calendarActive', active)}</span>
         <span className="flex items-center gap-1.5">
           <span className="h-3 w-3 rounded bg-slate-100 ring-1 ring-inset ring-slate-200" />
           {t('calendarNone')}
