@@ -13294,81 +13294,189 @@
         "text": "المبطّن",
         "english": "Stuffed fried potato slices",
         "standard": "شرائح البطاطس المحشوة المقلية",
-        "noteAr": "أكلة برقة المحبوبة: بطاطس محشوة لحم مفروم مقلية",
-        "note": "Cyrenaica's beloved dish: potato slices stuffed with minced meat and fried",
-        "example": "المبطّن على العشا الليلة في بنغازي."
+        "noteAr": "أكلة ليبية مشهورة: شرائح بطاطس محشوة لحمًا مفرومًا ومقليّة",
+        "note": "A famous Libyan dish: potato slices stuffed with minced meat and fried",
+        "example": "المبطّن على العشا الليلة",
+        "noteSources": [
+          {
+            "title": "Al-Masry Al-Youm: how to make Libyan mbatten",
+            "titleAr": "المصري اليوم: حضري المبطّن الليبي بأسهل طريقة",
+            "url": "https://www.almasryalyoum.com/news/details/3449366"
+          },
+          {
+            "title": "Al-Wasat: the easiest way to make mbatten",
+            "titleAr": "بوابة الوسط: أسهل طريقة لتحضير المبطن",
+            "url": "https://alwasat.ly/news/kitchen/341306"
+          }
+        ]
       },
       {
         "id": "famous.souk_el_jarid",
         "text": "سوق الجريد",
         "english": "Souk el-Jarid",
         "standard": "سوق الجريد",
-        "noteAr": "السوق القديم في وسط بنغازي، اسمه من سعف النخيل اللي كان يتباع فيه",
-        "note": "Souk el-Jarid is Benghazi's historic old market, named after the palm fronds once sold there",
-        "example": "سوق الجريد من أقدم أسواق بنغازي"
+        "noteAr": "سوق الجريد من أقدم معالم بنغازي، افتُتح سنة 1913 في العهد العثماني، ومن معالم المدينة القديمة",
+        "note": "Souk el-Jarid is one of Benghazi's oldest landmarks, opened in 1913 under Ottoman rule and part of the old city",
+        "example": "سوق الجريد من أقدم أسواق بنغازي",
+        "noteSources": [
+          {
+            "title": "An-Nahar: Benghazi's old Souk el-Jarid reopens, keeping its historic character",
+            "titleAr": "النهار: سوق الجريد العريق في بنغازي يعود بحلّة متجدّدة تحفظ طابعه التاريخي",
+            "url": "https://www.annahar.com/arabic/politics/arabi-world/almaghreb-alarabi/210609/%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D8%A8%D9%86%D8%BA%D8%A7%D8%B2%D9%8A-%D9%8A%D8%B9%D9%88%D8%AF-%D8%A8%D8%AD%D9%84%D8%A9-%D9%85%D8%AA%D8%AC%D8%AF%D8%AF%D8%A9-%D8%AA%D8%AD%D9%81%D8%B8-%D8%B7%D8%A7%D8%A8%D8%B9%D9%87-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A"
+          },
+          {
+            "title": "Al-Wasat: Souk el-Jarid regains its lustre in Benghazi",
+            "titleAr": "بوابة الوسط: سوق الجريد تستعيد رونقها في بنغازي",
+            "url": "https://alwasat.ly/news/483523"
+          }
+        ]
       },
       {
         "id": "famous.jami3at_benghazi",
         "text": "جامعة بنغازي",
         "english": "the University of Benghazi",
         "standard": "جامعة بنغازي",
-        "noteAr": "أول جامعة في ليبيا، اتأسست سنة 1955 في قصر المنار",
-        "note": "The University of Benghazi, founded in 1955 in Al-Manar Palace, was the first university in Libya",
-        "example": "جامعة بنغازي هي أقدم جامعة في ليبيا"
+        "noteAr": "أول جامعة في ليبيا، صدر قانون إنشائها في 15 ديسمبر 1955 ببنغازي، وافتُتحت كلية الآداب والتربية بها في يناير 1956",
+        "note": "The first university in Libya, created by law on 15 December 1955 in Benghazi, its arts and education college opening in January 1956",
+        "example": "جامعة بنغازي هي أقدم جامعة في ليبيا",
+        "noteSources": [
+          {
+            "title": "University of Benghazi: historical background",
+            "titleAr": "جامعة بنغازي: نبذة تاريخية",
+            "url": "https://uob.edu.ly/ar/about/historical-background/"
+          },
+          {
+            "title": "LANA: 65 years since the founding of the Faculty of Arts and Education, the nucleus of Libya's universities",
+            "titleAr": "وكالة الأنباء الليبية: مرور 65 عاما على تأسيس كلية الآداب والتربية نواة الجامعات بليبيا",
+            "url": "https://ns1.lana-news.ly/post.php?id=188601&lang=ar"
+          }
+        ]
       },
       {
         "id": "famous.jabal_al_akhdar",
         "text": "الجبل الأخضر",
         "english": "Jabal al-Akhdar",
         "standard": "الجبل الأخضر",
-        "noteAr": "جبل برقة الأخضر شرق بنغازي، منطقة البيضاء والمرج، أخضر وممطور شتاءً",
-        "note": "The Green Mountain of Cyrenaica east of Benghazi, around al-Bayda and al-Marj, green and rainy in winter",
-        "example": "في الشتا الجبل الأخضر يبرد ويمطر"
+        "noteAr": "الجبل الأخضر في شرق ليبيا أكثر مناطقها مطرًا، يتجاوز هطوله 500 ملم في السنة",
+        "note": "The Green Mountain in eastern Libya is the country's wettest area, with more than 500 mm of rain a year",
+        "example": "في الشتا الجبل الأخضر يمطر",
+        "noteSources": [
+          {
+            "title": "ArabiaWeather: the wettest and driest areas in Libya",
+            "titleAr": "طقس العرب: المناطق الأكثر والأقل هطولاً في ليبيا",
+            "url": "https://www.arabiaweather.com/ar/content/%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D8%A3%D9%83%D8%AB%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D9%82%D9%84-%D9%87%D8%B7%D9%88%D9%84%D8%A7%D9%8B-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7"
+          },
+          {
+            "title": "Al Jazeera Documentary: Hadith al-Jabal al-Akhdar, the other face of Libya",
+            "titleAr": "الجزيرة الوثائقية: حديث الجبل الأخضر.. قصة الوجه الآخر لليبيا",
+            "url": "https://www.aljazeera.net/history/2023/8/31/%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d8%ac%d8%a8%d9%84-%d8%a7%d9%84%d8%a3%d8%ae%d8%b6%d8%b1-%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d8%a7%d9%84%d8%a2%d8%ae%d8%b1"
+          }
+        ]
       },
       {
         "id": "famous.cyrene",
         "text": "شحات",
         "english": "Cyrene (Shahhat)",
         "standard": "شحات",
-        "noteAr": "شحات هي قورينا اليونانية القديمة في الجبل الأخضر، من أعظم آثار ليبيا",
-        "note": "Shahhat is ancient Cyrene in the Green Mountain, among Libya's greatest Greek ruins",
-        "example": "آثار شحات ترجع للإغريق"
+        "noteAr": "شحات هي قورينا اليونانية في الجبل الأخضر، أسسها الإغريق نحو 630 قبل الميلاد، ومن مواقع التراث العالمي منذ 1982",
+        "note": "Shahhat is ancient Cyrene in the Green Mountain, founded by the Greeks around 630 BC and a World Heritage Site since 1982",
+        "example": "آثار شحات ترجع للإغريق",
+        "noteSources": [
+          {
+            "title": "UNESCO World Heritage Centre: Archaeological Site of Cyrene",
+            "titleAr": "اليونسكو: موقع قورينا الأثري",
+            "url": "https://whc.unesco.org/en/list/190/"
+          },
+          {
+            "title": "Archiqoo: Cyrene (Shahhat)",
+            "titleAr": "أرشيفكو: قوريني (شحات)",
+            "url": "https://archiqoo.com/locations/cyrene_ar.php"
+          }
+        ]
       },
       {
         "id": "famous.al_bayda",
         "text": "البيضاء",
         "english": "Al Bayda",
         "standard": "البيضاء",
-        "noteAr": "البيضاء، مدينة الجبل الأخضر الكبيرة، من أعرق مدن برقة",
-        "note": "Al Bayda is a major city of the Jabal Akhdar and one of Cyrenaica's oldest",
-        "example": "البيضاء جوها بارد في الصيف"
+        "noteAr": "البيضاء عاصمة الجبل الأخضر، ويعود تاريخها إلى العهد اليوناني حين كانت تسمى بلاغراي",
+        "note": "Al Bayda is the capital of the Green Mountain; its history goes back to the Greek period, when it was called Balagrae",
+        "example": "في البيضاء آثار إغريقية ورومانية",
+        "noteSources": [
+          {
+            "title": "Al Jazeera Documentary: Hadith al-Jabal al-Akhdar, the other face of Libya",
+            "titleAr": "الجزيرة الوثائقية: حديث الجبل الأخضر.. قصة الوجه الآخر لليبيا",
+            "url": "https://www.aljazeera.net/history/2023/8/31/%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d8%ac%d8%a8%d9%84-%d8%a7%d9%84%d8%a3%d8%ae%d8%b6%d8%b1-%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d8%a7%d9%84%d8%a2%d8%ae%d8%b1"
+          },
+          {
+            "title": "Archiqoo: Al Bayda",
+            "titleAr": "أرشيفكو: البيضاء",
+            "url": "https://archiqoo.com/locations/bayda_ar.php"
+          }
+        ]
       },
       {
         "id": "famous.tobruk",
         "text": "طبرق",
         "english": "Tobruk",
         "standard": "طبرق",
-        "noteAr": "طبرق، مدينة وميناء شرق برقة على البحر المتوسط",
-        "note": "Tobruk is a city and port in eastern Cyrenaica on the Mediterranean",
-        "example": "طبرق ميناؤها طبيعي وعميق"
+        "noteAr": "طبرق مدينة وميناء في أقصى شرق ليبيا، وهو الميناء الطبيعي الوحيد على الساحل الليبي",
+        "note": "Tobruk is a city and port in the far east of Libya, the country's only natural harbour",
+        "example": "طبرق ميناؤها طبيعي وعميق",
+        "noteSources": [
+          {
+            "title": "Britannica: Tobruk",
+            "titleAr": "بريتانيكا: طبرق",
+            "url": "https://www.britannica.com/place/Tobruk"
+          },
+          {
+            "title": "Libyan Ports Company: Tobruk sea port",
+            "titleAr": "الشركة الليبية للموانئ: ميناء طبرق البحري",
+            "url": "https://lpclibya.com/mynaa-tbrq-albhry"
+          }
+        ]
       },
       {
         "id": "famous.al_marj",
         "text": "المرج",
         "english": "Al-Marj",
         "standard": "المرج",
-        "noteAr": "المرج، مدينة الجبل الأخضر، اتبنت بعد زلزال برقة القديمة",
-        "note": "Al-Marj is a Jabal Akhdar city, rebuilt after the old Barca earthquake",
-        "example": "المرج جوها معتدل في الصيف"
+        "noteAr": "المرج مدينة ليبية دمّرها زلزال 1963 وأعيد بناؤها بعده",
+        "note": "Al-Marj is a Libyan city razed by the 1963 earthquake and rebuilt afterwards",
+        "example": "الزلزال هدّ المرج سنة 1963",
+        "noteSources": [
+          {
+            "title": "Libyan Legal Society: Law No. 11 of 1963 on the public body to rebuild Al-Marj",
+            "titleAr": "المجمع القانوني: قانون رقم 11 لسنة 1963 بشأن إنشاء المؤسسة العامة لإعادة بناء مدينة المرج",
+            "url": "https://lawsociety.ly/legislation/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-11-%D9%84%D8%B3%D9%86%D8%A9-1963-%D9%85-%D8%A8%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85/"
+          },
+          {
+            "title": "Open Journal of Earth Sciences: seismic risk perception in Al-Marj after the 1963 earthquake",
+            "titleAr": "المجلة المفتوحة لعلوم الأرض: إدراك المخاطر الزلزالية في المرج بعد زلزال 1963",
+            "url": "https://www.scirp.net/pdf/ojer_2020080514354253.pdf"
+          }
+        ]
       },
       {
         "id": "famous.derna",
         "text": "درنة",
         "english": "Derna",
         "standard": "درنة",
-        "noteAr": "درنة، مدينة الوادي والشلالات في الجبل الأخضر، عندها شاطئ جميل",
-        "note": "Derna in the Jabal al-Akhdar is the city of the wadi and waterfalls, with a fine shore",
-        "example": "شلال درنة من معالم الجبل الأخضر"
+        "noteAr": "درنة مدينة على ساحل المتوسط في شمال شرق ليبيا، يشقّها وادي درنة وفيه الشلال",
+        "note": "Derna is a city on the Mediterranean coast of north-eastern Libya, split by the Derna wadi with its waterfall",
+        "example": "شلال درنة من معالم الجبل الأخضر",
+        "noteSources": [
+          {
+            "title": "Al Jazeera Encyclopedia: the Libyan city of Derna",
+            "titleAr": "موسوعة الجزيرة نت: مدينة درنة الليبية",
+            "url": "https://www.aljazeera.net/encyclopedia/2017/5/28/%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%af%d8%b1%d9%86%d8%a9-%d8%a7%d9%84%d9%84%d9%8a%d8%a8%d9%8a%d8%a9"
+          },
+          {
+            "title": "Akhbar Libya 24: the beauty and variety of Wadi Derna",
+            "titleAr": "أخبار ليبيا 24: جمال وتنوع الطبيعة في وادي درنة",
+            "url": "https://akhbarlibya24.net/2022/06/24/%d8%b1%d8%ad%d9%84%d8%a9-%d8%a5%d9%84%d9%89-%d9%84%d9%8a%d8%a8%d9%8a%d8%a7-%d9%88%d8%a7%d8%af%d9%8a-%d8%af%d8%b1%d9%86%d8%a9"
+          }
+        ]
       },
       {
         "id": "famous.qubba",
@@ -13384,9 +13492,21 @@
         "text": "أجدابيا",
         "english": "Ajdabiya",
         "standard": "أجدابيا",
-        "noteAr": "أجدابيا، مدينة في مفترق الطرق بين بنغازي والجنوب",
-        "note": "Ajdabiya sits at the road junction between Benghazi and the south",
-        "example": "أجدابيا بوابة واحة جالو"
+        "noteAr": "أجدابيا مدينة في شرق ليبيا عند مفترق طرق القوافل، وهي الامتداد الطبيعي لواحات جالو وأوجلة والكفرة",
+        "note": "Ajdabiya is a town in eastern Libya at the caravan crossroads, the natural extension of the Jalu, Awjila and Kufra oases",
+        "example": "أجدابيا بوابة واحة جالو",
+        "noteSources": [
+          {
+            "title": "Al Jazeera Encyclopedia: Ajdabiya",
+            "titleAr": "موسوعة الجزيرة نت: أجدابيا",
+            "url": "https://www.aljazeera.net/encyclopedia/2014/11/15/%d8%a3%d8%ac%d8%af%d8%a7%d8%a8%d9%8a%d8%a7"
+          },
+          {
+            "title": "Al-Masry Al-Youm: Ajdabiya's southern gate and the Jalu road",
+            "titleAr": "المصري اليوم: أمن أجدابيا يسيطر على البوابة الجنوبية ويتجه نحو طريق جالو",
+            "url": "https://www.almasryalyoum.com/news/details/967386"
+          }
+        ]
       }
     ],
     "has": [
