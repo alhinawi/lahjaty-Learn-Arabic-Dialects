@@ -11718,36 +11718,87 @@
         "text": "سار",
         "english": "Sarh",
         "standard": "سار",
-        "noteAr": "سار، ثاني مدن تشاد، على نهر شاري في الجنوب",
-        "note": "Sarh is Chad's second city, on the Chari river in the south",
-        "example": "سار بلد القطن في تشاد"
+        "noteAr": "سار، مدينة في جنوب تشاد على نهر شاري",
+        "note": "Sarh is a city in southern Chad on the Chari river",
+        "example": "سار فيها مصنع نسيج القطن",
+        "noteSources": [
+          {
+            "title": "Encyclopaedia Britannica: Sarh",
+            "titleAr": "الموسوعة البريطانية: سار",
+            "url": "https://www.britannica.com/place/Sarh"
+          },
+          {
+            "title": "Tchad Ma Culture: Moyen-Chari",
+            "titleAr": "تشاد ما كولتور: إقليم موين شاري",
+            "url": "https://tchadmaculture.com/ar/regions/moyen-chari/"
+          }
+        ]
       },
       {
         "id": "famous.moundou",
         "text": "موندو",
         "english": "Moundou",
         "standard": "موندو",
-        "noteAr": "موندو، ثالث مدن تشاد، على نهر لوغون في الجنوب",
-        "note": "Moundou is Chad's third city, on the Logone river in the south",
-        "example": "موندو بلد القطن والنيلة"
+        "noteAr": "موندو، مدينة في جنوب غرب تشاد على نهر لوغون",
+        "note": "Moundou is a city in south-western Chad on the Logone river",
+        "example": "موندو مركز القطن في تشاد",
+        "noteSources": [
+          {
+            "title": "Encyclopaedia Britannica: Moundou",
+            "titleAr": "الموسوعة البريطانية: موندو",
+            "url": "https://www.britannica.com/place/Moundou"
+          },
+          {
+            "title": "Defense Language Institute: Chad country profile",
+            "titleAr": "معهد اللغات الدفاعي: ملف تشاد القطري",
+            "url": "https://fieldsupport.dliflc.edu/products/cip/chad/chad.pdf"
+          }
+        ]
       },
       {
         "id": "famous.ati",
-        "text": "أتلي",
+        "text": "أتي",
+        "aliases": [
+          "آتي"
+        ],
         "english": "Ati",
-        "standard": "أتلي",
-        "noteAr": "أتلي، مدينة على نهر باتا في وسط تشاد، عاصمة إقليم باتا",
-        "note": "Ati sits on the Batha river in central Chad, capital of the Batha region",
-        "example": "أتلي على الطريق بين نجامينا وأبشيه"
+        "standard": "أتي",
+        "noteAr": "أتي، مدينة في وسط تشاد على نهر البطحاء، عاصمة إقليم البطحاء",
+        "note": "Ati is a town in central Chad on the Batha river, capital of the Batha region",
+        "example": "أتي عاصمة إقليم البطحاء",
+        "noteSources": [
+          {
+            "title": "Ahwal Chad: the president arrives in Batha, central Chad",
+            "titleAr": "أحوال تشاد: رئيس الجمهورية يصل إلى إقليم البطحاء وسط البلاد",
+            "url": "https://www.beinchad.com/14236"
+          },
+          {
+            "title": "Tchadinfos: the Batha returns at Ati",
+            "titleAr": "تشاد إنفو: عودة مياه البطحاء في أتي",
+            "url": "https://tchadinfos.com/2026/07/22/a-ati-le-retour-des-eaux-du-batha-relance-lespoir-et-les-activites-des-riverains/"
+          }
+        ]
       },
       {
         "id": "famous.faya",
         "text": "فايا لارجو",
         "english": "Faya-Largeau",
         "standard": "فايا لارجو",
-        "noteAr": "فايا لارجو، أكبر مدن شمال تشاد، بوابة الصحراء",
-        "note": "Faya-Largeau is the largest town in northern Chad, gateway to the desert",
-        "example": "فايا لارجو عاصمة إقليم بوركو"
+        "noteAr": "فايا لارجو، مدينة واحة في شمال تشاد، عاصمة إقليم بوركو",
+        "note": "Faya-Largeau is an oasis town in northern Chad and the capital of the Borkou region",
+        "example": "فايا لارجو عاصمة إقليم بوركو",
+        "noteSources": [
+          {
+            "title": "Encyclopaedia Britannica: Faya",
+            "titleAr": "الموسوعة البريطانية: فايا",
+            "url": "https://www.britannica.com/place/Faya"
+          },
+          {
+            "title": "UK Permanent Committee on Geographical Names: Chad toponymic factfile",
+            "titleAr": "لجنة الأسماء الجغرافية البريطانية: ملف أسماء تشاد",
+            "url": "https://assets.publishing.service.gov.uk/media/6502d32897d3960014482e73/Chad_Toponymic_Factfile.pdf"
+          }
+        ]
       }
     ],
     "mar": [
