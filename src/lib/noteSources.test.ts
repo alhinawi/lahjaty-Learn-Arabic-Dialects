@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and fourteen scoped context notes at two sources each', () => {
+  it('keeps the four hundred and fifteen scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -123,7 +123,7 @@ describe('note source metadata', () => {
       ['tri', 'famous.ghadames'], ['tri', 'famous.leptis'], ['tri', 'famous.misrata'], ['tri', 'famous.zliten'], ['tri', 'famous.tajoura'], ['tri', 'famous.zawiya'],
       ['ben', 'famous.mbatten'], ['ben', 'famous.souk_el_jarid'], ['ben', 'famous.jami3at_benghazi'],
       ['ben', 'famous.jabal_al_akhdar'], ['ben', 'famous.cyrene'], ['ben', 'famous.al_bayda'], ['ben', 'famous.tobruk'],
-      ['ben', 'famous.al_marj'], ['ben', 'famous.derna'], ['ben', 'famous.ajdabiya'],
+      ['ben', 'famous.al_marj'], ['ben', 'famous.derna'], ['ben', 'famous.qubba'], ['ben', 'famous.ajdabiya'],
       ['has', 'famous.chinguetti'], ['has', 'famous.ouadane'], ['has', 'famous.nouakchott'], ['has', 'famous.banc_darguin'], ['has', 'famous.oualata'], ['has', 'famous.atar'], ['has', 'famous.tidjikja'], ['has', 'famous.kiffa'], ['has', 'famous.nema'],
       ['cnl', 'famous.new_suez_canal'], ['cnl', 'famous.el_qantara'], ['cnl', 'famous.bitter_lakes'], ['cnl', 'famous.ain_sokhna'],
       ['cnl', 'famous.galala_city'], ['cnl', 'famous.fayed'], ['cnl', 'famous.tell_el_kebir'],

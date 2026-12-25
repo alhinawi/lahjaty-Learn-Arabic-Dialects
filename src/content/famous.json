@@ -13485,7 +13485,19 @@
         "standard": "القبة",
         "noteAr": "القبة، مدينة في الجبل الأخضر بين البيضاء ودرنة",
         "note": "Al-Qubbah is a Jabal al-Akhdar town between Bayda and Derna",
-        "example": "القبة على الطريق بين البيضاء ودرنة"
+        "example": "القبة في المنتصف بين البيضاء ودرنة",
+        "noteSources": [
+          {
+            "title": "Journal of Tikrit University for Humanities: the strategic location of the Al-Qubbah municipality",
+            "titleAr": "مجلة جامعة تكريت للعلوم الإنسانية: أهمية الموقع الإستراتيجي لبلدية القبة",
+            "url": "https://jtuh.org/index.php/jtuh/article/view/4884"
+          },
+          {
+            "title": "Akhbar Libya 24: Derna shura denies responsibility for the Al-Qubbah bombings",
+            "titleAr": "أخبار ليبيا 24: شورى درنة ينفي مسؤوليته عن تفجيرات القبة",
+            "url": "https://akhbarlibya24.net/2015/02/20/%d8%b4%d9%88%d8%b1%d9%89-%d8%af%d8%b1%d9%86%d8%a9-%d9%8a%d9%86%d9%81%d9%8a-%d9%85%d8%b3%d8%a4%d9%88%d9%84%d9%8a%d8%aa%d9%87-%d8%b9%d9%86-%d8%aa%d9%81%d8%ac%d9%8a%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%82"
+          }
+        ]
       },
       {
         "id": "famous.ajdabiya",
