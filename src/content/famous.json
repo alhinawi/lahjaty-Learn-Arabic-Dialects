@@ -7980,9 +7980,21 @@
         "text": "مانجو جازان",
         "english": "Jazan mangoes",
         "standard": "مانجو جازان",
-        "noteAr": "جازان مشهورة بالمانجو والفلّ",
-        "note": "Jazan is famous for its mangoes and jasmine",
-        "example": "مانجو جازان ما له مثيل"
+        "noteAr": "جازان مشهورة بالمانجو",
+        "note": "Jazan is known for its mangoes",
+        "example": "مانجو جازان ما له مثيل",
+        "noteSources": [
+          {
+            "title": "Saudi Encyclopedia (KAPL): the Jazan mango festival",
+            "titleAr": "موسوعة المملكة العربية السعودية: مهرجان المانجو – جازان",
+            "url": "https://saudiency.kapl.org.sa/regions/jazan/topics/01a2147c-1626-7400-8f6a-c87567aad5c4"
+          },
+          {
+            "title": "Jazan municipality: mango growing across the region's governorates",
+            "titleAr": "أمانة منطقة جازان: محافظات المنطقة المشتهرة بزراعة المانجو",
+            "url": "https://www.jazan.sa/ar/Pages/Municipality.aspx?IdMunicipality=703"
+          }
+        ]
       },
       {
         "id": "famous.ya_khooy",
@@ -8029,9 +8041,21 @@
         "text": "فيفا",
         "english": "Jabal Fayfa",
         "standard": "جبل فيفا في جازان",
-        "noteAr": "جبال فيفاء المدرّجة في جنوب جازان، من جبال تهامة",
-        "note": "Fayfa's terraced mountains in southern Jizan belong to the Tihama range",
-        "example": "فيفا ما تتفوت، خضرة طول السنة."
+        "noteAr": "جبال مدرّجة في جازان، من جبال تهامة",
+        "note": "Terraced mountains in Jazan, part of the Tihama range",
+        "example": "فيفا ما تتفوت، خضرة طول السنة.",
+        "noteSources": [
+          {
+            "title": "Saudi Press Agency: Fayfa, land of the hanging gardens",
+            "titleAr": "وكالة الأنباء السعودية: فيفاء.. أرض الحدائق المعلّقة",
+            "url": "https://www.spa.gov.sa/ar/fc133e78b1"
+          },
+          {
+            "title": "Saudi Encyclopedia (KAPL): Jazan's terrain and the Fayfa terraces",
+            "titleAr": "موسوعة المملكة العربية السعودية: تضاريس جازان ومدرجات فيفاء",
+            "url": "https://saudiency.kapl.org.sa/regions/jazan/topics/01a2147c-0ea1-75d6-9a18-beba17e39739"
+          }
+        ]
       },
       {
         "id": "famous.farasan",
@@ -8101,18 +8125,42 @@
         "text": "جبل القهر",
         "english": "Jabal al-Qahar",
         "standard": "جبل القهر",
-        "noteAr": "جبل القهر في الريث شرق جازان، من جبال تهامة، وارتفاعه 2100 متر",
-        "note": "Jabal al-Qahar in al-Raith east of Jizan is a 2,100 m peak of the Tihama range",
-        "example": "من قمة القهر تشوف تهامة كلها"
+        "noteAr": "في محافظة الريث شمال شرق جازان، وارتفاعه 2041 متر",
+        "note": "In al-Rayth, north-east of Jazan, rising 2,041 metres",
+        "example": "من قمة القهر تشوف تهامة كلها",
+        "noteSources": [
+          {
+            "title": "Al-Watan: the Qahr mountains in al-Rayth, 2,041 metres",
+            "titleAr": "الوطن: جبال القهر في الريث بجازان ترتفع 2041 مترًا",
+            "url": "https://www.alwatan.com.sa/article/%D8%AC%D8%A8%D8%A7%D9%84-%D8%A7%D9%84%D9%82%D9%87%D8%B1-%D8%AD%D9%8A%D9%86-%D8%AA%D8%B9%D8%A7%D9%86%D9%82-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D8%A8"
+          },
+          {
+            "title": "Saudipedia: the Qahr mountains in al-Rayth governorate",
+            "titleAr": "سعوديبيديا: جبال القهر في محافظة الريث",
+            "url": "https://saudipedia.com/%D8%AC%D8%A8%D8%A7%D9%84-%D8%A7%D9%84%D9%82%D9%87%D8%B1"
+          }
+        ]
       },
       {
         "id": "famous.abu_areesh",
         "text": "أبو عريش",
         "english": "Abu Arish",
         "standard": "أبو عريش",
-        "noteAr": "أبو عريش، محافظة في سهل جازان",
-        "note": "Abu Arish is a governorate in the Jizan plain",
-        "example": "سوق أبو عريش الشعبي فيه كل شي"
+        "noteAr": "محافظة في منطقة جازان",
+        "note": "A governorate of the Jazan region",
+        "example": "سوق أبو عريش الشعبي فيه كل شي",
+        "noteSources": [
+          {
+            "title": "Saudi Encyclopedia (KAPL): the governorates of Jazan",
+            "titleAr": "موسوعة المملكة العربية السعودية: محافظات منطقة جازان",
+            "url": "https://saudiency.kapl.org.sa/regions/jazan/topics/01a2147c-0e62-77b1-a5a3-fb2f1e1b1fbe"
+          },
+          {
+            "title": "Jazan municipality: Abu Arish governorate",
+            "titleAr": "أمانة منطقة جازان: بلدية محافظة أبوعريش",
+            "url": "https://www.jazan.sa/ar/Pages/Municipality.aspx?IdMunicipality=703"
+          }
+        ]
       },
       {
         "id": "famous.bish_jizan",
@@ -8140,26 +8188,62 @@
         "text": "صامطة",
         "english": "Samtah",
         "standard": "صامطة",
-        "noteAr": "صامطة، محافظة في جنوب جازان",
-        "note": "Samtah is a governorate in southern Jizan",
-        "example": "سوق صامطة يجمع أهل القرى"
+        "noteAr": "محافظة في جنوب جازان، وإحدى بواباتها الجنوبية",
+        "note": "A governorate in southern Jazan, one of its southern gateways",
+        "example": "سوق صامطة يجمع أهل القرى",
+        "noteSources": [
+          {
+            "title": "Saudi Encyclopedia (KAPL): the governorates of Jazan",
+            "titleAr": "موسوعة المملكة العربية السعودية: محافظات منطقة جازان",
+            "url": "https://saudiency.kapl.org.sa/regions/jazan/topics/01a2147c-0e62-77b1-a5a3-fb2f1e1b1fbe"
+          },
+          {
+            "title": "Saudipedia: Samta governorate",
+            "titleAr": "سعوديبيديا: محافظة صامطة",
+            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B5%D8%A7%D9%85%D8%B7%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.sabya",
         "text": "صبيا",
         "english": "Sabya",
         "standard": "صبيا",
-        "noteAr": "صبيا، محافظة في جازان",
-        "note": "Sabya is a governorate in Jizan",
-        "example": "سوق صبيا فيه كل الأغراض"
+        "noteAr": "محافظة في منطقة جازان، وأكبرها مساحة وسكانًا",
+        "note": "A governorate of the Jazan region, the largest by area and population",
+        "example": "سوق صبيا فيه كل الأغراض",
+        "noteSources": [
+          {
+            "title": "Saudi Encyclopedia (KAPL): the governorates of Jazan",
+            "titleAr": "موسوعة المملكة العربية السعودية: محافظات منطقة جازان",
+            "url": "https://saudiency.kapl.org.sa/regions/jazan/topics/01a2147c-0e62-77b1-a5a3-fb2f1e1b1fbe"
+          },
+          {
+            "title": "Saudipedia: Sabya governorate",
+            "titleAr": "سعوديبيديا: محافظة صبيا",
+            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B5%D8%A8%D9%8A%D8%A7"
+          }
+        ]
       },
       {
         "id": "famous.al_aridhah",
         "text": "العارضة",
         "english": "Al-Aridhah",
         "standard": "العارضة",
-        "noteAr": "العارضة، محافظة في منطقة جازان",
-        "note": "Al-Aridhah is a governorate in the Jizan region"
+        "noteAr": "محافظة في منطقة جازان، في جزئها الشرقي",
+        "note": "A governorate in the eastern part of the Jazan region",
+        "noteSources": [
+          {
+            "title": "Saudi Encyclopedia (KAPL): the governorates of Jazan",
+            "titleAr": "موسوعة المملكة العربية السعودية: محافظات منطقة جازان",
+            "url": "https://saudiency.kapl.org.sa/regions/jazan/topics/01a2147c-0e62-77b1-a5a3-fb2f1e1b1fbe"
+          },
+          {
+            "title": "Saudipedia: al-Ardha governorate",
+            "titleAr": "سعوديبيديا: محافظة العارضة",
+            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9"
+          }
+        ]
       }
     ],
     "shm": [

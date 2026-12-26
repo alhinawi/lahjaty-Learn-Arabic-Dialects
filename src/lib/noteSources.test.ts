@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and forty-three scoped context notes at two sources each', () => {
+  it('keeps the four hundred and fifty scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -90,8 +90,10 @@ describe('note source metadata', () => {
       ['naj', 'famous.buraidah'], ['naj', 'famous.kharj'], ['naj', 'famous.unaizah'],
       ['hij', 'famous.mutabbaq'], ['hij', 'famous.al_balad'], ['hij', 'famous.jeddah_corniche'],
       ['hij', 'famous.taif_roses'], ['hij', 'famous.makkah_clock'], ['hij', 'famous.al_ula'],
-      ['jiz', 'famous.farasan'], ['jiz', 'famous.dosariyah_castle'], ['jiz', 'famous.wadi_lajab'],
-      ['jiz', 'famous.bish_jizan'],
+      ['jiz', 'famous.mangoo_jazan'], ['jiz', 'famous.fayfa'], ['jiz', 'famous.farasan'],
+      ['jiz', 'famous.dosariyah_castle'], ['jiz', 'famous.wadi_lajab'], ['jiz', 'famous.jabal_al_qahar'],
+      ['jiz', 'famous.abu_areesh'], ['jiz', 'famous.bish_jizan'], ['jiz', 'famous.samta'],
+      ['jiz', 'famous.sabya'], ['jiz', 'famous.al_aridhah'],
       ['shm', 'famous.jubbah'], ['shm', 'famous.jabal_salma'], ['shm', 'famous.faid'],
       ['kuw', 'famous.chetheh'], ['kuw', 'famous.diwaniyya'], ['kuw', 'famous.abraj_al_kuwait'], ['kuw', 'famous.souk_mubarakiya'],
       ['kuw', 'famous.failaka'], ['kuw', 'famous.kuwait_grand_mosque'], ['kuw', 'famous.liberation_tower'], ['kuw', 'famous.jahra'],
