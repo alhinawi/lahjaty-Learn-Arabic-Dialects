@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and nineteen scoped context notes at two sources each', () => {
+  it('keeps the four hundred and twenty-three scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -117,8 +117,8 @@ describe('note source metadata', () => {
       ['sud', 'famous.tuti_island'], ['sud', 'famous.two_niles'], ['sud', 'famous.meroe'], ['sud', 'famous.omdurman'], ['sud', 'famous.port_sudan'], ['sud', 'famous.kassala'], ['sud', 'famous.atbara'], ['sud', 'famous.el_obeid'],
       ['chd', 'famous.ndjamena'], ['chd', 'famous.lake_chad'], ['chd', 'famous.zakouma'], ['chd', 'famous.abeche'], ['chd', 'famous.ennedi'], ['chd', 'famous.sarh'], ['chd', 'famous.moundou'], ['chd', 'famous.ati'], ['chd', 'famous.faya'],
       ['mar', 'famous.jemaa_el_fna'], ['mar', 'famous.hassan_ii_mosque'], ['mar', 'famous.marrakech'], ['mar', 'famous.fes'], ['mar', 'famous.agadir'], ['mar', 'famous.essaouira'],
-      ['jeb', 'famous.shefshawen'], ['jeb', 'famous.tetouan'], ['jeb', 'famous.assilah'], ['jeb', 'famous.tangier'],
-      ['jeb', 'famous.nador'], ['jeb', 'famous.ouazzane'], ['jeb', 'famous.larache'], ['jeb', 'famous.martil'], ['alg', 'famous.rai_music'], ['alg', 'famous.casbah_algiers'], ['alg', 'famous.maqam_echahid'], ['alg', 'famous.ketchaoua'], ['alg', 'famous.oran'], ['alg', 'famous.tipaza'], ['tun', 'famous.carthage'], ['tun', 'famous.zitouna'], ['tun', 'famous.kairouan'], ['tun', 'famous.sousse'], ['tun', 'famous.djerba'], ['tun', 'famous.monastir'],
+      ['jeb', 'famous.shefshawen'], ['jeb', 'famous.aicha_kandicha'], ['jeb', 'famous.tetouan'], ['jeb', 'famous.assilah'], ['jeb', 'famous.tangier'],
+      ['jeb', 'famous.rif_mountains'], ['jeb', 'famous.alhoceima'], ['jeb', 'famous.nador'], ['jeb', 'famous.ouazzane'], ['jeb', 'famous.larache'], ['jeb', 'famous.martil'], ['jeb', 'famous.ketama'], ['alg', 'famous.rai_music'], ['alg', 'famous.casbah_algiers'], ['alg', 'famous.maqam_echahid'], ['alg', 'famous.ketchaoua'], ['alg', 'famous.oran'], ['alg', 'famous.tipaza'], ['tun', 'famous.carthage'], ['tun', 'famous.zitouna'], ['tun', 'famous.kairouan'], ['tun', 'famous.sousse'], ['tun', 'famous.djerba'], ['tun', 'famous.monastir'],
       ['tri', 'famous.bazeen'], ['tri', 'famous.red_castle'], ['tri', 'famous.old_town_tripoli'], ['tri', 'famous.sabratha'], ['tri', 'famous.zuwara'],
       ['tri', 'famous.ghadames'], ['tri', 'famous.leptis'], ['tri', 'famous.misrata'], ['tri', 'famous.zliten'], ['tri', 'famous.tajoura'], ['tri', 'famous.zawiya'],
       ['ben', 'famous.mbatten'], ['ben', 'famous.souk_el_jarid'], ['ben', 'famous.jami3at_benghazi'],
