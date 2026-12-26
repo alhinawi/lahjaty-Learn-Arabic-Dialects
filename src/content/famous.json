@@ -2740,8 +2740,8 @@
         "text": "أنا نقول",
         "english": "I say",
         "standard": "أنا أقول",
-        "noteAr": "«نقول» فيها النون بدل الألف، فبتشيل معنى «أنا» في الفعل",
-        "note": "The n- stands in for the alef, so the verb carries the 'I' by itself",
+        "noteAr": "النون بتحل محل الألف في أول الفعل، فبتشيل معنى «أنا»",
+        "note": "The n- replaces the alef at the start of the verb, so the verb carries the 'I'",
         "example": "أنا نقول نروح دمنهور بكرة"
       },
       {
@@ -2768,8 +2768,8 @@
         "text": "قوي",
         "english": "Very",
         "standard": "جدًّا",
-        "noteAr": "بتتقال بعد الصفة للتأكيد: حلو قوي، كبير قوي",
-        "note": "Put after an adjective for emphasis: really good, really big",
+        "noteAr": "بتيجي بعد الوصف عشان تبالغ فيه، مش قبله",
+        "note": "It follows the adjective to exaggerate it, never comes before it",
         "example": "الرز طالع حلو قوي",
         "concept": "very"
       },
@@ -2778,8 +2778,8 @@
         "text": "الغيط",
         "english": "The field",
         "standard": "الحقل",
-        "noteAr": "البحيرة أرض زراعية واسعة، والغيط هو الحقل اللي بيتزرع",
-        "note": "Beheira is wide farmland; el-gheet is the field where crops are grown",
+        "noteAr": "البحيرة أرض زراعية واسعة",
+        "note": "Beheira is wide farmland",
         "example": "نروح الغيط بدري قبل الحرّ",
         "noteSources": [
           {

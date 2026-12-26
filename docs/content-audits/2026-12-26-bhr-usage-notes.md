@@ -5,7 +5,7 @@ Scope: the ten Beheira cards that still had a note and no sources, plus one Daka
 ## el-gheet: sourced
 
 Note before: «البحيرة أرض زراعية واسعة، والغيط في كل حكاية».
-Note now: «البحيرة أرض زراعية واسعة، والغيط هو الحقل اللي بيتزرع».
+Note now: «البحيرة أرض زراعية واسعة». The rest of the old note was cut: the word's meaning is already in the meaning row, and a note that repeats its own headword is what this pass removes.
 
 The Beheira clause now has two independent sources:
 
@@ -20,9 +20,9 @@ Each of these carried a claim about how Beheira and Alexandria speak. No second 
 
 | Card | Before | Now |
 | --- | --- | --- |
-| أنا نقول | «البحيرة جارة إسكندرية، فبتقول «ن» للمتكلّم زيها» | ««نقول» فيها النون بدل الألف، فبتشيل معنى «أنا» في الفعل» |
+| أنا نقول | «البحيرة جارة إسكندرية، فبتقول «ن» للمتكلّم زيها» | «النون بتحل محل الألف في أول الفعل، فبتشيل معنى «أنا»» |
 | يا جدع | «نداء شبابي مشهور في البحيرة وإسكندرية» | «نداء لصاحبك، بيبقى بين الصحاب أو في هزار» |
-| قوي | «بالقاف زي إسكندرية» | «بتتقال بعد الصفة للتأكيد: حلو قوي، كبير قوي» |
+| قوي | «بالقاف زي إسكندرية» | «بتيجي بعد الوصف عشان تبالغ فيه، مش قبله» |
 
 ## Dakahlia: نتقابل عالكورنيش
 
