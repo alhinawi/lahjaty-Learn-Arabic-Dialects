@@ -14,14 +14,16 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and twenty-seven scoped context notes at two sources each', () => {
+  it('keeps the four hundred and thirty-one scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
       ['cai', 'famous.al_azhar'], ['cai', 'famous.muizz_street'], ['cai', 'famous.cairo_citadel'],
       ['cai', 'famous.pyramids'], ['cai', 'famous.hussein_mosque'], ['cai', 'famous.sultan_hassan'],
       ['cai', 'famous.amr_mosque'],
-      ['alx', 'famous.qaitbay'], ['alx', 'famous.bibliotheca'], ['alx', 'famous.raml_tram'], ['alx', 'famous.montaza'], ['alx', 'famous.ras_el_tin'], ['alx', 'famous.borg_el_arab'],
+      ['alx', 'famous.qaitbay'], ['alx', 'famous.bibliotheca'], ['alx', 'famous.kabda_iskandarani'], ['alx', 'famous.raml_tram'],
+      ['alx', 'famous.stanley_bridge'], ['alx', 'famous.bahary'], ['alx', 'famous.montaza'], ['alx', 'famous.ras_el_tin'],
+      ['alx', 'famous.agami'], ['alx', 'famous.borg_el_arab'],
       ['shq', 'famous.tell_basta'], ['shq', 'famous.ahmed_orabi'], ['shq', 'famous.ashar_ramadan'], ['shq', 'famous.bilbeis'], ['shq', 'famous.san_el_hagar'],
       ['dkh', 'famous.gamasa'], ['dkh', 'famous.dar_ibn_luqman'], ['dkh', 'famous.lake_manzala'], ['dkh', 'famous.om_kalthoum'], ['dkh', 'famous.mit_ghamr'], ['dkh', 'famous.belqas'],
       ['mnf', 'famous.mit_abu_el_kom'], ['mnf', 'famous.sers_el_layan'], ['mnf', 'famous.shebin_el_kom'], ['mnf', 'famous.sadat_city'], ['mnf', 'famous.ashmoun_kilim'],

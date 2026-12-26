@@ -1258,9 +1258,21 @@
         "text": "كبدة إسكندراني",
         "english": "Alexandrian liver sandwich",
         "standard": "كبدة إسكندراني",
-        "noteAr": "كبدة مقلية بالثوم والشطة في عيش فينو، سندوتش إسكندراني",
-        "note": "The Alexandrian liver sandwich: fried liver with garlic and chili in fino bread",
-        "example": "كبدة إسكندراني على الكورنيش ولا أحلى"
+        "noteAr": "كبدة مقلية بالثوم والفلفل الحار في عيش فينو، سندوتش إسكندراني",
+        "note": "Fried liver with garlic and hot pepper in a fino roll, an Alexandria sandwich",
+        "example": "كبدة إسكندراني على الكورنيش ولا أحلى",
+        "noteSources": [
+          {
+            "title": "Washwasha: the original Alexandrian liver recipe with fino bread",
+            "titleAr": "وشوشة: وصفة كبدة الفلاح الإسكندراني الأصلية والعيش الفينو",
+            "url": "https://www.washwasha.org/513150"
+          },
+          {
+            "title": "Madaqat: the Alexandrian liver sandwich",
+            "titleAr": "مذاقات: سندويتش كبدة إسكندراني",
+            "url": "https://madaqat.com/n/107/%D8%B3%D9%86%D8%AF%D9%88%D9%8A%D8%AA%D8%B4-%D9%83%D8%A8%D8%AF%D8%A9-%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D8%A7%D9%86%D9%8A"
+          }
+        ]
       },
       {
         "id": "famous.raml_tram",
@@ -1288,18 +1300,42 @@
         "text": "كوبري ستانلي",
         "english": "Stanley Bridge",
         "standard": "كوبري ستانلي",
-        "noteAr": "كوبري ستانلي بيمتد على البحر في إسكندرية",
-        "note": "Stanley Bridge stretches over the sea in Alexandria",
-        "example": "صورة الغروب من ستانلي كلاسيك"
+        "noteAr": "كوبري ستانلي في إسكندرية، اتبنى فوق خليج ستانلي على الكورنيش، واتفتح سنة 2001",
+        "note": "Stanley Bridge in Alexandria was built over Stanley bay along the Corniche and opened in 2001",
+        "example": "صورة الغروب من ستانلي كلاسيك",
+        "noteSources": [
+          {
+            "title": "Arab Contractors: the Stanley bridge in Alexandria",
+            "titleAr": "المقاولون العرب: كوبري ستانلي بالإسكندرية",
+            "url": "https://www.arabcont.com/Projects/Details/176?culture=ar"
+          },
+          {
+            "title": "CNN Arabic: Stanley bridge over the Stanley bay",
+            "titleAr": "سي إن إن عربية: كوبري ستانلي على خليج ستانلي",
+            "url": "https://arabic.cnn.com/travel/article/2020/02/20/stanley-bridge-alexandria-egypt"
+          }
+        ]
       },
       {
         "id": "famous.bahary",
         "text": "بحري",
         "english": "Bahary and Anfoushi",
         "standard": "بحري",
-        "noteAr": "بحري والأنفوشي، حي الصيادين القديم في إسكندرية، بلد السمك والمراكب",
-        "note": "Bahary and Anfoushi form Alexandria's old fishermen quarter, home of fish and boats",
-        "example": "السمك في بحري غير أي حتة"
+        "noteAr": "بحري والأنفوشي، منطقة قديمة في إسكندرية، وفيها حلقة السمك اللي بقالها أكتر من 200 سنة",
+        "note": "Bahary and Anfoushi are an old Alexandria quarter, home to a fish market more than 200 years old",
+        "example": "السمك في بحري غير أي حتة",
+        "noteSources": [
+          {
+            "title": "Al Jazeera: the Anfoushi fish market, Alexandria's best-known market",
+            "titleAr": "الجزيرة نت: حلقة السمك بالأنفوشي.. أشهر أسواق الإسكندرية",
+            "url": "https://www.aljazeera.net/misc/2019/7/22/%d8%ad%d9%84%d9%82%d8%a9-%d8%a7%d9%84%d8%b3%d9%85%d9%83-%d8%a8%d8%a7%d9%84%d8%a3%d9%86%d9%81%d9%88%d8%b4%d9%8a-%d8%a3%d8%b4%d9%87%d8%b1-%d8%a3%d8%b3%d9%88%d8%a7%d9%82"
+          },
+          {
+            "title": "Dostor: the Anfoushi name and Bahary in Alexandria",
+            "titleAr": "الدستور: الأنفوشي.. ما سر الاسم الذي حيّر المؤرخين في بحري بالإسكندرية؟",
+            "url": "https://www.dostor.org/5755419"
+          }
+        ]
       },
       {
         "id": "famous.montaza",
@@ -1348,9 +1384,21 @@
         "text": "العجمي",
         "english": "Agami",
         "standard": "العجمي",
-        "noteAr": "العجمي، منطقة المصايف في غرب إسكندرية",
-        "note": "Agami is Alexandria's western beach district",
-        "example": "العجمي مليانة مصيفين في الصيف"
+        "noteAr": "العجمي، حي في إسكندرية على البحر، من مصايفها المعروفة",
+        "note": "Agami is a district of Alexandria on the sea, one of its best-known summer spots",
+        "example": "العجمي مليانة مصيفين في الصيف",
+        "noteSources": [
+          {
+            "title": "Al-Masry Al-Youm: the governor tours nine Agami beaches before summer",
+            "titleAr": "المصري اليوم: محافظ الإسكندرية يطلب ترسيم حدود 9 شواطئ بالعجمي",
+            "url": "https://www.almasryalyoum.com/news/details/3435684"
+          },
+          {
+            "title": "HCSR: Alexandria under the microscope, the Agami district",
+            "titleAr": "مركز الحماية الاجتماعية: الإسكندرية تحت المجهر.. حي العجمي",
+            "url": "https://www.hcsr-eg.org/posts/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%85%D8%AC%D9%87%D8%B1-%D8%AA%D8%A7%D8%B3%D8%B9%D9%8B%D8%A7-%D8%AD%D9%8A-%D8%A7%D9%84%D8%B9%D8%AC%D9%85"
+          }
+        ]
       },
       {
         "id": "famous.borg_el_arab",
