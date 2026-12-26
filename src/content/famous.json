@@ -1807,21 +1807,9 @@
         "text": "نتقابل عالكورنيش",
         "english": "Let's meet at the corniche",
         "standard": "لنلتقِ عند الكورنيش",
-        "noteAr": "كورنيش النيل في المنصورة مكان الخروج المفضل عند أهلها",
-        "note": "Mansoura's Nile corniche is where people in the city go to hang out",
-        "example": "بالليل نتقابل عالكورنيش ونشرب حاجة",
-        "noteSources": [
-          {
-            "title": "Al-Masry Al-Youm: the Mansoura promenade, a free outing on the Nile",
-            "titleAr": "المصري اليوم: ممشى المنصورة خروجة مجانية",
-            "url": "https://www.almasryalyoum.com/news/details/4244148"
-          },
-          {
-            "title": "Ahram: the tourist promenade on the Mansoura Nile",
-            "titleAr": "الأهرام: الممشى السياحي على نيل المنصورة متنفس للأسر",
-            "url": "https://gate.ahram.org.eg/daily/news/204730/29/927989/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/%D8%A7%D9%84%D9%85%D9%85%D8%B4%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%89-%D8%B9%D9%84%D9%89-%D9%86%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%85%D8%AA%D9%86%D9%81%D8%B3-%D9%84%D9%84%D8%A3%D8%B3%D8%B1-%D9%88%D9%8A%D9%88%D9%81%D8%B1-.aspx"
-          }
-        ]
+        "noteAr": "عبارة بيتفق بيها الناس على قعدة بالليل: «نتقابل» وبعدها المكان",
+        "note": "How people agree on an evening meet-up: 'we meet', then the place",
+        "example": "بالليل نتقابل عالكورنيش ونشرب حاجة"
       },
       {
         "id": "famous.yalla_3al_2ahwa",
@@ -2752,8 +2740,8 @@
         "text": "أنا نقول",
         "english": "I say",
         "standard": "أنا أقول",
-        "noteAr": "البحيرة جارة إسكندرية، فبتقول «ن» للمتكلّم زيها",
-        "note": "Beheira neighbors Alexandria, so it also uses 'n-' for 'I'",
+        "noteAr": "«نقول» فيها النون بدل الألف، فبتشيل معنى «أنا» في الفعل",
+        "note": "The n- stands in for the alef, so the verb carries the 'I' by itself",
         "example": "أنا نقول نروح دمنهور بكرة"
       },
       {
@@ -2770,8 +2758,8 @@
         "text": "يا جدع",
         "english": "Hey man",
         "standard": "يا صديقي",
-        "noteAr": "نداء شبابي مشهور في البحيرة وإسكندرية",
-        "note": "A young people's call heard in Beheira and Alexandria",
+        "noteAr": "نداء لصاحبك، بيبقى بين الصحاب أو في هزار",
+        "note": "A call to a friend, between mates or in jest",
         "example": "تعالى يا جدع نشرب شاي",
         "concept": "buddy"
       },
@@ -2780,8 +2768,8 @@
         "text": "قوي",
         "english": "Very",
         "standard": "جدًّا",
-        "noteAr": "بالقاف زي إسكندرية",
-        "note": "With the Q, like Alexandria",
+        "noteAr": "بتتقال بعد الصفة للتأكيد: حلو قوي، كبير قوي",
+        "note": "Put after an adjective for emphasis: really good, really big",
         "example": "الرز طالع حلو قوي",
         "concept": "very"
       },
@@ -2790,9 +2778,21 @@
         "text": "الغيط",
         "english": "The field",
         "standard": "الحقل",
-        "noteAr": "البحيرة أرض زراعية واسعة، والغيط في كل حكاية",
-        "note": "Beheira is wide farmland, and the field is in every story",
-        "example": "نروح الغيط بدري قبل الحرّ"
+        "noteAr": "البحيرة أرض زراعية واسعة، والغيط هو الحقل اللي بيتزرع",
+        "note": "Beheira is wide farmland; el-gheet is the field where crops are grown",
+        "example": "نروح الغيط بدري قبل الحرّ",
+        "noteSources": [
+          {
+            "title": "Al-Ahram: Beheira, the basket of Egypt's farm production",
+            "titleAr": "الأهرام: البحيرة سلة الإنتاج الزراعى",
+            "url": "https://gate.ahram.org.eg/Massai/News/3708387.aspx"
+          },
+          {
+            "title": "Ahl Masr: Beheira's farm sector, 1.9 million feddans planted",
+            "titleAr": "أهل مصر: قطاع الزراعة بالبحيرة، إجمالي الأراضي المنزرعة 1.9 مليون فدان",
+            "url": "https://ahlmasrnews.com/news/cases-news/12949520/%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A8%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B2%D8%B1%D8%B9%D8%A9-19-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%81%D8%AF%D8%A7%D9%86"
+          }
+        ]
       },
       {
         "id": "famous.foot_3alayya",
