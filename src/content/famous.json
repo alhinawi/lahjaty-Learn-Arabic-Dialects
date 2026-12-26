@@ -7658,8 +7658,8 @@
         "text": "إيش؟",
         "english": "What?",
         "standard": "ماذا؟",
-        "noteAr": "كلمة السؤال الحجازية، مشهورة في جدة ومكة",
-        "note": "The Hejazi question word, famous in Jeddah and Mecca",
+        "noteAr": "كلمة السؤال الحجازية",
+        "note": "The Hijazi question word",
         "example": "إيش تبغى تتعشّى؟",
         "concept": "what"
       },
@@ -7708,8 +7708,8 @@
         "text": "كدا",
         "english": "Like this",
         "standard": "هكذا",
-        "noteAr": "قريبة من المصري، ومشهورة في جدة",
-        "note": "Close to Egyptian, very common in Jeddah",
+        "noteAr": "بتتقال لما تشاور على حاجة أو توافق على شكلها",
+        "note": "Said when you point at something or agree with how it is",
         "example": "خلّيها كدا، حلوة",
         "concept": "like_this"
       },
@@ -7808,9 +7808,21 @@
         "text": "المسجد الحرام",
         "english": "the Grand Mosque of Makkah",
         "standard": "المسجد الحرام",
-        "noteAr": "المسجد الحرام في قلب مكة، وفيه الكعبة",
-        "note": "The Grand Mosque in the heart of Makkah, home of the Kaaba",
-        "example": "المسجد الحرام بيسع ملايين المصلين"
+        "noteAr": "المسجد الحرام في مكة، والكعبة في وسطه",
+        "note": "The Grand Mosque in Mecca, with the Kaaba at its centre",
+        "example": "المسجد الحرام بيسع ملايين المصلين",
+        "noteSources": [
+          {
+            "title": "Makkah municipality: Mecca, home of the Grand Mosque and the Kaaba",
+            "titleAr": "أمانة العاصمة المقدسة: مكة موطن المسجد الحرام والكعبة",
+            "url": "https://hmm.gov.sa/about-makkah"
+          },
+          {
+            "title": "Saudipedia: the Grand Mosque",
+            "titleAr": "سعوديبيديا: المسجد الحرام",
+            "url": "https://saudipedia.com/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85"
+          }
+        ]
       },
       {
         "id": "famous.jeddah_corniche",
@@ -7880,9 +7892,21 @@
         "text": "المدينة المنورة",
         "english": "Madinah",
         "standard": "المدينة المنورة",
-        "noteAr": "المدينة المنورة، طيبة الطيبة، وفيها المسجد النبوي الشريف",
-        "note": "Madinah is the Prophet's city, home of the Prophet's Mosque",
-        "example": "جو المدينة غير في رمضان"
+        "noteAr": "فيها المسجد النبوي الشريف",
+        "note": "Home to the Prophet’s Mosque",
+        "example": "جو المدينة غير في رمضان",
+        "noteSources": [
+          {
+            "title": "Visit Saudi: the Prophet's Mosque",
+            "titleAr": "روح السعودية: المسجد النبوي",
+            "url": "https://www.visitsaudi.com/ar/madinah/attractions/the-prophet-mosque"
+          },
+          {
+            "title": "Ministry of Hajj and Umrah: information on the Prophet's Mosque",
+            "titleAr": "وزارة الحج والعمرة: معلومات عن المسجد النبوي",
+            "url": "https://haj.gov.sa/ar/Al-Madinah-Al-Munawwarah/Information-About-the-Prophets-Mosque"
+          }
+        ]
       },
       {
         "id": "famous.al_ula",
@@ -7910,18 +7934,42 @@
         "text": "ينبع",
         "english": "Yanbu",
         "standard": "ينبع",
-        "noteAr": "ينبع، مدينة البحر الأحمر شمال جدة، فيها الصناعية والبحر التاريخي",
-        "note": "Yanbu on the Red Sea, north of Jeddah, has an industrial side and a historic old town",
-        "example": "ينبع البحر أحلى مكان للعائلات"
+        "noteAr": "مدينة على ساحل البحر الأحمر، وفيها ينبع الصناعية",
+        "note": "A city on the Red Sea coast, home to Yanbu Industrial City",
+        "example": "ينبع البحر أحلى مكان للعائلات",
+        "noteSources": [
+          {
+            "title": "Saudipedia: Yanbu governorate",
+            "titleAr": "سعوديبيديا: محافظة ينبع",
+            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%8A%D9%86%D8%A8%D8%B9"
+          },
+          {
+            "title": "Royal Commission for Jubail and Yanbu: Yanbu Industrial City",
+            "titleAr": "الهيئة الملكية للجبيل وينبع: مدينة ينبع الصناعية",
+            "url": "https://www.rcjy.gov.sa/yanbu"
+          }
+        ]
       },
       {
         "id": "famous.rabigh",
         "text": "رابغ",
         "english": "Rabigh",
         "standard": "رابغ",
-        "noteAr": "رابغ، مدينة على البحر الأحمر بين جدة وينبع، وفيها مصفاة بترو رابغ",
-        "note": "Rabigh is a Red Sea town between Jeddah and Yanbu, home to the Petro Rabigh refinery",
-        "example": "رابغ على طريق جدة المدينة الساحلي"
+        "noteAr": "محافظة ساحلية على البحر الأحمر، وفيها مصفاة بترو رابغ",
+        "note": "A coastal governorate on the Red Sea, home to the Petro Rabigh refinery",
+        "example": "رابغ على طريق جدة المدينة الساحلي",
+        "noteSources": [
+          {
+            "title": "Saudipedia: Rabigh governorate",
+            "titleAr": "سعوديبيديا: محافظة رابغ",
+            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B1%D8%A7%D8%A8%D8%BA"
+          },
+          {
+            "title": "Petro Rabigh: about the company",
+            "titleAr": "بترو رابغ: نبذة عنا",
+            "url": "https://www.petrorabigh.com/ar/AboutPRC/WhoWeAre/Pages/AboutUs.aspx"
+          }
+        ]
       }
     ],
     "jiz": [
