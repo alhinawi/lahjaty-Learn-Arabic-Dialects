@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and twenty-three scoped context notes at two sources each', () => {
+  it('keeps the four hundred and twenty-seven scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -126,7 +126,8 @@ describe('note source metadata', () => {
       ['ben', 'famous.al_marj'], ['ben', 'famous.derna'], ['ben', 'famous.qubba'], ['ben', 'famous.ajdabiya'],
       ['has', 'famous.chinguetti'], ['has', 'famous.ouadane'], ['has', 'famous.nouakchott'], ['has', 'famous.banc_darguin'], ['has', 'famous.oualata'], ['has', 'famous.atar'], ['has', 'famous.tidjikja'], ['has', 'famous.kiffa'], ['has', 'famous.nema'],
       ['cnl', 'famous.new_suez_canal'], ['cnl', 'famous.el_qantara'], ['cnl', 'famous.bitter_lakes'], ['cnl', 'famous.ain_sokhna'],
-      ['cnl', 'famous.galala_city'], ['cnl', 'famous.fayed'], ['cnl', 'famous.tell_el_kebir'],
+      ['cnl', 'famous.galala_city'], ['cnl', 'famous.port_tawfik'], ['cnl', 'famous.fayed'], ['cnl', 'famous.tell_el_kebir'],
+      ['cnl', 'famous.abu_suweir'], ['cnl', 'famous.qassassin'], ['cnl', 'famous.nefisha'],
       ['bdw', 'famous.tamr_siwa'], ['bdw', 'famous.sadu'], ['bdw', 'famous.jabal_dakrur'], ['bdw', 'famous.shali_fortress'],
       ['bdw', 'famous.gebel_mawta'], ['bdw', 'famous.siwa_olives'], ['bdw', 'famous.salloum'], ['bdw', 'famous.dabaa'],
       ['bdw', 'famous.fatnas'], ['bdw', 'famous.ras_el_hekma'], ['bdw', 'famous.rommel_beach'],

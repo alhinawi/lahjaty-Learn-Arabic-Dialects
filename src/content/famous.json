@@ -14046,9 +14046,21 @@
         "text": "بور توفيق",
         "english": "Port Tawfik",
         "standard": "بور توفيق",
-        "noteAr": "بور توفيق، أول حي في السويس اتبنى مع حفر قناة السويس",
-        "note": "Port Tawfik was the first Suez district, built while the canal was being dug",
-        "example": "بور توفيق من أيام ديليسيبس"
+        "noteAr": "بور توفيق، منطقة في السويس اتسمّت بعد حفر القناة، سكنها العاملين الأجانب في قناة السويس",
+        "note": "Port Tawfik is a Suez area that grew after the canal was dug, home to the canal's foreign workers",
+        "example": "بور توفيق من أيام ديليسيبس",
+        "noteSources": [
+          {
+            "title": "Newsroom: the Frenchawi garden in Port Tawfik",
+            "titleAr": "نيوز رووم: الحديقة الفرنساوي ببور توفيق.. تاريخ عريق",
+            "url": "https://www.newsroom.info/314445"
+          },
+          {
+            "title": "Youm7: 100 years of the canal authority villas in Port Tawfik",
+            "titleAr": "اليوم السابع: 100 عام على بناء فيلات بور توفيق بالسويس للعاملين بالقناة",
+            "url": "https://www.youm7.com/story/2021/4/29/%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D9%84%D9%87%D8%A7-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-100-%D8%B9%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A%D9%84%D8%A7%D8%AA-%D8%A8%D9%88%D8%B1-%D8%AA%D9%88%D9%81%D9%8A%D9%82/5299146"
+          }
+        ]
       },
       {
         "id": "famous.fayed",
@@ -14097,27 +14109,60 @@
         "text": "أبو صوير",
         "english": "Abu Suweir",
         "standard": "أبو صوير",
-        "noteAr": "أبو صوير، مدينة في غرب الإسماعيلية، مشهورة بزراعة الفراولة والمانجو",
-        "note": "Abu Suweir is a town in western Ismailia, known for strawberries and mangoes",
-        "example": "فراولة أبو صوير بتتصدّر لأوروبا"
+        "noteAr": "أبو صوير، مركز ومدينة في الإسماعيلية، بيتزرع فيه الفراولة",
+        "note": "Abu Suweir is a centre and town in Ismailia where strawberries are grown",
+        "noteSources": [
+          {
+            "title": "Youm7: a delegation visits the greenhouses of Abu Suweir in Ismailia",
+            "titleAr": "اليوم السابع: وفد متعدد الجنسيات يتفقد الزراعات المحمية بمركز أبو صوير فى الإسماعيلية",
+            "url": "https://www.youm7.com/story/2022/11/23/%d9%88%d9%81%d8%af-%d9%85%d8%aa%d8%b9%d8%af%d8%af-%d8%a7%d9%84%d8%ac%d9%86%d8%b3%d9%8a%d8%a7%d8%aa-%d9%8a%d8%aa%d9%81%d9%82%d8%af-%d8%a7%d9%84%d8%b2%d8%b1%d8%a7%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ad%d9%85%d9%8a%d8%a9-%d8%a8%d9%85%d8%b1%d9%83%d8%b2-%d8%a3%d8%a8%d9%88-%d8%b5%d9%88%d9%8a%d8%b1-%d9%81%d9%89/5986976"
+          },
+          {
+            "title": "Masrawy: Ismailia plans to expand its strawberry acreage",
+            "titleAr": "مصراوي: الإسماعيلية تخطط لزيادة مساحات زراعة الفراولة",
+            "url": "https://www.masrawy.com/news/news_regions/details/2025/2/28/2735747/%D9%81%D9%8A-%D9%8A%D9%88%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D9%85%D8%B3%D8%A7%D8%AD%D8%A7%D8%AA-%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%88%D9%84%D8%A9-%D8%B5%D9%88%D8%B1"
+          }
+        ]
       },
       {
         "id": "famous.qassassin",
         "text": "القصاصين",
         "english": "El-Qassassin",
         "standard": "القصاصين",
-        "noteAr": "القصاصين، مدينة على ترعة الإسماعيلية في غرب المحافظة",
-        "note": "El-Qassassin is a town on the Ismailia canal in the west of the governorate",
-        "example": "القصاصين على طريق القاهرة إسماعيلية"
+        "noteAr": "القصاصين، مدينة قديمة في الإسماعيلية، اسمها من قصاصي الأثر، وترعة الإسماعيلية بتعدّي فيها",
+        "note": "El-Qassassin is an old Ismailia town named after trackers, with the Ismailia canal running through it",
+        "noteSources": [
+          {
+            "title": "Al-Daleel News: the history of Qassassin al-Jadida",
+            "titleAr": "الدليل نيوز: تاريخ مدينة القصاصين الجديدة",
+            "url": "https://aldaleelnews.com/2018/11/%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%a7%d8%b5%d9%8a%d9%86-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9/"
+          },
+          {
+            "title": "Vetogate: the Ismailia canal at Qassassin",
+            "titleAr": "فيتو: ترعة الإسماعيلية بالقصاصين",
+            "url": "https://www.vetogate.com/4421849"
+          }
+        ]
       },
       {
         "id": "famous.nefisha",
         "text": "نفيشة",
         "english": "Nefisha",
         "standard": "نفيشة",
-        "noteAr": "نفيشة، قرية تاريخية جنوب الإسماعيلية، مرت عليها حروب القناة",
-        "note": "Nefisha is a historic village south of Ismailia, crossed by the Canal wars",
-        "example": "نفيشة على طريق السويس"
+        "noteAr": "نفيشة، من أقدم قرى الإسماعيلية، غرب مدينة الإسماعيلية، وفيها متحف دبابات من حرب 1973",
+        "note": "Nefisha is one of Ismailia's oldest villages, west of the city, with a tank museum from the 1973 war",
+        "noteSources": [
+          {
+            "title": "Elbalad: Nefisha, the village hoping to become a district",
+            "titleAr": "البلد: قرية نفيشة تحلم بلقب «حي»",
+            "url": "https://www.elbalad.news/3406020"
+          },
+          {
+            "title": "Youm7: the Abu Atwa tank museum in Nefisha",
+            "titleAr": "اليوم السابع: تطوير متحف دبابات أبو عطوة بقرية نفيشة",
+            "url": "https://www.youm7.com/story/2017/11/1/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D8%AA%D8%AD%D9%81-%D8%AF%D8%A8%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A3%D8%A8%D9%88-%D8%B9%D8%B7%D9%88%D8%A9-%D9%88%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D9%87-%D8%A5%D9%84%D9%89-%D9%85%D8%B2%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%AD%D9%89/3488268"
+          }
+        ]
       }
     ],
     "bdw": [
