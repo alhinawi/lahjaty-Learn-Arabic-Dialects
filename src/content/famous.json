@@ -1807,9 +1807,21 @@
         "text": "نتقابل عالكورنيش",
         "english": "Let's meet at the corniche",
         "standard": "لنلتقِ عند الكورنيش",
-        "noteAr": "كورنيش النيل في المنصورة هو مكان الخروج الأشهر",
-        "note": "Mansoura's Nile corniche is the go-to place to hang out",
-        "example": "بالليل نتقابل عالكورنيش ونشرب حاجة"
+        "noteAr": "كورنيش النيل في المنصورة مكان الخروج المفضل عند أهلها",
+        "note": "Mansoura's Nile corniche is where people in the city go to hang out",
+        "example": "بالليل نتقابل عالكورنيش ونشرب حاجة",
+        "noteSources": [
+          {
+            "title": "Al-Masry Al-Youm: the Mansoura promenade, a free outing on the Nile",
+            "titleAr": "المصري اليوم: ممشى المنصورة خروجة مجانية",
+            "url": "https://www.almasryalyoum.com/news/details/4244148"
+          },
+          {
+            "title": "Ahram: the tourist promenade on the Mansoura Nile",
+            "titleAr": "الأهرام: الممشى السياحي على نيل المنصورة متنفس للأسر",
+            "url": "https://gate.ahram.org.eg/daily/news/204730/29/927989/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/%D8%A7%D9%84%D9%85%D9%85%D8%B4%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%89-%D8%B9%D9%84%D9%89-%D9%86%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%85%D8%AA%D9%86%D9%81%D8%B3-%D9%84%D9%84%D8%A3%D8%B3%D8%B1-%D9%88%D9%8A%D9%88%D9%81%D8%B1-.aspx"
+          }
+        ]
       },
       {
         "id": "famous.yalla_3al_2ahwa",
@@ -1938,9 +1950,21 @@
         "text": "كورنيش المنصورة",
         "english": "the Mansoura corniche",
         "standard": "كورنيش المنصورة",
-        "noteAr": "كورنيش المنصورة على فرع دمياط من النيل، نزهة أهل المحافظة كل مساء",
-        "note": "Mansoura's corniche runs on the Damietta branch of the Nile, the governorate's evening promenade",
-        "example": "الكورنيش في المنصورة بيتزحم بالليل"
+        "noteAr": "كورنيش المنصورة على النيل، بيتنزّه عليه أهل الدقهلية بالليل",
+        "note": "Mansoura's corniche runs along the Nile, where Dakahlia families walk in the evening",
+        "example": "الكورنيش في المنصورة بيتزحم بالليل",
+        "noteSources": [
+          {
+            "title": "Al-Masry Al-Youm: the Mansoura promenade, a free outing on the Nile",
+            "titleAr": "المصري اليوم: ممشى المنصورة خروجة مجانية",
+            "url": "https://www.almasryalyoum.com/news/details/4244148"
+          },
+          {
+            "title": "Ahram: the tourist promenade on the Mansoura Nile",
+            "titleAr": "الأهرام: الممشى السياحي على نيل المنصورة متنفس للأسر",
+            "url": "https://gate.ahram.org.eg/daily/news/204730/29/927989/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/%D8%A7%D9%84%D9%85%D9%85%D8%B4%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%89-%D8%B9%D9%84%D9%89-%D9%86%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%85%D8%AA%D9%86%D9%81%D8%B3-%D9%84%D9%84%D8%A3%D8%B3%D8%B1-%D9%88%D9%8A%D9%88%D9%81%D8%B1-.aspx"
+          }
+        ]
       },
       {
         "id": "famous.mit_ghamr",
@@ -1970,7 +1994,19 @@
         "standard": "المنزلة",
         "noteAr": "المنزلة، مدينة ومركز بمحافظة الدقهلية",
         "note": "El-Manzala is a city and district in Dakahlia Governorate",
-        "example": "أنا من المنزلة"
+        "example": "أنا من المنزلة",
+        "noteSources": [
+          {
+            "title": "Ahram: the head of El-Manzala centre and city",
+            "titleAr": "الأهرام: رئيس مركز ومدينة المنزلة",
+            "url": "https://gate.ahram.org.eg/News/5542747.aspx"
+          },
+          {
+            "title": "Elbalad: schools opened in El-Manzala centre",
+            "titleAr": "البلاد: افتتاح مدارس بمركز المنزلة",
+            "url": "https://www.elbalad.news/5461326"
+          }
+        ]
       },
       {
         "id": "famous.aga",
@@ -1979,7 +2015,19 @@
         "standard": "أجا",
         "noteAr": "أجا، مدينة ومركز بمحافظة الدقهلية",
         "note": "Aga is a city and district in Dakahlia Governorate",
-        "example": "أنا رايح أجا بكرة"
+        "example": "أنا رايح أجا بكرة",
+        "noteSources": [
+          {
+            "title": "Vetogate: a tour inside the Aga centre and city offices",
+            "titleAr": "فيتو: جولة داخل ديوان رئاسة مركز ومدينة أجا",
+            "url": "https://www.vetogate.com/5706879"
+          },
+          {
+            "title": "Elbalad: the governor inspects Aga centre",
+            "titleAr": "البلاد: محافظ الدقهلية يتفقد مركز أجا",
+            "url": "https://www.elbalad.news/6467359"
+          }
+        ]
       },
       {
         "id": "famous.talkha",
@@ -1988,7 +2036,19 @@
         "standard": "طلخا",
         "noteAr": "طلخا، مدينة ومركز بمحافظة الدقهلية",
         "note": "Talkha is a city and district in Dakahlia Governorate",
-        "example": "أنا رايح طلخا دلوقت"
+        "example": "أنا رايح طلخا دلوقت",
+        "noteSources": [
+          {
+            "title": "Dostor: the governor visits Talkha centre and city",
+            "titleAr": "الدستور: محافظ الدقهلية يفاجئ مركز طلخا",
+            "url": "https://www.dostor.org/5662547"
+          },
+          {
+            "title": "Youm7: the detailed plans approved for the city of Talkha",
+            "titleAr": "اليوم السابع: اعتماد المخططات التفصيلية لمدينة طلخا",
+            "url": "https://www.youm7.com/story/2026/2/8/%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D8%AA%D9%86%D8%B4%D8%B1-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%AE%D8%B7%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%81%D8%B5%D9%8A%D9%84%D9%8A%D8%A9-%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%B7%D9%84%D8%AE%D8%A7-%D9%88%D9%82%D8%B1%D9%8A%D8%A9-%D8%A8%D8%B7%D8%B1%D8%A9/7297635"
+          }
+        ]
       },
       {
         "id": "famous.senbellawein",
@@ -1997,7 +2057,19 @@
         "standard": "السنبلاوين",
         "noteAr": "السنبلاوين، مدينة ومركز بمحافظة الدقهلية",
         "note": "El-Senbellawein is a city and district in Dakahlia Governorate",
-        "example": "أنا من السنبلاوين"
+        "example": "أنا من السنبلاوين",
+        "noteSources": [
+          {
+            "title": "Al-Masry Al-Youm: six new projects in El-Senbellawein centre",
+            "titleAr": "المصري اليوم: افتتاح 6 مشروعات خدمية بمركز السنبلاوين",
+            "url": "https://www.almasryalyoum.com/news/details/1477814"
+          },
+          {
+            "title": "Elwatan: the new head of El-Senbellawein centre",
+            "titleAr": "الوطن: رئيسة مركز السنبلاوين الجديدة",
+            "url": "https://www.elwatannews.com/news/details/2988512"
+          }
+        ]
       },
       {
         "id": "famous.belqas",
