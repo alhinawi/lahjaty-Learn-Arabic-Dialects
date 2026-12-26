@@ -12156,9 +12156,21 @@
         "text": "عيشة قنديشة",
         "english": "Aisha Qandisha, the folk legend",
         "standard": "الأسطورة الشعبية عيشة قنديشة",
-        "noteAr": "أشهر شخصية في التراث الشعبي لشمال المغرب، يتقال اسمها للتخويف بالحب",
-        "note": "The most famous folk figure of northern Morocco, her name is used in playful scaring",
-        "example": "سير للدار بكري، غادي تجيك عيشة قنديشة!"
+        "noteAr": "أشهر شخصية في التراث الشعبي المغربي، بيخوّفوا بيها الأطفال",
+        "note": "The best-known figure in Moroccan folklore, used to frighten children",
+        "example": "سير للدار بكري، غادي تجيك عيشة قنديشة!",
+        "noteSources": [
+          {
+            "title": "Independent Arabia: Aisha Qandisha, a Moroccan tale of the terror of seduction",
+            "titleAr": "اندبندنت عربية: عيشة قنديشة.. حكاية مغربية عن رعب الإغواء",
+            "url": "https://www.independentarabia.com/node/454491/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D8%B9%D9%8A%D8%B4%D8%A9-%D9%82%D9%86%D8%AF%D9%8A%D8%B4%D8%A9-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%B9%D9%86-%D8%B1%D8%B9%D8%A8-%D8%A7%D9%84%D8%A5%D8%BA%D9%88%D8%A7%D8%A1"
+          },
+          {
+            "title": "Raseef22: Aisha Qandisha, a jinn who lures men",
+            "titleAr": "رصيف22: عيشة قنديشة.. حكاية جنية تغوي الرجال",
+            "url": "https://raseef22.net/article/1073727-%d8%b9%d9%8a%d8%b4%d8%a9-%d9%82%d9%86%d8%af%d9%8a%d8%b4%d8%a9-%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d8%ac%d9%86%d9%8a%d8%a9-%d8%aa%d8%ba%d9%88%d9%8a-%d8%a7%d9%84%d8%b1%d8%ac%d8%a7%d9%84-%d8%a3%d9%85-%d8%a3%d8%b3%d8%b7%d9%88%d8%b1%d8%a9-%d9%85%d8%ba%d8%a7%d8%b1%d8%a8%d8%a9-%d9%83%d8%a8%d8%aa%d9%88%d8%a7-%d8%ba%d8%b1%d8%a7%d8%a6%d8%b2%d8%a7%d9%84%d8%ad%d9%8a%d8%a7%d8%a9"
+          }
+        ]
       },
       {
         "id": "famous.tetouan",
@@ -12227,18 +12239,40 @@
         "text": "جبال الريف",
         "english": "the Rif mountains",
         "standard": "جبال الريف",
-        "noteAr": "جبال الريف في شمال المغرب، خضرة وأجواء هادية بعيدة عن الزحمة",
-        "note": "The Rif mountains of northern Morocco offer green, quiet landscapes away from the crowds",
-        "example": "الريف في الربيع أخضر بالكامل"
+        "noteAr": "جبال الريف في شمال المغرب، جبال وعرة وغطاء نباتي كثيف",
+        "note": "The Rif mountains of northern Morocco are rugged, with dense vegetation",
+        "noteSources": [
+          {
+            "title": "Al Jazeera Encyclopedia: the Rif, a Moroccan region",
+            "titleAr": "موسوعة الجزيرة نت: الريف.. منطقة مغربية",
+            "url": "https://www.ajnet.me/encyclopedia/2016/7/27/%d8%a7%d9%84%d8%b1%d9%8a%d9%81-%d9%85%d9%86%d8%b7%d9%82%d8%a9-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a3%d8%b1%d9%82%d8%aa-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84"
+          },
+          {
+            "title": "Al-Bia wal-Tanmia: Talassemtane national park in the Rif",
+            "titleAr": "البيئة والتنمية: منتزه تلاسمطان الوطني في جبال الريف",
+            "url": "https://afedmag.com/web/ala3dadAlSabiaSections-details.aspx?cat=&id=1876&issue=&type=5"
+          }
+        ]
       },
       {
         "id": "famous.alhoceima",
         "text": "الحسيمة",
         "english": "Al Hoceima",
         "standard": "الحسيمة",
-        "noteAr": "الحسيمة، مدينة الريف على البحر المتوسط، بكالانها وخلجانها",
-        "note": "Al Hoceima is the Rif's city on the Mediterranean, known for its coves",
-        "example": "الحسيمة بحرها صافي"
+        "noteAr": "الحسيمة، مدينة على البحر المتوسط في شمال المغرب، بكالانها وخلجانها",
+        "note": "Al Hoceima is a city on the Mediterranean in northern Morocco, known for its coves",
+        "noteSources": [
+          {
+            "title": "Al Hoceima commune: about the commune",
+            "titleAr": "جماعة الحسيمة: تقديم الجماعة",
+            "url": "https://www.communealhoceima.ma/ar/%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A9/%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A9"
+          },
+          {
+            "title": "Visit Morocco: Al Hoceima",
+            "titleAr": "المكتب الوطني المغربي للسياحة: الحسيمة",
+            "url": "https://www.visitmorocco.com/ar/%D8%A7%D9%84%D8%B3%D9%81%D8%B1/%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%85%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.nador",
@@ -12328,9 +12362,20 @@
         "text": "كتامة",
         "english": "Ketama",
         "standard": "كتامة",
-        "noteAr": "كتامة، بلدة في قلب جبال الريف، معروفة بثلجها في الشتا",
-        "note": "Ketama is a town in the heart of the Rif mountains, known for its winter snow",
-        "example": "كتامة في الشتا كيغطيها الثلج"
+        "noteAr": "كتامة، بلدة في قلب جبال الريف، بتتغطى بالثلج في الشتا",
+        "note": "Ketama is a town in the heart of the Rif mountains, snow-covered in winter",
+        "noteSources": [
+          {
+            "title": "Al Jazeera Encyclopedia: the Rif, a Moroccan region",
+            "titleAr": "موسوعة الجزيرة نت: الريف.. منطقة مغربية",
+            "url": "https://www.ajnet.me/encyclopedia/2016/7/27/%d8%a7%d9%84%d8%b1%d9%8a%d9%81-%d9%85%d9%86%d8%b7%d9%82%d8%a9-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a3%d8%b1%d9%82%d8%aa-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84"
+          },
+          {
+            "title": "Ariffino: snow covers the highlands west of Al Hoceima",
+            "titleAr": "أريفينو: الثلوج تغطي مرتفعات غرب إقليم الحسيمة",
+            "url": "https://www.ariffino.net/nador-live/1265970"
+          }
+        ]
       }
     ],
     "alg": [
