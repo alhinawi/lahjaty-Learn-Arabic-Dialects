@@ -598,8 +598,8 @@
         "text": "كيف حالك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "السؤال الذي يفهمه كل العرب من المحيط إلى الخليج",
-        "note": "The one greeting every Arab understands, from Morocco to Oman",
+        "noteAr": "سؤال التحية في الفصحى، وجوابه: بخير، شكرًا",
+        "note": "The standard 'how are you', answered with 'fine, thanks'",
         "example": "كيف حالك يا صديقي؟ طال غيابك",
         "concept": "how_are_you"
       },
@@ -608,8 +608,8 @@
         "text": "ماذا؟",
         "english": "What?",
         "standard": "ماذا؟",
-        "noteAr": "كلمة السؤال الفصحى، وكل لهجة لها بديل مشهور عنها",
-        "note": "The standard question word; every dialect has its own famous swap for it",
+        "noteAr": "كلمة السؤال في الفصحى، وبتتقال قبل الفعل: ماذا تريد؟",
+        "note": "The standard question word, used before the verb: what do you want?",
         "example": "ماذا تريد أن تشرب؟",
         "concept": "what"
       },
@@ -648,8 +648,8 @@
         "text": "على الرحب والسعة",
         "english": "You're most welcome",
         "standard": "على الرحب والسعة",
-        "noteAr": "ردّ أنيق على الشكر، مشهور في الإعلام والمسلسلات التاريخية",
-        "note": "An elegant reply to thanks, famous from news and historical dramas",
+        "noteAr": "ردّ أنيق على الشكر",
+        "note": "An elegant reply to thanks",
         "example": "شكرًا لك. على الرحب والسعة",
         "concept": "with_pleasure"
       },
@@ -658,8 +658,8 @@
         "text": "حسنًا",
         "english": "All right",
         "standard": "حسنًا",
-        "noteAr": "موافقة رسمية هادئة، تُسمع كثيرًا في الأفلام المدبلجة",
-        "note": "A calm formal yes, heard a lot in dubbed cartoons and films",
+        "noteAr": "موافقة رسمية هادئة",
+        "note": "A calm, formal yes",
         "example": "حسنًا، سنلتقي غدًا",
         "concept": "okay"
       },
@@ -708,8 +708,8 @@
         "text": "تفضّل",
         "english": "please, go ahead / here you are",
         "standard": "تفضّل",
-        "noteAr": "كلمة المجاملة الأشهر في الفصحى وكل اللهجات: للدعوة والتقديم والرد على الاستئذان",
-        "note": "The single most useful courtesy word in Arabic: come in, go ahead, here you are, all in one",
+        "noteAr": "كلمة مجاملة للدعوة والتقديم والرد على الاستئذان",
+        "note": "A courtesy word for inviting someone in, handing something over, or answering a request to pass",
         "example": "تفضّل، البيت بيتك"
       },
       {
@@ -717,8 +717,8 @@
         "text": "عفواً",
         "english": "you are welcome / excuse me",
         "standard": "عفواً",
-        "noteAr": "رد الشكر الأشهر في الفصحى، وبتتقال كمان للاستئذان وجلب الانتباه",
-        "note": "The classic reply to 'thank you' in MSA, also used to say excuse me or get someone's attention",
+        "noteAr": "رد الشكر في الفصحى، وبتتقال كمان للاستئذان وجلب الانتباه",
+        "note": "The Standard Arabic reply to thanks, also used to say excuse me or get someone's attention",
         "example": "— شكراً جزيلاً! — عفواً، هذا واجبنا"
       },
       {
@@ -726,8 +726,8 @@
         "text": "مع السلامة",
         "english": "goodbye",
         "standard": "مع السلامة",
-        "noteAr": "تحية الوداع الأشهر في الفصحى، ومعناها: اذهب في سلام الله",
-        "note": "The most common formal farewell in Arabic, literally: go with safety",
+        "noteAr": "تحية الوداع في الفصحى، ومعناها: اذهب في سلام الله",
+        "note": "The standard farewell in Arabic, literally: go with safety",
         "example": "مع السلامة، أراك قريباً"
       },
       {
@@ -744,8 +744,8 @@
         "text": "صباح الخير",
         "english": "good morning",
         "standard": "صباح الخير",
-        "noteAr": "صباح الخير، التحية الصباحية في كل البلاد العربية، وجوابها صباح النور",
-        "note": "Sabah el-kheir is the morning greeting across the Arab world, answered with sabah el-noor",
+        "noteAr": "التحية الصباحية في الفصحى، وجوابها: صباح النور",
+        "note": "The standard morning greeting; the reply is sabah el-noor",
         "example": "صباح الخير يا جماعة"
       },
       {
@@ -753,8 +753,8 @@
         "text": "من فضلك",
         "english": "please (formal)",
         "standard": "من فضلك",
-        "noteAr": "من فضلك، كلمة الطلب المهذّب في الفصحى، مفهومة في كل البلاد العربية",
-        "note": "Min fadlak is the polite request word of Standard Arabic, understood everywhere",
+        "noteAr": "كلمة الطلب المهذّبة في الفصحى",
+        "note": "The polite request word in Standard Arabic",
         "example": "أريد كوب ماء من فضلك"
       },
       {
