@@ -7467,9 +7467,18 @@
         "text": "عساك بخير؟",
         "english": "Hope you're well",
         "standard": "أرجو أن تكون بخير",
-        "noteAr": "دعاء خفيف بيتقال في السلام",
-        "note": "A small wish used in greetings",
+        "noteAr": "«عساك» من «عسى»، وهي من أفعال المقاربة التي تفيد الدعاء والطلب، فالسؤال دعاء بالخير للمخاطب",
+        "note": "'3asaak' comes from '3asa', one of the verbs of approximation that carry supplication and request, so the question is a wish for the other person's good",
+        "singleSourceReason": "The Academy's linguistic-advice answer states that «عسى» is one of the verbs of approximation that carry الدعاء والطلب, which is the grammatical fact this note rests on.",
+        "noteSources": [
+          {
+            "title": "King Salman Academy, linguistic adviser: on «عساك»",
+            "titleAr": "المستشار اللغوي، مجمع الملك سلمان: عن «عساك»",
+            "url": "https://almustashar.ksaa.gov.sa/bank/3530"
+          }
+        ],
         "example": "عساك بخير؟ وش لون العيال؟",
+
         "concept": "how_are_you"
       },
       {
@@ -8346,9 +8355,18 @@
         "text": "لبّيه",
         "english": "Yes? (at your service)",
         "standard": "نعم، أنا حاضر",
-        "noteAr": "ردّ مهذّب لما حد يناديك",
-        "note": "A polite answer when someone calls you",
+        "noteAr": "«لبّيه» جواب نداء لمن له منزلة عندك: تُقال بدل «نعم» لتفهمه أن طلباته أوامر مجابة، وهي من التلبية «لبّيك»",
+        "note": "'Labbayh' answers a call from someone who holds a high place with you: instead of a plain 'yes', it tells them their requests are answered, and it comes from the pilgrim's cry 'labbayk'",
+        "singleSourceReason": "The column states the word's meaning and its condition — said instead of «نعم» to someone of high standing, to show that their requests are answered — and links it to the تلبية «لبيك».",
+        "noteSources": [
+          {
+            "title": "Okaz: labbayh",
+            "titleAr": "عكاظ: «لبيه»!",
+            "url": "https://www.okaz.com.sa/article/329899"
+          }
+        ],
         "example": "لبّيه يا الوالد، آمر",
+
         "concept": "yes"
       },
       {
@@ -8444,9 +8462,18 @@
         "text": "زين",
         "english": "Good",
         "standard": "جيّد",
-        "noteAr": "مدح وموافقة",
-        "note": "Praise and agreement",
+        "noteAr": "«زين» ضد «شين» أي الحسن، وهي من ألفاظ لهجة حائل",
+        "note": "'Zayn' is the opposite of 'shayn' — the ugly — so it names the good or fine thing, and it is one of the words of the Ha'il dialect",
+        "singleSourceReason": "The chapter's entry for «شين» defines it as القبيح and gives «زين» as its opposite, which is the whole claim of this note.",
+        "noteSources": [
+          {
+            "title": "Saudi Memory Map: names and adjectives from the Ha'il dialect",
+            "titleAr": "خريطة الذاكرة السعودية: أسماء وصفات من لهجة حائل",
+            "url": "https://saudimemory.com/regions/themes/speech/guide/dialect/hail-common"
+          }
+        ],
         "example": "الربيع هالسنة زين",
+
         "concept": "good"
       },
       {
