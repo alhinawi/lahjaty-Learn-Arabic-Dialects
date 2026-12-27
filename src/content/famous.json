@@ -7369,9 +7369,18 @@
         "text": "أبشر",
         "english": "Consider it done",
         "standard": "سيتمّ ذلك",
-        "noteAr": "ردّ سعودي معروف على أي طلب، وعد من غير تردّد",
-        "note": "A well-known Saudi reply to any request, a promise with no hesitation",
+        "noteAr": "«أبشر» رد على الطلب: فعل أمر بمعنى افرح، يجمع السرور بالطلب والوعد بإنجازه",
+        "note": "'Abshir' answers a request: an imperative meaning 'rejoice', carrying both pleasure at the ask and a promise to do it",
+        "singleSourceReason": "The column states that «أبشر» in reply to a request is an imperative meaning افرح, expressing joy at what was asked and a promise to carry it out.",
+        "noteSources": [
+          {
+            "title": "Al-Watan: abshir",
+            "titleAr": "الوطن: أبْشِرْ",
+            "url": "https://www.alwatan.com.sa/article/1004710"
+          }
+        ],
         "example": "أبشر، بكرة توصلك",
+
         "concept": "with_pleasure"
       },
       {
@@ -7379,9 +7388,18 @@
         "text": "تكفى",
         "english": "Please, I beg you",
         "standard": "أرجوك",
-        "noteAr": "رجاء قوي ما ينردّش غالبًا",
-        "note": "A strong plea that is hard to turn down",
+        "noteAr": "«تكفى» استفزاع: تقال لمن تطلب منه مهمة ثقيلة، وأصلها «طلبتك تكفيني المهمة»، ولا تقال لكل أحد",
+        "note": "'Takfa' is an appeal for help: it asks someone to carry a heavy task — 'I ask you to spare me it' — and is not said to just anyone",
+        "singleSourceReason": "The column gives the word's meaning and the social condition on it — an appeal to someone able to carry a hard task, from «طلبتك تكفيني المهمة» — which is exactly this card's claim.",
+        "noteSources": [
+          {
+            "title": "Al-Riyadh: takfa, a word not said to just anyone",
+            "titleAr": "جريدة الرياض: «تكفى» كلمة لا تقال لكل أحد",
+            "url": "https://www.alriyadh.com/716374"
+          }
+        ],
         "example": "تكفى ساعدني بهالشغلة",
+
         "concept": "beg"
       },
       {
@@ -7459,9 +7477,18 @@
         "text": "يا طويل العمر",
         "english": "O long-lived one (respectful address)",
         "standard": "يا صاحب العمر الطويل",
-        "noteAr": "نداء نجدي للاحترام، يُقال للكبير والضيف",
-        "note": "A Najdi respectful address, for elders and guests",
+        "noteAr": "«يا طويل العمر» تقال تيمّنًا وتفاؤلًا لمن نحب أو لمن نرجو، وتُستخدم في السعودية للثناء والمجاملة والدعاء",
+        "note": "'Ya taweel al-omr' is said as a good omen to someone you love or need; in the Kingdom it serves as praise, courtesy and a blessing",
+        "singleSourceReason": "The article states where and why the phrase is used — as a good omen to someone loved or needed, and in the Kingdom for praise, courtesy and supplication.",
+        "noteSources": [
+          {
+            "title": "Al-Watan: long life",
+            "titleAr": "صحيفة الوطن: طويل العمر",
+            "url": "https://www.alwatan.com.sa/article/23103"
+          }
+        ],
         "example": "يا طويل العمر، تفضل القهوة جاهزة."
+
       },
       {
         "id": "famous.al_turaif",
@@ -8328,9 +8355,18 @@
         "text": "حيّاك",
         "english": "Welcome",
         "standard": "أهلًا بك",
-        "noteAr": "ترحيب بالضيف، وغالبًا «حيّاك الله»",
-        "note": "A welcome for a guest, often 'hayyak Allah'",
+        "noteAr": "«حيّاك» أصلها دعاء: «حيّاك الله»، وهي أشهر صيغة ترحيب في السعودية",
+        "note": "'Hayyak' is a supplication at heart — 'hayyak Allah' — and the most common welcome in Saudi Arabia",
+        "singleSourceReason": "The encyclopedia article states that «حياك الله» is the most common welcome formula in the Kingdom and that these greetings are drawn from Islamic supplication, which is the whole of this card's claim.",
+        "noteSources": [
+          {
+            "title": "Saudipedia: welcoming in Saudi Arabia",
+            "titleAr": "سعوديبيديا: الترحيب في السعودية",
+            "url": "https://saudipedia.com/%D8%A7%D9%84%D8%AA%D8%B1%D8%AD%D9%8A%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+          }
+        ],
         "example": "حيّاك تفضّل، القهوة جاهزة",
+
         "concept": "welcome"
       },
       {
@@ -8378,9 +8414,18 @@
         "text": "أبشر",
         "english": "Consider it done",
         "standard": "سيتمّ ذلك",
-        "noteAr": "وعد بالمساعدة",
-        "note": "A promise to help",
+        "noteAr": "«أبشر» في الرد على الطلب فعل أمر معناه افرح، وفيه سرور بالطلب ووعد بإنجازه",
+        "note": "Said in reply to a request, 'abshir' is an imperative meaning 'rejoice': joy at the request and a promise to carry it out",
+        "singleSourceReason": "The column states that «أبشر» in reply to a request is an imperative meaning افرح, expressing joy at what was asked and a promise to carry it out.",
+        "noteSources": [
+          {
+            "title": "Al-Watan: abshir",
+            "titleAr": "الوطن: أبْشِرْ",
+            "url": "https://www.alwatan.com.sa/article/1004710"
+          }
+        ],
         "example": "أبشر، أنا أوصلك",
+
         "concept": "with_pleasure"
       },
       {
