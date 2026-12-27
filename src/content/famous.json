@@ -13160,9 +13160,21 @@
         "text": "سيدي بوسعيد",
         "english": "Sidi Bou Said",
         "standard": "سيدي بوسعيد",
-        "noteAr": "القرية الزرقا والبيضا على الجبل فوق البحر",
-        "note": "The blue-and-white village on the hill above the sea",
-        "example": "بيوت سيدي بوسعيد زرقا وبيضا"
+        "noteAr": "قرية على منحدر فوق البحر، بيوتها بالأزرق والأبيض",
+        "note": "A village on a slope above the sea, painted blue and white",
+        "example": "بيوت سيدي بوسعيد زرقا وبيضا",
+        "noteSources": [
+          {
+            "title": "UNESCO: the village of Sidi Bou Said",
+            "titleAr": "اليونسكو: قرية سيدي بوسعيد",
+            "url": "https://whc.unesco.org/en/list/1769/"
+          },
+          {
+            "title": "Anadolu Agency: Sidi Bou Said, the town of the two colours",
+            "titleAr": "وكالة الأناضول: سيدي بوسعيد، مدينة اللونين الأزرق والأبيض",
+            "url": "https://aa.com.tr/ar/%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%B3%D9%8A%D8%AF%D9%8A-%D8%A8%D9%88%D8%B3%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%84%D9%88%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D9%88%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1/1191935"
+          }
+        ]
       },
       {
         "id": "famous.zitouna",
@@ -13189,9 +13201,21 @@
         "text": "الحمامات",
         "english": "Hammamet",
         "standard": "الحمامات",
-        "noteAr": "الحمامات مدينة على الساحل، مبنية حول قصبة قديمة على البحر",
-        "note": "Hammamet is a coastal town built around an old seaside kasbah",
-        "example": "الصيف في الحمامات بحر وياسمين"
+        "noteAr": "مدينة على الساحل، وفيها قصبة قديمة قريبة من البحر",
+        "note": "A coastal town with an old kasbah near the sea",
+        "example": "الصيف في الحمامات بحر وياسمين",
+        "noteSources": [
+          {
+            "title": "Asharq Al-Awsat: Hammamet, beacon of Tunisian tourism",
+            "titleAr": "الشرق الأوسط: الحمامات، منارة السياحة التونسية",
+            "url": "https://aawsat.com/home/article/1319861/%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85%D8%A7%D8%AA-%D9%85%D9%86%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9"
+          },
+          {
+            "title": "Noon Post: Hammamet, between modernity and history",
+            "titleAr": "نون بوست: الحمامات، مدينة زاوجت بين الحداثة والتاريخ",
+            "url": "https://www.noonpost.com/22059/"
+          }
+        ]
       },
       {
         "id": "famous.kairouan",
@@ -13282,18 +13306,42 @@
         "text": "صفاقس",
         "english": "Sfax",
         "standard": "صفاقس",
-        "noteAr": "صفاقس مدينة على الساحل الشرقي، ومدينتها القديمة محاطة بسور",
-        "note": "Sfax is a city on the east coast whose old medina is ringed by walls",
-        "example": "صفاقس مدينة الشغل والزيتون"
+        "noteAr": "مدينتها العتيقة محاطة بسور من أربع جهات",
+        "note": "Its old town is ringed by a wall on all four sides",
+        "example": "صفاقس مدينة الشغل والزيتون",
+        "noteSources": [
+          {
+            "title": "Museum With No Frontiers: the walls of Sfax",
+            "titleAr": "متحف بلا حدود: أسوار مدينة صفاقس",
+            "url": "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Btn%3BMon01%3B22%3Bar"
+          },
+          {
+            "title": "Al-Chourouk: the wall of Sfax",
+            "titleAr": "الشروق: سور صفاقس",
+            "url": "https://www.alchourouk.com/article/%D9%83%D9%86%D9%88%D8%B2-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%B3%D9%88%D8%B1-%D8%B5%D9%81%D8%A7%D9%82%D8%B3-%D8%A3%D9%82%D8%AF%D9%85-%D8%B3%D9%88%D8%B1-%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A"
+          }
+        ]
       },
       {
         "id": "famous.bizerte",
         "text": "بنزرت",
         "english": "Bizerte",
         "standard": "بنزرت",
-        "noteAr": "بنزرت مدينة في شمال تونس، على قناة بتوصل بحيرة بنزرت بالبحر",
-        "note": "Bizerte is a town in northern Tunisia, at the mouth of a channel linking Lake Bizerte with the sea",
-        "example": "الميناء القديم في بنزرت على البحر"
+        "noteAr": "مدينة ساحلية في شمال تونس، وميناؤها القديم في وسطها",
+        "note": "A coastal city in northern Tunisia, with its old port in the middle",
+        "example": "الميناء القديم في بنزرت على البحر",
+        "noteSources": [
+          {
+            "title": "Anadolu Agency: the old port of Bizerte",
+            "titleAr": "وكالة الأناضول: الميناء القديم في بنزرت",
+            "url": "https://www.aa.com.tr/ar/%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/-%D8%A7%D9%84%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85-%D9%84%D8%A4%D9%84%D8%A4%D8%A9-%D8%A8%D9%86%D8%B2%D8%B1%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D9%88%D9%82%D9%84%D8%A8%D9%87%D8%A7-%D8%A7%D9%84%D9%86%D8%A7%D8%A8%D8%B6-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1/2211823"
+          },
+          {
+            "title": "Al-Ain: the port of Bizerte, an icon of the city's history",
+            "titleAr": "العين الإخبارية: ميناء بنزرت أيقونة تاريخية",
+            "url": "https://al-ain.com/article/tunisia-seaport-bizert-history"
+          }
+        ]
       }
     ],
     "tri": [
