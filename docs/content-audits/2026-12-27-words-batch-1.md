@@ -33,3 +33,15 @@ title reads "four hundred and seventy-four".
 ## Checks
 
 content:check ok, lint clean, tsc clean, full suite 58 files / 230 tests.
+
+## Follow-up (same day)
+
+Two corrections on `naj famous.ya_taweel_el_omr`:
+
+1. The card carried no `concept`, so its footer had only the heart and share icons while every
+   card around it also showed «قارن» and «كل اللهجات». It now takes the real concept `sir`
+   (يا سيّدي): the concept's own Gulf word is «يا طويل العمر», and eleven other cards already
+   use it, none of them in naj.
+2. Its English gloss read "O long-lived one (respectful address)" — the only gloss in the file
+   with a vocative "O". It is now "Long-lived one (respectful address)", matching the house
+   style of «يا ابن الحلال» → "My good man".

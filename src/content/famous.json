@@ -7475,7 +7475,7 @@
       {
         "id": "famous.ya_taweel_el_omr",
         "text": "يا طويل العمر",
-        "english": "O long-lived one (respectful address)",
+        "english": "Long-lived one (respectful address)",
         "standard": "يا صاحب العمر الطويل",
         "noteAr": "«يا طويل العمر» تقال تيمّنًا وتفاؤلًا لمن نحب أو لمن نرجو، وتُستخدم في السعودية للثناء والمجاملة والدعاء",
         "note": "'Ya taweel al-omr' is said as a good omen to someone you love or need; in the Kingdom it serves as praise, courtesy and a blessing",
@@ -7487,7 +7487,8 @@
             "url": "https://www.alwatan.com.sa/article/23103"
           }
         ],
-        "example": "يا طويل العمر، تفضل القهوة جاهزة."
+        "example": "يا طويل العمر، تفضل القهوة جاهزة.",
+        "concept": "sir"
 
       },
       {
