@@ -7407,8 +7407,20 @@
         "text": "الحين",
         "english": "Now",
         "standard": "الآن",
-        "noteAr": "كلمة الوقت الحالي في الخليج ونجد",
-        "note": "The Gulf and Najd word for right now",
+        "noteAr": "أصلها من «حين»، وهو الوقت من الدهر في لسان العرب؛ والمستشار اللغوي بمجمع الملك سلمان يقرّب بين دلالة (حين) و(الآن)",
+        "note": "The word goes back to 'heen', a span of time in Lisan al-Arab, and the King Salman Academy's linguistic adviser treats 'heen' and 'al-aan' (now) as close in meaning",
+        "noteSources": [
+          {
+            "title": "IslamWeb: Lisan al-Arab, the entry for «حين»",
+            "titleAr": "إسلام ويب: لسان العرب، مادة «حين»",
+            "url": "https://www.islamweb.net/ar/library/content/122/2008/%D8%AD%D9%8A%D9%86"
+          },
+          {
+            "title": "King Salman Academy, linguistic adviser: on «حين» and «الآن»",
+            "titleAr": "المستشار اللغوي، مجمع الملك سلمان: عن «حين» و«الآن»",
+            "url": "https://almustashar.ksaa.gov.sa/bank/8410"
+          }
+        ],
         "example": "الحين جاي، انتظرني",
         "concept": "now"
       },
@@ -8411,8 +8423,6 @@
         "text": "الحين",
         "english": "Now",
         "standard": "الآن",
-        "noteAr": "كلمة الوقت الحالي",
-        "note": "The word for right now",
         "example": "الحين نمشي",
         "concept": "now"
       },
