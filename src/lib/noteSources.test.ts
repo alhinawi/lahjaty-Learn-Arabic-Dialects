@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and sixty-nine sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the four hundred and seventy-four sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -85,6 +85,7 @@ describe('note source metadata', () => {
       ['bas', 'famous.al_ahwar'], ['bas', 'famous.zubair'], ['bas', 'famous.abu_al_khaseeb'],
       ['bas', 'famous.qurna'], ['bas', 'famous.fao'], ['bas', 'famous.al_hartha'],
       ['bas', 'famous.al_ashar'],
+      ['naj', 'famous.abshir'], ['naj', 'famous.takfa'], ['naj', 'famous.ya_taweel_el_omr'],
       ['naj', 'famous.al_turaif'], ['naj', 'famous.kingdom_tower'], ['naj', 'famous.wadi_hanifa'],
       ['naj', 'famous.souk_al_zal'], ['naj', 'famous.edge_of_world'], ['naj', 'famous.diriyah'],
       ['naj', 'famous.buraidah'], ['naj', 'famous.kharj'], ['naj', 'famous.unaizah'],
@@ -95,7 +96,7 @@ describe('note source metadata', () => {
       ['jiz', 'famous.dosariyah_castle'], ['jiz', 'famous.wadi_lajab'], ['jiz', 'famous.jabal_al_qahar'],
       ['jiz', 'famous.abu_areesh'], ['jiz', 'famous.bish_jizan'], ['jiz', 'famous.samta'],
       ['jiz', 'famous.sabya'], ['jiz', 'famous.al_aridhah'],
-      ['shm', 'famous.3lumak'],
+      ['shm', 'famous.3lumak'], ['shm', 'famous.hayyak'], ['shm', 'famous.abshir'],
       ['shm', 'famous.el_kashta'], ['shm', 'famous.aarif_fort'], ['shm', 'famous.jubbah'], ['shm', 'famous.jabal_salma'],
       ['shm', 'famous.faid'],
       ['kuw', 'famous.chetheh'], ['kuw', 'famous.diwaniyya'], ['kuw', 'famous.abraj_al_kuwait'], ['kuw', 'famous.souk_mubarakiya'],
