@@ -12190,7 +12190,19 @@
         "noteAr": "الشاي بالنعناع رمز الكرم المغربي",
         "note": "Mint tea is the symbol of Moroccan hospitality",
         "example": "تفضّل شرب أتاي معانا",
-        "concept": "tea"
+        "concept": "tea",
+        "noteSources": [
+          {
+            "title": "Raseef22: atay, the drink that never leaves Moroccan gatherings",
+            "titleAr": "رصيف22: أتاي، المشروب الذي لا يفارق مجالس المغاربة",
+            "url": "https://raseef22.net/article/1092070"
+          },
+          {
+            "title": "Al Jazeera: how Moroccans made atay their own",
+            "titleAr": "الجزيرة نت: من الشاي إلى الأتاي",
+            "url": "https://www.aljazeera.net/dimensions-topic/2019/7/28/%d9%85%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d9%8a-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d8%aa%d8%a7%d9%8a-%d9%83%d9%8a%d9%81-%d8%a3%d8%a8%d8%af%d8%b9-%d8%a7%d9%84%d9%85%d8%ba%d8%a7%d8%b1%d8%a8%d8%a9"
+          }
+        ]
       },
       {
         "id": "famous.hshouma",
@@ -12341,27 +12353,63 @@
         "text": "الرباط",
         "english": "Rabat",
         "standard": "الرباط",
-        "noteAr": "الرباط، عاصمة المغرب، وصومعة حسان فيها من أشهر المعالم",
-        "note": "Rabat is Morocco's capital, and the Hassan Tower among its most famous landmarks",
-        "example": "الرباط مدينة هادية على البحر"
+        "noteAr": "عاصمة المغرب، وفيها صومعة حسان",
+        "note": "Morocco’s capital, home to the Hassan Tower",
+        "example": "الرباط مدينة هادية على البحر",
+        "noteSources": [
+          {
+            "title": "Rabat prefectural council: Rabat, the administrative capital of the Kingdom",
+            "titleAr": "مجلس عمالة الرباط: الرباط عاصمة المملكة الإدارية",
+            "url": "https://conseilprefectoralrabat.ma/ar/%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9/%D8%A7%D9%84%D9%85%D8%A4%D9%87%D9%84%D8%A7%D8%AA"
+          },
+          {
+            "title": "UNESCO: Rabat, modern capital and historic city",
+            "titleAr": "اليونسكو: الرباط، عاصمة حديثة ومدينة تاريخية",
+            "url": "https://whc.unesco.org/en/list/1401/"
+          }
+        ]
       },
       {
         "id": "famous.meknes",
         "text": "مكناس",
         "english": "Meknes",
         "standard": "مكناس",
-        "noteAr": "مكناس، المدينة العتيقة، عاصمة مولاي إسماعيل، وفيها باب المنصور",
-        "note": "Meknes, the old imperial city of Moulay Ismail, home to Bab Mansour",
-        "example": "باب المنصور في مكناس من أجمل الأبواب"
+        "noteAr": "كانت عاصمة في عهد مولاي إسماعيل، وفيها باب المنصور",
+        "note": "Capital under Moulay Ismail, with the Bab Mansour gate",
+        "example": "باب المنصور في مكناس من أجمل الأبواب",
+        "noteSources": [
+          {
+            "title": "UNESCO: the historic city of Meknes",
+            "titleAr": "اليونسكو: مدينة مكناس التاريخية",
+            "url": "https://whc.unesco.org/en/list/793/"
+          },
+          {
+            "title": "Meknes regional tourism council: Bab Mansour Laalej",
+            "titleAr": "المجلس الإقليمي للسياحة مكناس: باب منصور لعلج",
+            "url": "https://visit-meknes.com/ar/archives/portfolio/bab-mansour-laalej-2"
+          }
+        ]
       },
       {
         "id": "famous.casablanca",
         "text": "الدار البيضاء",
         "english": "Casablanca",
         "standard": "الدار البيضاء",
-        "noteAr": "الدار البيضاء، كازا، أكبر مدن المغرب وعاصمته الاقتصادية",
-        "note": "Casablanca, Casa, is Morocco's biggest city and economic capital",
-        "example": "كازا فيها أكبر ميناء في المغرب"
+        "noteAr": "كازا، العاصمة الاقتصادية للمغرب",
+        "note": "Casablanca, Morocco’s economic capital",
+        "example": "كازا فيها أكبر ميناء في المغرب",
+        "noteSources": [
+          {
+            "title": "Casablanca regional investment centre: the city's economic assets",
+            "titleAr": "المركز الجهوي للاستثمار الدار البيضاء-سطات: مؤهلات الدار البيضاء الاقتصادية",
+            "url": "https://www.casainvest.ma/ar/%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%B1-%D9%81%D9%8A-%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1-%D9%80-%D8%B3%D8%B7%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A3%D9%82%D8%A7%D9%84%D9%8A%D9%85/%D8%A7%D9%84%D8%AF%D8%A7%D8%B1%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1"
+          },
+          {
+            "title": "Casablanca-Settat region: Casablanca prefecture",
+            "titleAr": "جهة الدار البيضاء-سطات: عمالة الدار البيضاء",
+            "url": "https://regioncasablancasettat.ma/prefectures/%d8%b9%d9%85%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1/?lang=ar"
+          }
+        ]
       }
     ],
     "jeb": [
