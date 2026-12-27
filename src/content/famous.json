@@ -8300,8 +8300,16 @@
         "text": "علومك؟",
         "english": "What's new with you?",
         "standard": "ما أخبارك؟",
-        "noteAr": "سؤال بدوي مشهور عن الأحوال والأخبار",
-        "note": "A well-known Bedouin question about news and life",
+        "noteAr": "«علومك» من «العِلم» بمعنى الأخبار: «هات علومك» أي هات أخبارك، وهي من ألفاظ نجد المدوّنة في رحلات مطلع القرن الماضي",
+        "note": "Literally 'your news': 'hat 3lumak' means 'tell me your news', recorded among the words of Najd in early twentieth-century travel accounts",
+        "singleSourceReason": "The source states the meaning verbatim (\u00ab\u0647\u0627\u062a \u0639\u0644\u0648\u0645\u0643\u00bb \u0623\u064a \u0647\u0627\u062a \u0623\u062e\u0628\u0627\u0631\u0643) and gives its dated attestation, so one publisher documents both the gloss and the evidence behind it.",
+        "noteSources": [
+          {
+            "title": "Saudi Memory Map: proverbs, words and the spelling of place names in Najd",
+            "titleAr": "خريطة الذاكرة السعودية: الأمثال والألفاظ وضبط أسماء البلدان",
+            "url": "https://saudimemory.com/chapters/rc-94cceff066e4acda360c77a9353410f4?read-chapter=rc-94cceff066e4acda360c77a9353410f4%7E1&read-chapter-rev=p-1qrev0g"
+          }
+        ],
         "example": "هلا والله، علومك؟",
         "concept": "whats_up"
       },
