@@ -12970,18 +12970,42 @@
         "text": "قسنطينة",
         "english": "Constantine",
         "standard": "قسنطينة",
-        "noteAr": "قسنطينة، مدينة الجسور المعلقة فوق الوادي العميق",
-        "note": "Constantine is the city of hanging bridges over a deep ravine",
-        "example": "جسور قسنطينة بين الصخور"
+        "noteAr": "مدينة الجسور المعلقة",
+        "note": "The city of suspension bridges",
+        "example": "جسور قسنطينة بين الصخور",
+        "noteSources": [
+          {
+            "title": "Radio Algeria: the old bridges of Constantine",
+            "titleAr": "الإذاعة الجزائرية: جسور قسنطينة العتيقة",
+            "url": "https://radioalgerie.dz/news/ar/reportage/75597.html"
+          },
+          {
+            "title": "Al Arabiya: Constantine, the city of suspension bridges",
+            "titleAr": "العربية: قسنطينة الجزائرية.. مدينة الجسور المعلقة",
+            "url": "https://www.alarabiya.net/last-page/2014/03/01/%D9%82%D8%B3%D9%86%D8%B7%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AC%D8%B3%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.tlemcen",
         "text": "تلمسان",
         "english": "Tlemcen",
         "standard": "تلمسان",
-        "noteAr": "تلمسان كانت عاصمة الزيانيين، وفيها جامع منصورة اللي بناه المرينيون",
-        "note": "Tlemcen was the Zayyanid capital, and the mosque of Mansourah was built by the Marinids",
-        "example": "تلمسان مدينة العلم والفن"
+        "noteAr": "كانت عاصمة الزيانيين، وفيها جامع منصورة اللي بناه المرينيون",
+        "note": "Capital of the Zayyanids, with the Mansourah mosque built by the Marinids",
+        "example": "تلمسان مدينة العلم والفن",
+        "noteSources": [
+          {
+            "title": "Algerian cultural heritage map: the remains of Mansourah",
+            "titleAr": "خريطة التراث الثقافي الجزائري: آثار منصورة",
+            "url": "https://cartes.patrimoineculturelalgerien.org/ar/lieu/13-tlemcen/714"
+          },
+          {
+            "title": "Archnet: Mansura, Tlemcen",
+            "titleAr": "أركنت: منصورة تلمسان",
+            "url": "https://www.archnet.org/sites/9168"
+          }
+        ]
       },
       {
         "id": "famous.tipaza",
@@ -13009,18 +13033,42 @@
         "text": "سطيف",
         "english": "Setif",
         "standard": "سطيف",
-        "noteAr": "سطيف مدينة في شمال شرق الجزائر",
-        "note": "Sétif is a town in north-eastern Algeria",
-        "example": "سطيف برد بزاف في الشتا"
+        "noteAr": "مدينة في شمال شرق الجزائر، عاصمة الهضاب العليا",
+        "note": "A city in north-east Algeria, capital of the high plateaus",
+        "example": "سطيف برد بزاف في الشتا",
+        "noteSources": [
+          {
+            "title": "National Tourism Office: Setif province, north-east Algeria",
+            "titleAr": "الديوان الوطني للسياحة: ولاية سطيف شمال شرق الجزائر",
+            "url": "https://www.ont.dz/ar/"
+          },
+          {
+            "title": "Setif tourism directorate: our province",
+            "titleAr": "مديرية السياحة والصناعة التقليدية سطيف: ولايتنا",
+            "url": "https://setif.mta.gov.dz/%d9%88%d9%84%d8%a7%d9%8a%d8%aa%d9%86%d8%a7/"
+          }
+        ]
       },
       {
         "id": "famous.bejaia",
         "text": "بجاية",
         "english": "Bejaia",
         "standard": "بجاية",
-        "noteAr": "بجاية، مدينة البحر والجبل في القبائل، وفيها قمة يما قورايا",
-        "note": "Bejaia in Kabylie is a city of sea and mountain, home to Yemma Gouraya peak",
-        "example": "بجاية البحر فيها أزرق بزاف"
+        "noteAr": "مدينة ساحلية في القبائل بين الجبل والبحر، وفيها قمة يما قورايا",
+        "note": "A coastal city in Kabylie between mountain and sea, with the Yemma Gouraya peak",
+        "example": "بجاية البحر فيها أزرق بزاف",
+        "noteSources": [
+          {
+            "title": "Visit Algeria: Bejaia and the Gouraya coast",
+            "titleAr": "زيارة الجزائر: بجاية وساحل قورايا",
+            "url": "https://visitalgeria.dz/ar/destinations/bejaia-gouraya-coast"
+          },
+          {
+            "title": "El-Massa: Yemma Gouraya, a peak above Bejaia",
+            "titleAr": "المساء: يما قورايا مزار يجلب الزوار",
+            "url": "https://www.el-massa.com/dz/%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9/%D9%85%D9%86%D8%A7%D8%B8%D8%B1-%D8%AA%D8%AE%D8%B7%D9%81-%D8%A7%D9%84%D8%A3%D8%A8%D8%B5%D8%A7%D8%B1-%D9%88-%D9%8A%D9%85%D8%A7-%D9%82%D9%88%D8%B1%D8%A7%D9%8A%D8%A7-%D9%85%D8%B2%D8%A7%D8%B1-%D9%8A%D8%AC%D9%84%D8%A8-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D8%B1"
+          }
+        ]
       }
     ],
     "tun": [

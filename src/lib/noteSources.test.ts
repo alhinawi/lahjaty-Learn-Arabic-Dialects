@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and sixty-two scoped context notes at two sources each', () => {
+  it('keeps the four hundred and sixty-six scoped context notes at two sources each', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -129,7 +129,7 @@ describe('note source metadata', () => {
       ['mar', 'famous.fes'], ['mar', 'famous.agadir'], ['mar', 'famous.essaouira'], ['mar', 'famous.rabat'],
       ['mar', 'famous.meknes'], ['mar', 'famous.casablanca'],
       ['jeb', 'famous.shefshawen'], ['jeb', 'famous.aicha_kandicha'], ['jeb', 'famous.tetouan'], ['jeb', 'famous.assilah'], ['jeb', 'famous.tangier'],
-      ['jeb', 'famous.rif_mountains'], ['jeb', 'famous.alhoceima'], ['jeb', 'famous.nador'], ['jeb', 'famous.ouazzane'], ['jeb', 'famous.larache'], ['jeb', 'famous.martil'], ['jeb', 'famous.ketama'], ['alg', 'famous.rai_music'], ['alg', 'famous.casbah_algiers'], ['alg', 'famous.maqam_echahid'], ['alg', 'famous.ketchaoua'], ['alg', 'famous.oran'], ['alg', 'famous.tipaza'], ['tun', 'famous.carthage'], ['tun', 'famous.sidi_bou_said'], ['tun', 'famous.zitouna'], ['tun', 'famous.hammamet'],
+      ['jeb', 'famous.rif_mountains'], ['jeb', 'famous.alhoceima'], ['jeb', 'famous.nador'], ['jeb', 'famous.ouazzane'], ['jeb', 'famous.larache'], ['jeb', 'famous.martil'], ['jeb', 'famous.ketama'], ['alg', 'famous.rai_music'], ['alg', 'famous.casbah_algiers'], ['alg', 'famous.maqam_echahid'], ['alg', 'famous.ketchaoua'], ['alg', 'famous.oran'], ['alg', 'famous.constantine'], ['alg', 'famous.tlemcen'], ['alg', 'famous.tipaza'], ['alg', 'famous.setif'], ['alg', 'famous.bejaia'], ['tun', 'famous.carthage'], ['tun', 'famous.sidi_bou_said'], ['tun', 'famous.zitouna'], ['tun', 'famous.hammamet'],
       ['tun', 'famous.kairouan'], ['tun', 'famous.sousse'], ['tun', 'famous.djerba'], ['tun', 'famous.monastir'],
       ['tun', 'famous.sfax'], ['tun', 'famous.bizerte'],
       ['tri', 'famous.bazeen'], ['tri', 'famous.red_castle'], ['tri', 'famous.old_town_tripoli'], ['tri', 'famous.sabratha'], ['tri', 'famous.zuwara'],
