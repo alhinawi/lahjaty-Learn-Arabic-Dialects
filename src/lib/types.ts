@@ -104,6 +104,12 @@ export interface FamousPhrase {
   example?: string
   concept?: string
   noteSources?: NoteSource[]
+  /**
+   * Why one documented source is enough for this card. Only for a pure word-meaning card whose
+   * source states the meaning in its own words with its evidence. Any card carrying a number or a
+   * historical or geographical claim still needs two independent sources.
+   */
+  singleSourceReason?: string
   /** Other spellings people search for. They are search aliases, never the headword. */
   aliases?: string[]
 }

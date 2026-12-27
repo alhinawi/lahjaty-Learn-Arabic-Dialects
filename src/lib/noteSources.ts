@@ -16,6 +16,13 @@ export function validateNoteSources(phrase: FamousPhrase): string[] {
   const errors: string[] = []
   if (!phrase.note?.trim() || !phrase.noteAr?.trim()) errors.push('note sources require a note in both languages')
   if (!Array.isArray(phrase.noteSources) || !phrase.noteSources.length) return [...errors, 'note sources must be a non-empty list']
+  const reason = typeof phrase.singleSourceReason === 'string' ? phrase.singleSourceReason.trim() : ''
+  if (phrase.noteSources.length === 1 && !reason) {
+    errors.push('a single note source requires a stated reason')
+  }
+  if (phrase.noteSources.length > 1 && reason) {
+    errors.push('single source reason applies only to a card with one source')
+  }
   const seen = new Set<string>()
   for (const source of phrase.noteSources) {
     if (typeof source?.title !== 'string' || !source.title.trim() || typeof source?.titleAr !== 'string' || !source.titleAr.trim()) {
