@@ -148,9 +148,20 @@ describe('note source metadata', () => {
     ])
     for (const [dialectId, id] of sourced) {
       const p = getFamous(dialectId, id)!
-      expect(p.noteSources).toHaveLength(2)
+      expect(p.noteSources).toHaveLength(p.singleSourceReason ? 1 : 2)
       expect(validateNoteSources(p)).toEqual([])
     }
+  })
+
+  it('accepts one source only when the card states why one is enough', () => {
+    const p = phrase()
+    p.noteSources = [p.noteSources![0]]
+    delete p.singleSourceReason
+    expect(validateNoteSources(p)).toContain('a single note source requires a stated reason')
+    p.singleSourceReason = 'The source states the meaning verbatim and cites a dated attestation.'
+    expect(validateNoteSources(p)).toEqual([])
+    p.noteSources = [phrase().noteSources![0], phrase().noteSources![1]]
+    expect(validateNoteSources(p)).toContain('single source reason applies only to a card with one source')
   })
 
   it('accepts absent citations without implying anything about a note', () => {
