@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and seventy-seven sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the four hundred and seventy-eight sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -85,7 +85,7 @@ describe('note source metadata', () => {
       ['bas', 'famous.al_ahwar'], ['bas', 'famous.zubair'], ['bas', 'famous.abu_al_khaseeb'],
       ['bas', 'famous.qurna'], ['bas', 'famous.fao'], ['bas', 'famous.al_hartha'],
       ['bas', 'famous.al_ashar'],
-      ['naj', 'famous.abshir'], ['naj', 'famous.takfa'], ['naj', 'famous.3asak_bkheir'],
+      ['naj', 'famous.abshir'], ['naj', 'famous.takfa'], ['naj', 'famous.al_7een'], ['naj', 'famous.3asak_bkheir'],
       ['naj', 'famous.ya_taweel_el_omr'],
       ['naj', 'famous.al_turaif'], ['naj', 'famous.kingdom_tower'], ['naj', 'famous.wadi_hanifa'],
       ['naj', 'famous.souk_al_zal'], ['naj', 'famous.edge_of_world'], ['naj', 'famous.diriyah'],
