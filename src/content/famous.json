@@ -8409,9 +8409,21 @@
         "text": "الكشتة",
         "english": "the kashta (desert camping trip)",
         "standard": "الرحلة البرية",
-        "noteAr": "طلعة البر بالشتاء مع الشبة والقهوة، من أحلى عادات أهل الشمال",
-        "note": "The kashta, a winter desert camping trip with fire and coffee, is a beloved northern Saudi tradition",
-        "example": "الجمعة الجاية عندنا كشتة في البر"
+        "noteAr": "نزهة برية خارج المدن، من عادات السعوديين",
+        "note": "A desert outing outside the cities, a Saudi custom",
+        "example": "الجمعة الجاية عندنا كشتة في البر",
+        "noteSources": [
+          {
+            "title": "Saudipedia: the kashta",
+            "titleAr": "سعوديبيديا: الكشتة",
+            "url": "https://saudipedia.com/%D8%A7%D9%84%D9%83%D8%B4%D8%AA%D8%A9"
+          },
+          {
+            "title": "Saudi Memory Map: the kashta in al-Khurma",
+            "titleAr": "خريطة الذاكرة السعودية: الكشتة في الخرمة",
+            "url": "https://saudimemory.com/regions/themes/life/guide/customs/khurma-kashta"
+          }
+        ]
       },
       {
         "id": "famous.aarif_fort",
@@ -8420,7 +8432,19 @@
         "standard": "قلعة أعيرف",
         "noteAr": "قلعة طينية على قمة جبل عيرف في قلب حايل، تشرف على المدينة",
         "note": "A'arif Fort is a mudbrick castle on Jabal Ayrif in the heart of Ha'il, looking out over the city",
-        "example": "قلعة أعيرف من رموز حايل"
+        "example": "قلعة أعيرف من رموز حايل",
+        "noteSources": [
+          {
+            "title": "Visit Saudi: A'arif Fort in Ha'il",
+            "titleAr": "روح السعودية: قلعة أعيرف في حائل",
+            "url": "https://www.visitsaudi.com/ar/hail/attractions/historical-aarif-fort-in-hail"
+          },
+          {
+            "title": "Saudi Memory Map: A'arif Fort",
+            "titleAr": "خريطة الذاكرة السعودية: قلعة أعيرف",
+            "url": "https://saudimemory.com/sites/115"
+          }
+        ]
       },
       {
         "id": "famous.jubbah",
@@ -8491,7 +8515,19 @@
         "standard": "بقعاء",
         "noteAr": "بقعاء، محافظة في منطقة حايل",
         "note": "Baqa'a is a governorate in the Ha'il region",
-        "example": "سوق بقعاء فيه كل شي"
+        "example": "سوق بقعاء فيه كل شي",
+        "noteSources": [
+          {
+            "title": "Saudipedia: Baqa'a governorate",
+            "titleAr": "سعوديبيديا: محافظة بقعاء",
+            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A8%D9%82%D8%B9%D8%A7%D8%A1"
+          },
+          {
+            "title": "Emirate of Ha'il: the governorates",
+            "titleAr": "إمارة منطقة حائل: المحافظات",
+            "url": "https://hail.gov.sa/ar/%D8%B9%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA"
+          }
+        ]
       },
       {
         "id": "famous.al_shinan",
@@ -8500,7 +8536,19 @@
         "standard": "الشنان",
         "noteAr": "الشنان، بلدة في منطقة حايل",
         "note": "Al-Shinan is a town in the Ha'il region",
-        "example": "وصلنا الشنان قبل المغرب"
+        "example": "وصلنا الشنان قبل المغرب",
+        "noteSources": [
+          {
+            "title": "Saudipedia: Al-Shinan governorate",
+            "titleAr": "سعوديبيديا: محافظة الشنان",
+            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%B4%D9%86%D8%A7%D9%86"
+          },
+          {
+            "title": "Encyclopedia of Saudi Arabia: the towns of Ha'il",
+            "titleAr": "موسوعة المملكة العربية السعودية: عمران حائل",
+            "url": "https://saudiency.kapl.org.sa/Loader.aspx?BookID=112&PID=57&TOCID=51&pageid=32"
+          }
+        ]
       },
       {
         "id": "famous.al_hait",
@@ -8509,7 +8557,19 @@
         "standard": "الحائط",
         "noteAr": "الحائط، محافظة في منطقة حايل",
         "note": "Al-Ha'it is a governorate in the Ha'il region",
-        "example": "الحائط بلدة هادية"
+        "example": "الحائط بلدة هادية",
+        "noteSources": [
+          {
+            "title": "Saudipedia: Al-Ha'it governorate",
+            "titleAr": "سعوديبيديا: محافظة الحائط",
+            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%AD%D8%A7%D8%A6%D8%B7"
+          },
+          {
+            "title": "Emirate of Ha'il: the governorates",
+            "titleAr": "إمارة منطقة حائل: المحافظات",
+            "url": "https://hail.gov.sa/ar/%D8%B9%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA"
+          }
+        ]
       },
       {
         "id": "famous.mawqaq",
@@ -8518,7 +8578,19 @@
         "standard": "موقق",
         "noteAr": "موقق، بلدة في منطقة حايل",
         "note": "Mawqaq is a town in the Ha'il region",
-        "example": "موقق بلدة صغيرة هادية"
+        "example": "موقق بلدة صغيرة هادية",
+        "noteSources": [
+          {
+            "title": "Saudipedia: Mawqaq governorate",
+            "titleAr": "سعوديبيديا: محافظة موقق",
+            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%85%D9%88%D9%82%D9%82"
+          },
+          {
+            "title": "Emirate of Ha'il: the governorates",
+            "titleAr": "إمارة منطقة حائل: المحافظات",
+            "url": "https://hail.gov.sa/ar/%D8%B9%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA"
+          }
+        ]
       }
     ],
     "kuw": [
