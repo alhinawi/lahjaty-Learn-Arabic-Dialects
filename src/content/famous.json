@@ -8513,84 +8513,36 @@
         "text": "بقعاء",
         "english": "Baqa'a",
         "standard": "بقعاء",
-        "noteAr": "بقعاء، محافظة في منطقة حايل",
-        "note": "Baqa'a is a governorate in the Ha'il region",
-        "example": "سوق بقعاء فيه كل شي",
-        "noteSources": [
-          {
-            "title": "Saudipedia: Baqa'a governorate",
-            "titleAr": "سعوديبيديا: محافظة بقعاء",
-            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A8%D9%82%D8%B9%D8%A7%D8%A1"
-          },
-          {
-            "title": "Emirate of Ha'il: the governorates",
-            "titleAr": "إمارة منطقة حائل: المحافظات",
-            "url": "https://hail.gov.sa/ar/%D8%B9%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA"
-          }
-        ]
+        "noteAr": "",
+        "note": "",
+        "example": "سوق بقعاء فيه كل شي"
       },
       {
         "id": "famous.al_shinan",
         "text": "الشنان",
         "english": "Al-Shinan",
         "standard": "الشنان",
-        "noteAr": "الشنان، بلدة في منطقة حايل",
-        "note": "Al-Shinan is a town in the Ha'il region",
-        "example": "وصلنا الشنان قبل المغرب",
-        "noteSources": [
-          {
-            "title": "Saudipedia: Al-Shinan governorate",
-            "titleAr": "سعوديبيديا: محافظة الشنان",
-            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%B4%D9%86%D8%A7%D9%86"
-          },
-          {
-            "title": "Encyclopedia of Saudi Arabia: the towns of Ha'il",
-            "titleAr": "موسوعة المملكة العربية السعودية: عمران حائل",
-            "url": "https://saudiency.kapl.org.sa/Loader.aspx?BookID=112&PID=57&TOCID=51&pageid=32"
-          }
-        ]
+        "noteAr": "",
+        "note": "",
+        "example": "وصلنا الشنان قبل المغرب"
       },
       {
         "id": "famous.al_hait",
         "text": "الحائط",
         "english": "Al-Ha'it",
         "standard": "الحائط",
-        "noteAr": "الحائط، محافظة في منطقة حايل",
-        "note": "Al-Ha'it is a governorate in the Ha'il region",
-        "example": "الحائط بلدة هادية",
-        "noteSources": [
-          {
-            "title": "Saudipedia: Al-Ha'it governorate",
-            "titleAr": "سعوديبيديا: محافظة الحائط",
-            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%AD%D8%A7%D8%A6%D8%B7"
-          },
-          {
-            "title": "Emirate of Ha'il: the governorates",
-            "titleAr": "إمارة منطقة حائل: المحافظات",
-            "url": "https://hail.gov.sa/ar/%D8%B9%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA"
-          }
-        ]
+        "noteAr": "",
+        "note": "",
+        "example": "الحائط بلدة هادية"
       },
       {
         "id": "famous.mawqaq",
         "text": "موقق",
         "english": "Mawqaq",
         "standard": "موقق",
-        "noteAr": "موقق، بلدة في منطقة حايل",
-        "note": "Mawqaq is a town in the Ha'il region",
-        "example": "موقق بلدة صغيرة هادية",
-        "noteSources": [
-          {
-            "title": "Saudipedia: Mawqaq governorate",
-            "titleAr": "سعوديبيديا: محافظة موقق",
-            "url": "https://saudipedia.com/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%85%D9%88%D9%82%D9%82"
-          },
-          {
-            "title": "Emirate of Ha'il: the governorates",
-            "titleAr": "إمارة منطقة حائل: المحافظات",
-            "url": "https://hail.gov.sa/ar/%D8%B9%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA"
-          }
-        ]
+        "noteAr": "",
+        "note": "",
+        "example": "موقق بلدة صغيرة هادية"
       }
     ],
     "kuw": [
