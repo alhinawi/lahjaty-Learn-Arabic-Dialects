@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and eighty-four sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the four hundred and eighty-eight sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -53,13 +53,13 @@ describe('note source metadata', () => {
       ['sin', 'famous.oyun_musa'], ['sin', 'famous.st_catherine'], ['sin', 'famous.dahab'], ['sin', 'famous.sharm_el_sheikh'],
       ['sin', 'famous.taba'], ['sin', 'famous.ras_mohammed'], ['sin', 'famous.nuweiba'], ['sin', 'famous.el_tor'],
       ['sin', 'famous.ras_sedr'], ['sin', 'famous.wadi_feiran'], ['sin', 'famous.hamam_pharaoh'],
-      ['dam', 'famous.souk_al_hamidiyeh'], ['dam', 'famous.umayyad_mosque'], ['dam', 'famous.mount_qasioun'],
+      ['dam', 'famous.halla2'], ['dam', 'famous.baddi'], ['dam', 'famous.souk_al_hamidiyeh'], ['dam', 'famous.umayyad_mosque'], ['dam', 'famous.mount_qasioun'],
       ['dam', 'famous.bab_touma'], ['dam', 'famous.takiyya'], ['dam', 'famous.bab_sharqi'], ['dam', 'famous.souk_bzourieh'],
       ['alp', 'famous.sabun_7alabi'], ['alp', 'famous.qal3at_7alab'], ['alp', 'famous.kibbeh_halabiyeh'],
       ['alp', 'famous.aleppo_great_mosque'], ['alp', 'famous.souk_al_madina'], ['alp', 'famous.aleppo_houses'],
       ['alp', 'famous.bab_al_faraj'], ['alp', 'famous.quweiq'], ['alp', 'famous.bab_al_hadid'],
       ['alp', 'famous.saadallah_square'], ['alp', 'famous.bab_al_nasr_aleppo'],
-      ['leb', 'famous.raouche'], ['leb', 'famous.baalbek'], ['leb', 'famous.lebanon_cedar'],
+      ['leb', 'famous.merci'], ['leb', 'famous.halla2'], ['leb', 'famous.raouche'], ['leb', 'famous.baalbek'], ['leb', 'famous.lebanon_cedar'],
       ['leb', 'famous.byblos'], ['leb', 'famous.jeita'], ['leb', 'famous.saida'],
       ['leb', 'famous.tripoli_lb'], ['leb', 'famous.jounieh'], ['leb', 'famous.tyre'],
       ['psu', 'famous.kunafa_nabulsiyye'], ['psu', 'famous.yafa_oranges'], ['psu', 'famous.musakhan'],
