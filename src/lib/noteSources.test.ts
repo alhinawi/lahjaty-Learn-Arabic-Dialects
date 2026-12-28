@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and eighty-three sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the four hundred and eighty-four sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -107,7 +107,7 @@ describe('note source metadata', () => {
       ['emi', 'famous.burj_khalifa'], ['emi', 'famous.palm_jumeirah'], ['emi', 'famous.museum_of_the_future'],
       ['emi', 'famous.sheikh_zayed_mosque'], ['emi', 'famous.louvre_abudhabi'], ['emi', 'famous.dubai_creek'],
       ['emi', 'famous.al_ain'], ['emi', 'famous.sharjah'], ['emi', 'famous.fujairah'], ['emi', 'famous.rak'],
-      ['qat', 'famous.sij'], ['qat', 'famous.souq_waqif'], ['qat', 'famous.katara'], ['qat', 'famous.thareed'],
+      ['qat', 'famous.sij'], ['qat', 'famous.ya_hala'], ['qat', 'famous.souq_waqif'], ['qat', 'famous.katara'], ['qat', 'famous.thareed'],
       ['qat', 'famous.qatar_national_museum'], ['qat', 'famous.the_pearl_qatar'], ['qat', 'famous.doha_corniche'],
       ['qat', 'famous.islamic_art_museum'], ['qat', 'famous.zubarah'], ['qat', 'famous.wakra'],
       ['qat', 'famous.khor_qatar'], ['qat', 'famous.al_rayyan'],

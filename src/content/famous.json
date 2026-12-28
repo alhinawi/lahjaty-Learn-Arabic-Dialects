@@ -9361,8 +9361,16 @@
         "text": "يا هلا",
         "english": "Welcome!",
         "standard": "أهلًا بك",
-        "noteAr": "ترحيب دافي",
-        "note": "A warm welcome",
+        "noteAr": "ترحيب قطري؛ كاتب قطري بيعدّ «هلا وسهلا» من مفردات التخاطب القطرية اللي بتتبدّل بـ «أهلين وسهلين»",
+        "note": "A Qatari welcome: a Qatari writer counts «hala wa sahla» among Qatari speech, the form being replaced by the borrowed «ahlain wa sahlain»",
+        "singleSourceReason": "One Qatari daily, in a column by a Qatari writer, names «هلا وسهلا» as the Qatari form against the borrowed one; no other publisher states the greeting, so the note claims only that.",
+        "noteSources": [
+          {
+            "title": "Al-Raya: «صدى الأعماق.. مفرداتنا في لغة التخاطب القطرية»",
+            "titleAr": "جريدة الراية: صدى الأعماق.. مفرداتنا في لغة التخاطب القطرية",
+            "url": "https://www.raya.com/2010/04/28/%D8%B5%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%82-%D9%85%D9%81%D8%B1%D8%AF%D8%A7%D8%AA%D9%86%D8%A7-%D9%81%D9%8A-%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%AA%D8%AE%D8%A7%D8%B7%D8%A8-%D8%A7"
+          }
+        ],
         "example": "يا هلا والله بالضيوف",
         "concept": "welcome"
       },
