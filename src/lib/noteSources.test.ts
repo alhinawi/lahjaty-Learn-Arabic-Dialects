@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and eighty sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the four hundred and eighty-three sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -69,7 +69,7 @@ describe('note source metadata', () => {
       ['psr', 'famous.maqluba'], ['psr', 'famous.el_kuffiyeh'], ['psr', 'famous.khubz_taboon'], ['psr', 'famous.al_khalil'],
       ['psr', 'famous.jericho'], ['psr', 'famous.gaza'], ['psr', 'famous.sebastia'], ['psr', 'famous.jenin'],
       ['psr', 'famous.bethlehem'], ['psr', 'famous.nablus'],
-      ['jor', 'famous.mansaf'], ['jor', 'famous.shai_maramiyeh'], ['jor', 'famous.petra'],
+      ['jor', 'famous.ya_hala'], ['jor', 'famous.mansaf'], ['jor', 'famous.shai_maramiyeh'], ['jor', 'famous.petra'],
       ['jor', 'famous.jerash'], ['jor', 'famous.wadi_rum'], ['jor', 'famous.ajloun_castle'],
       ['jor', 'famous.dead_sea_jo'], ['jor', 'famous.amman_citadel'], ['jor', 'famous.umm_qais'],
       ['jor', 'famous.karak_castle'], ['jor', 'famous.aqaba'],
@@ -85,7 +85,7 @@ describe('note source metadata', () => {
       ['bas', 'famous.al_ahwar'], ['bas', 'famous.zubair'], ['bas', 'famous.abu_al_khaseeb'],
       ['bas', 'famous.qurna'], ['bas', 'famous.fao'], ['bas', 'famous.al_hartha'],
       ['bas', 'famous.al_ashar'],
-      ['naj', 'famous.wesh_lonak'], ['naj', 'famous.abshir'], ['naj', 'famous.takfa'], ['naj', 'famous.al_7een'], ['naj', 'famous.3asak_bkheir'],
+      ['naj', 'famous.wesh_lonak'], ['naj', 'famous.abshir'], ['naj', 'famous.takfa'], ['naj', 'famous.al_7een'], ['naj', 'famous.wajid'], ['naj', 'famous.3asak_bkheir'],
       ['naj', 'famous.ya_taweel_el_omr'],
       ['naj', 'famous.al_turaif'], ['naj', 'famous.kingdom_tower'], ['naj', 'famous.wadi_hanifa'],
       ['naj', 'famous.souk_al_zal'], ['naj', 'famous.edge_of_world'], ['naj', 'famous.diriyah'],
@@ -97,7 +97,7 @@ describe('note source metadata', () => {
       ['jiz', 'famous.dosariyah_castle'], ['jiz', 'famous.wadi_lajab'], ['jiz', 'famous.jabal_al_qahar'],
       ['jiz', 'famous.abu_areesh'], ['jiz', 'famous.bish_jizan'], ['jiz', 'famous.samta'],
       ['jiz', 'famous.sabya'], ['jiz', 'famous.al_aridhah'],
-      ['shm', 'famous.3lumak'], ['shm', 'famous.labbeh'], ['shm', 'famous.hayyak'], ['shm', 'famous.wesh_tabi'],
+      ['shm', 'famous.3lumak'], ['shm', 'famous.labbeh'], ['shm', 'famous.hayyak'], ['shm', 'famous.wajid'], ['shm', 'famous.wesh_tabi'],
       ['shm', 'famous.abshir'], ['shm', 'famous.zein'],
       ['shm', 'famous.el_kashta'], ['shm', 'famous.aarif_fort'], ['shm', 'famous.jubbah'], ['shm', 'famous.jabal_salma'],
       ['shm', 'famous.faid'],

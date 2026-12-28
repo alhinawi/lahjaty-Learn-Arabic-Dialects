@@ -6076,8 +6076,16 @@
         "text": "يا هلا",
         "english": "Welcome!",
         "standard": "أهلًا بك",
-        "noteAr": "ترحيب بدوي أردني، وممكن يتكرّر «يا هلا والله»",
-        "note": "A Bedouin-style Jordanian welcome, often doubled",
+        "noteAr": "ترحيب أردني؛ ومنه «يا هلا أبو حسين»، ووصفتها «الرأي» بأنها عبارة نسمعها أينما حل الملك في ربوع الأردن",
+        "note": "A Jordanian welcome; one form, 'ya hala Abu Hussein', is described by Al-Rai as a phrase heard wherever the King goes in Jordan",
+        "singleSourceReason": "The Jordanian daily documents the phrase in Jordanian use and names one of its forms; it is the only publisher found that states the greeting, and the note claims nothing beyond it.",
+        "noteSources": [
+          {
+            "title": "Al-Rai: «يا هلا أبو حسين»",
+            "titleAr": "جريدة الرأي: يا هلا أبو حسين",
+            "url": "https://alrai.com/article/64931/%D9%8A%D8%A7-%D9%87%D9%84%D8%A7-%D8%A3%D8%A8%D9%88-%D8%AD%D8%B3%D9%8A%D9%86"
+          }
+        ],
         "example": "يا هلا والله، نوّرت",
         "concept": "welcome"
       },
@@ -7451,6 +7459,16 @@
         "text": "واجد",
         "english": "A lot",
         "standard": "كثيرًا",
+        "noteAr": "أصلها في لسان العرب: الوِجْد اليسار والسعة، والواجد الغني",
+        "note": "Its root in Lisan al-ʿArab is wid: ample means and plenty; the wajid is the wealthy one",
+        "singleSourceReason": "One classical lexicon states the root sense this word carries; no modern publisher writes the dialect word itself, so the note claims only the classical origin.",
+        "noteSources": [
+          {
+            "title": "IslamWeb library: Lisan al-Arab, entry «وجد»",
+            "titleAr": "مكتبة إسلام ويب: لسان العرب، مادة «وجد»",
+            "url": "https://www.islamweb.net/ar/library/content/122/8923/%D9%88%D8%AC%D8%AF"
+          }
+        ],
         "example": "عندنا نخل واجد",
         "concept": "alot"
       },
@@ -8401,6 +8419,16 @@
         "text": "واجد",
         "english": "A lot",
         "standard": "كثيرًا",
+        "noteAr": "أصلها في لسان العرب: الوِجْد اليسار والسعة، والواجد الغني",
+        "note": "Its root in Lisan al-ʿArab is wid: ample means and plenty; the wajid is the wealthy one",
+        "singleSourceReason": "One classical lexicon states the root sense this word carries; no modern publisher writes the dialect word itself, so the note claims only the classical origin.",
+        "noteSources": [
+          {
+            "title": "IslamWeb library: Lisan al-Arab, entry «وجد»",
+            "titleAr": "مكتبة إسلام ويب: لسان العرب، مادة «وجد»",
+            "url": "https://www.islamweb.net/ar/library/content/122/8923/%D9%88%D8%AC%D8%AF"
+          }
+        ],
         "example": "الناس واجد بالسوق",
         "concept": "alot"
       },
