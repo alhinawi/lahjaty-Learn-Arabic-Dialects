@@ -4472,10 +4472,18 @@
         "text": "شو؟",
         "english": "What?",
         "standard": "ماذا؟",
-        "noteAr": "أشهر كلمة شامية، وبتدخل في كل سؤال",
-        "note": "The most famous Levantine word, in almost every question",
+        "noteAr": "منحوتة من «أي شيء بودّك»؛ والنحت ده من أبرز سمات الشامي",
+        "note": "Contracted from «أي شيء بودّك» ('what do you want'); this kind of contraction is one of the Damascene dialect's hallmarks",
         "example": "شو بدّك تاكل اليوم؟",
-        "concept": "what"
+        "concept": "what",
+        "singleSourceReason": "The article gives the contraction and its source phrase directly: «فمن النحت قولهم: (شُو بدَّكْ) والأصل (أي شيء بودّك)».",
+        "noteSources": [
+          {
+            "title": "رابطة أدباء الشام: «قواعد اللهجة الشامية»",
+            "titleAr": "رابطة أدباء الشام: قواعد اللهجة الشامية",
+            "url": "https://www.odabasham.net/%D9%86%D9%82%D8%AF-%D8%A3%D8%AF%D8%A8%D9%8A/58053-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.halla2",
@@ -4518,20 +4526,40 @@
         "text": "يا ريت",
         "english": "I wish",
         "standard": "يا ليت",
-        "noteAr": "أمنية بسيطة بنبرة حلوة",
-        "note": "A simple wish with a sweet tone",
+        "noteAr": "صيغة التمنّي الشامية، وأصلها «يا ليت» بإبدال الراء من اللام",
+        "note": "The Levantine wish formula, from «يا ليت» with r standing in for l",
         "example": "يا ريت نرجع عالشام بالصيف",
-        "concept": "i_wish"
+        "concept": "i_wish",
+        "singleSourceReason": "The article states the wish function and the origin together: «وفي التمني (يا ريت) أي (يا ليت) ... وإبدال الراء من اللام غير شائع».",
+        "noteSources": [
+          {
+            "title": "رابطة أدباء الشام: «قواعد اللهجة الشامية»",
+            "titleAr": "رابطة أدباء الشام: قواعد اللهجة الشامية",
+            "url": "https://www.odabasham.net/%D9%86%D9%82%D8%AF-%D8%A3%D8%AF%D8%A8%D9%8A/58053-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.mnee7",
         "text": "منيح",
         "english": "Good",
         "standard": "جيّد",
-        "noteAr": "كلمة المدح الشامية الأشهر",
-        "note": "The best-known Levantine 'good'",
+        "noteAr": "أصلها «مْليح» بإبدال اللام نوناً، وبتعني «جيّد»",
+        "note": "From «مْليح», with n standing in for l; it means 'good'",
         "example": "الأكل منيح كتير هون",
-        "concept": "good"
+        "concept": "good",
+        "noteSources": [
+          {
+            "title": "رابطة أدباء الشام: «قواعد اللهجة الشامية»",
+            "titleAr": "رابطة أدباء الشام: قواعد اللهجة الشامية",
+            "url": "https://www.odabasham.net/%D9%86%D9%82%D8%AF-%D8%A3%D8%AF%D8%A8%D9%8A/58053-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A%D8%A9"
+          },
+          {
+            "title": "Lebanese Arabic Institute: «How are you?» in Lebanese Arabic",
+            "titleAr": "معهد اللبنانية للعربية: السؤال عن الحال باللبناني",
+            "url": "https://www.lebanesearabicinstitute.com/how-are-you-lebanese-arabic/"
+          }
+        ]
       },
       {
         "id": "famous.yaani",
@@ -4578,10 +4606,18 @@
         "text": "هيك",
         "english": "Like this / So",
         "standard": "هكذا",
-        "noteAr": "بتشرح بيها أو تقفل بيها الكلام",
-        "note": "Used to explain, or to wrap up a point",
+        "noteAr": "مختصرة من «هكذا»، و«هيك لكان» بتقفل الكلام بمعنى «هكذا إذن»",
+        "note": "Shortened from «هكذا» ('like this'); «هيك لكان» closes a point with 'so that's that'",
         "example": "هيك الحياة، شو بدنا نعمل؟",
-        "concept": "like_this"
+        "concept": "like_this",
+        "singleSourceReason": "The article lists «و(هيك) أي هكذا» among the dialect's clipped words and glosses «هيك لكان» as «هكذا إذن».",
+        "noteSources": [
+          {
+            "title": "رابطة أدباء الشام: «قواعد اللهجة الشامية»",
+            "titleAr": "رابطة أدباء الشام: قواعد اللهجة الشامية",
+            "url": "https://www.odabasham.net/%D9%86%D9%82%D8%AF-%D8%A3%D8%AF%D8%A8%D9%8A/58053-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.ya_3omri",
@@ -5106,20 +5142,36 @@
         "text": "كيفك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "أشهر سؤال لبناني، وللبنت «كيفكِ»",
-        "note": "The famous Lebanese greeting; to a woman it's 'kifik'",
+        "noteAr": "السؤال المعتاد في لبنان عن الحال، وأحياناً بيقوم مقام التحية؛ وللمؤنث «كيفِك»",
+        "note": "The standard Lebanese question about how someone is, sometimes used instead of a greeting; to a woman, «كيفِك»",
         "example": "كيفك؟ شو الأخبار؟",
-        "concept": "how_are_you"
+        "concept": "how_are_you",
+        "singleSourceReason": "The page gives the standard use, notes it is sometimes used in place of a greeting, and lists the feminine form kīfik.",
+        "noteSources": [
+          {
+            "title": "Lebanese Arabic Institute: «How are you?» in Lebanese Arabic",
+            "titleAr": "معهد اللبنانية للعربية: السؤال عن الحال باللبناني",
+            "url": "https://www.lebanesearabicinstitute.com/how-are-you-lebanese-arabic/"
+          }
+        ]
       },
       {
         "id": "famous.hi_kifak_ca_va",
         "text": "هاي، كيفك، سا ڤا؟",
         "english": "Hi, how are you, ok?",
         "standard": "مرحبًا، كيف حالك؟",
-        "noteAr": "أشهر تحية بثلاث لغات، والناس بتهزّر بيها على اللبنانيين بحبّ",
-        "note": "The famous three-language greeting that people tease Lebanese about, kindly",
+        "noteAr": "تحية لبنانية بثلاث لغات: هاي، كيفك، ça va؛ والمصدر بيسميها «التحية اللبنانية الثلاثية» اللي بتتزين بيها تيشيرتات التذكار",
+        "note": "A three-language Lebanese greeting (English, Arabic, French); the source calls it 'the quintessential trilingual Lebanese greeting', the one printed on souvenir T-shirts",
         "example": "هاي، كيفك، سا ڤا؟ شو عم تعمل؟",
-        "concept": "hello"
+        "concept": "hello",
+        "singleSourceReason": "The page names this exact greeting as the quintessential trilingual Lebanese one and notes it appears on souvenir T-shirts.",
+        "noteSources": [
+          {
+            "title": "Lebanese Arabic Institute: «How are you?» in Lebanese Arabic",
+            "titleAr": "معهد اللبنانية للعربية: السؤال عن الحال باللبناني",
+            "url": "https://www.lebanesearabicinstitute.com/how-are-you-lebanese-arabic/"
+          }
+        ]
       },
       {
         "id": "famous.yalla_bye",
@@ -5221,10 +5273,18 @@
         "text": "ولو!",
         "english": "Of course! / Don't mention it",
         "standard": "لا شكر على واجب",
-        "noteAr": "ردّ على الشكر، أو استغراب خفيف",
-        "note": "A reply to thanks, or mild 'come on!'",
+        "noteAr": "ردّ على الشكر معناه «شو بتشكرني؟ طبعاً بعملها لك»، وأصله تعجّب",
+        "note": "A reply to thanks meaning 'why are you thanking me? of course I would'; literally an exclamation of surprise",
         "example": "شكرًا عالمساعدة. ولو، ولو!",
-        "concept": "with_pleasure"
+        "concept": "with_pleasure",
+        "singleSourceReason": "The page describes the reply to thanks, the surprise it expresses and what it means in that context.",
+        "noteSources": [
+          {
+            "title": "Lebanese Arabic Institute: «Thank You» and «You're Welcome» in Lebanese Arabic",
+            "titleAr": "معهد اللبنانية للعربية: الشكر والرد عليه باللبناني",
+            "url": "https://www.lebanesearabicinstitute.com/thank-you-welcome-lebanese-arabic/"
+          }
+        ]
       },
       {
         "id": "famous.tdal_barra",
@@ -7424,7 +7484,6 @@
           }
         ],
         "example": "أبشر، بكرة توصلك",
-
         "concept": "with_pleasure"
       },
       {
@@ -7443,7 +7502,6 @@
           }
         ],
         "example": "تكفى ساعدني بهالشغلة",
-
         "concept": "beg"
       },
       {
@@ -7534,7 +7592,6 @@
           }
         ],
         "example": "عساك بخير؟ وش لون العيال؟",
-
         "concept": "how_are_you"
       },
       {
@@ -7554,7 +7611,6 @@
         ],
         "example": "يا طويل العمر، تفضل القهوة جاهزة.",
         "concept": "sir"
-
       },
       {
         "id": "famous.al_turaif",
@@ -8395,7 +8451,7 @@
         "standard": "ما أخبارك؟",
         "noteAr": "«علومك» من «العِلم» بمعنى الأخبار: «هات علومك» أي هات أخبارك، وهي من ألفاظ نجد المدوّنة في رحلات مطلع القرن الماضي",
         "note": "Literally 'your news': 'hat 3lumak' means 'tell me your news', recorded among the words of Najd in early twentieth-century travel accounts",
-        "singleSourceReason": "The source states the meaning verbatim (\u00ab\u0647\u0627\u062a \u0639\u0644\u0648\u0645\u0643\u00bb \u0623\u064a \u0647\u0627\u062a \u0623\u062e\u0628\u0627\u0631\u0643) and gives its dated attestation, so one publisher documents both the gloss and the evidence behind it.",
+        "singleSourceReason": "The source states the meaning verbatim («هات علومك» أي هات أخبارك) and gives its dated attestation, so one publisher documents both the gloss and the evidence behind it.",
         "noteSources": [
           {
             "title": "Saudi Memory Map: proverbs, words and the spelling of place names in Najd",
@@ -8422,7 +8478,6 @@
           }
         ],
         "example": "لبّيه يا الوالد، آمر",
-
         "concept": "yes"
       },
       {
@@ -8441,7 +8496,6 @@
           }
         ],
         "example": "حيّاك تفضّل، القهوة جاهزة",
-
         "concept": "welcome"
       },
       {
@@ -8512,7 +8566,6 @@
           }
         ],
         "example": "أبشر، أنا أوصلك",
-
         "concept": "with_pleasure"
       },
       {
@@ -8539,7 +8592,6 @@
           }
         ],
         "example": "الربيع هالسنة زين",
-
         "concept": "good"
       },
       {
