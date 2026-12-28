@@ -7349,8 +7349,16 @@
         "text": "وش لونك؟",
         "english": "How are you?",
         "standard": "كيف حالك؟",
-        "noteAr": "سؤال نجدي متداول، حرفيًّا «ما لونك؟»",
-        "note": "A common Najdi greeting, literally 'what's your colour?'",
+        "noteAr": "سؤال تحية متداول في نجد؛ ويفسّره كاتب «الرياض» بأن السائل يسأل عن الصحة، لأن التعب يظهر على لون الوجه",
+        "note": "A greeting question common in Najd; the al-Riyadh writer explains it as asking after someone's health, since tiredness shows in the colour of the face",
+        "singleSourceReason": "The column names «وش لونك» among the greetings in circulation and explains why the face's colour is asked about — tiredness and illness showing on the skin — which is exactly what this note claims.",
+        "noteSources": [
+          {
+            "title": "Al-Riyadh: «مالك لَوا», on «وش لونك»",
+            "titleAr": "جريدة الرياض: مالك لَوا، عن «وش لونك»",
+            "url": "https://www.alriyadh.com/847042"
+          }
+        ],
         "example": "السلام عليكم، وش لونك؟ عساك طيب",
         "concept": "how_are_you"
       },
@@ -8413,8 +8421,16 @@
         "text": "وش تبي؟",
         "english": "What do you want?",
         "standard": "ماذا تريد؟",
-        "noteAr": "سؤال مباشر لما تعرض مساعدة",
-        "note": "A direct question when you offer help",
+        "noteAr": "«وش» في حائل مختصرة من «ويش» بمعنى ماذا، وأهلها يحذفون الألف؛ ومنه «وش تبي» أي ماذا تريد",
+        "note": "'Wesh' is Ha'il's clipped form of 'weysh' ('what') — Hail drops the alif — and 'wesh tabi' is 'what do you want?'",
+        "singleSourceReason": "The chapter states «وش» و«ويش» بمعنى ماذا, records that Hail drops the alif, and glosses «وش تبي» as ماذا تريد, which is the whole of this card's claim.",
+        "noteSources": [
+          {
+            "title": "Saudi Memory Map: questions, negation and supplication in the Ha'il dialect",
+            "titleAr": "خريطة الذاكرة السعودية: السؤال والنفي والدعاء في لهجة حائل",
+            "url": "https://saudimemory.com/regions/themes/speech/guide/dialect/hail-phrases"
+          }
+        ],
         "example": "وش تبي من المدينة؟",
         "concept": "what_want"
       },
