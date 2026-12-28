@@ -4482,8 +4482,16 @@
         "text": "هلّق",
         "english": "Now",
         "standard": "الآن",
-        "noteAr": "أصلها «هذا الوقت»، والشوام بيقولوها بهمزة بدل القاف",
-        "note": "From 'this time'; Damascenes say the Q as a glottal stop",
+        "noteAr": "أصلها «هذا الوقت»؛ بتتكتب هلق أو هلأ أو هلئ حسب نطق كل منطقة، وفي اللبناني بتتقال «هلّقّه»",
+        "note": "From 'this time'; written halleq, halla or halli' depending on the local pronunciation, and Lebanese also say «هلّقّه»",
+        "singleSourceReason": "The Syrian magazine reports both the origin («اختصار لشبه الجملة هذا الوقت») and the spelling variants, quoting the Syrian colloquial encyclopedia published by the Syrian General Book Authority.",
+        "noteSources": [
+          {
+            "title": "SyriaUntold: «عن هلق واللغة المحكيّة»",
+            "titleAr": "سوريا أنتولد: عن «هلق» واللغة المحكيّة",
+            "url": "https://syriauntold.com/2021/07/01/%D8%B9%D9%86-%D9%87%D9%84%D9%82-%D9%88%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%8A%D9%91%D8%A9/"
+          }
+        ],
         "example": "هلّق جاي، استنّاني شوي",
         "concept": "now"
       },
@@ -4492,8 +4500,16 @@
         "text": "بدّي",
         "english": "I want",
         "standard": "أريد",
-        "noteAr": "كلمة الطلب الشامية، أصلها «بودّي»",
-        "note": "The Levantine 'I want', from 'by my wish'",
+        "noteAr": "كلمة الطلب الشامية واللبنانية، وأصلها «بودّي» من الوُدّ أي المودّة والمحبّة",
+        "note": "The Levantine 'I want', from «بودّي» — the classical wudd, affection: 'it is my wish'",
+        "singleSourceReason": "The column names «بدّي» as the Shami and Lebanese form of «أريد» and traces it to «بودّي», from الوُدّ (المودّة), which is the note's whole claim.",
+        "noteSources": [
+          {
+            "title": "Al-Eqtisadiah: «بِوُدّي لا بِدِّي»",
+            "titleAr": "صحيفة الاقتصادية: بِوُدّي لا بِدِّي",
+            "url": "https://www.aleqt.com/2011/11/20/article_599757.html"
+          }
+        ],
         "example": "بدّي فنجان قهوة من فضلك",
         "concept": "want"
       },
@@ -5160,8 +5176,16 @@
         "text": "ميرسي",
         "english": "Thanks",
         "standard": "شكرًا",
-        "noteAr": "اللبنانيين بيقولوها بالفرنسي أكتر من «شكرًا»",
-        "note": "Lebanese use the French word more than 'shukran'",
+        "noteAr": "كلمة فرنسية؛ وهي أشهر تعبير شكر في المناطق اللبنانية اللي بتستعمل الفرنسي والإنجليزي، ونادرة برّاها",
+        "note": "The French word for thanks: the most common expression of thanks in Lebanese circles where French and English greetings are in regular use, and rare outside them",
+        "singleSourceReason": "The Lebanese Arabic Institute states the usage split the note now claims: most common where French and English greetings are in regular use, rarely elsewhere, citing Germanos's study of Beirut greetings.",
+        "noteSources": [
+          {
+            "title": "Lebanese Arabic Institute: Thank you in Lebanese Arabic",
+            "titleAr": "معهد العربية اللبنانية: الشكر في العربية اللبنانية",
+            "url": "https://www.lebanesearabicinstitute.com/thank-you-welcome-lebanese-arabic/"
+          }
+        ],
         "example": "ميرسي كتير، لطيف منك",
         "concept": "thanks"
       },
@@ -5170,8 +5194,16 @@
         "text": "هلّق",
         "english": "Now",
         "standard": "الآن",
-        "noteAr": "زي باقي الشام",
-        "note": "Like the rest of the Levant",
+        "noteAr": "زي الشام، وأصلها «هذا الوقت»؛ والموسوعة العاميّة السوريّة بتسجّل إن اللبنانيين بيقولوا «هلّقّه»",
+        "note": "The Levantine word for 'now', from 'this time'; the Syrian colloquial encyclopedia records the Lebanese form «هلّقّه»",
+        "singleSourceReason": "The same Syrian magazine piece reports the origin and the Lebanese form the encyclopedia records; one publisher states both halves of the note.",
+        "noteSources": [
+          {
+            "title": "SyriaUntold: «عن هلق واللغة المحكيّة»",
+            "titleAr": "سوريا أنتولد: عن «هلق» واللغة المحكيّة",
+            "url": "https://syriauntold.com/2021/07/01/%D8%B9%D9%86-%D9%87%D9%84%D9%82-%D9%88%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%8A%D9%91%D8%A9/"
+          }
+        ],
         "example": "هلّق بوصل، ربع ساعة",
         "concept": "now"
       },
