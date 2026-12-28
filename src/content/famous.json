@@ -7367,8 +7367,6 @@
         "text": "وش؟",
         "english": "What?",
         "standard": "ماذا؟",
-        "noteAr": "كلمة السؤال النجدية",
-        "note": "The Najdi question word",
         "example": "وش السالفة؟",
         "concept": "what"
       },
@@ -7437,8 +7435,6 @@
         "text": "يا رجّال",
         "english": "Come on, man!",
         "standard": "يا رجل",
-        "noteAr": "للتعجّب أو للإصرار بهزار",
-        "note": "For surprise or for friendly insisting",
         "example": "يا رجّال خلّك معنا الليلة",
         "concept": "buddy"
       },
@@ -7447,8 +7443,6 @@
         "text": "مرّة",
         "english": "Very",
         "standard": "جدًّا",
-        "noteAr": "في السعودية «مرّة» بتقوم بشغل «جدًّا»",
-        "note": "In Saudi Arabia 'marra' does the job of 'very'",
         "example": "القهوة مرّة زينة اليوم",
         "concept": "very"
       },
@@ -7457,8 +7451,6 @@
         "text": "واجد",
         "english": "A lot",
         "standard": "كثيرًا",
-        "noteAr": "كلمة نجدية للكمية",
-        "note": "The Najdi word for lots",
         "example": "عندنا نخل واجد",
         "concept": "alot"
       },
@@ -7467,8 +7459,6 @@
         "text": "يا هلا",
         "english": "Welcome!",
         "standard": "أهلًا بك",
-        "noteAr": "ترحيب دافي، وغالبًا «يا هلا والله»",
-        "note": "A warm welcome, often 'ya hala wallah'",
         "example": "يا هلا والله، حيّاك",
         "concept": "welcome"
       },
@@ -8411,8 +8401,6 @@
         "text": "واجد",
         "english": "A lot",
         "standard": "كثيرًا",
-        "noteAr": "كلمة الكمية في الشمال",
-        "note": "The north's word for lots",
         "example": "الناس واجد بالسوق",
         "concept": "alot"
       },
@@ -8447,8 +8435,6 @@
         "text": "يا ابن الحلال",
         "english": "My good man",
         "standard": "يا رجل يا طيّب",
-        "noteAr": "نداء احترام لشخص ما تعرف اسمه",
-        "note": "A respectful call for someone whose name you don't know",
         "example": "يا ابن الحلال وين طريق حائل؟",
         "concept": "sir"
       },
@@ -8476,8 +8462,6 @@
         "text": "يا هلا",
         "english": "Welcome!",
         "standard": "أهلًا بك",
-        "noteAr": "ترحيب دافي",
-        "note": "A warm welcome",
         "example": "يا هلا باللي جانا",
         "concept": "welcome"
       },
@@ -8505,9 +8489,8 @@
         "text": "يا هلا بأهل حايل",
         "english": "Welcome, people of Hail",
         "standard": "أهلًا بأهل حائل",
-        "noteAr": "تحية الكرم الشمري، وحايل دار شمر",
-        "note": "The Shammari hospitality greeting; Hail is the home of Shammar",
-        "example": "يا هلا بأهل حايل، كرام من زمان."
+        "example": "يا هلا بأهل حايل، كرام من زمان.",
+        "concept": "welcome"
       },
       {
         "id": "famous.el_kashta",
