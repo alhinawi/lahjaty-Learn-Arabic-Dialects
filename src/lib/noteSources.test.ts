@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the five hundred and two sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the five hundred and five sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -133,6 +133,7 @@ describe('note source metadata', () => {
       ['ade', 'famous.sira_fortress'], ['ade', 'famous.khor_maksar'], ['ade', 'famous.tawahi'], ['ade', 'famous.mansoura_aden'], ['ade', 'famous.sheikh_othman'], ['ade', 'famous.maalla'], ['ade', 'famous.buraiqeh'],
       ['had', 'famous.shibam'], ['had', 'famous.3asal_do3an'], ['had', 'famous.mandi'], ['had', 'famous.madhbi'], ['had', 'famous.tarim'],
       ['had', 'famous.al_mukalla'], ['had', 'famous.sayun'], ['had', 'famous.wadi_doan'], ['had', 'famous.shihr'], ['had', 'famous.ghayl_bawazir'], ['had', 'famous.qatn'], ['had', 'famous.sayun_palace'], ['had', 'famous.wadi_al_ain'],
+      ['sud', 'famous.zol'], ['sud', 'famous.7abbabak'], ['sud', 'famous.shinu'],
       ['sud', 'famous.tuti_island'], ['sud', 'famous.two_niles'], ['sud', 'famous.meroe'], ['sud', 'famous.omdurman'], ['sud', 'famous.port_sudan'], ['sud', 'famous.kassala'], ['sud', 'famous.atbara'], ['sud', 'famous.el_obeid'],
       ['chd', 'famous.ndjamena'], ['chd', 'famous.lake_chad'], ['chd', 'famous.zakouma'], ['chd', 'famous.abeche'], ['chd', 'famous.ennedi'], ['chd', 'famous.sarh'], ['chd', 'famous.moundou'], ['chd', 'famous.ati'], ['chd', 'famous.faya'],
       ['mar', 'famous.atay'], ['mar', 'famous.jemaa_el_fna'], ['mar', 'famous.hassan_ii_mosque'], ['mar', 'famous.marrakech'],
