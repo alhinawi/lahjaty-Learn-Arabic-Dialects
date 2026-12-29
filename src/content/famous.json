@@ -5244,10 +5244,18 @@
         "text": "يا خيّي",
         "english": "Bro",
         "standard": "يا أخي",
-        "noteAr": "نداء أخوي، وممكن يبقى تنهيدة زهق خفيفة",
-        "note": "Brotherly, or a little sigh of 'oh man'",
+        "noteAr": "نداء أخوي، ومعناه «أخي»",
+        "note": "A brotherly call; it means 'my brother'",
         "example": "يا خيّي، زحمة السير ما بتخلص",
-        "concept": "buddy"
+        "concept": "buddy",
+        "singleSourceReason": "المعجم بيعطي معنى الكلمة نفسه؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "مُعجم مكّي اللبنانيّ (i3L, Université Grenoble Alpes): خَيِّي",
+            "titleAr": "معجم مكّي اللبناني: خَيِّي",
+            "url": "http://i3l.univ-grenoble-alpes.fr/~bonzid/makki/ar/lexique/%D8%AE%D9%8E%D9%8A%D9%91%D9%90%D9%8A/"
+          }
+        ]
       },
       {
         "id": "famous.ma3leish",
@@ -5310,7 +5318,15 @@
         "standard": "هل تتكلّم العربية؟",
         "noteAr": "الكلام في لبنان اسمه «حكي»",
         "note": "In Lebanon, talking is called 'haki'",
-        "example": "إنت بتحكي عربي منيح!"
+        "example": "إنت بتحكي عربي منيح!",
+        "singleSourceReason": "المعجم بيعرّف «حَكِي» بأنها الكلام؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "مُعجم مكّي اللبنانيّ (i3L, Université Grenoble Alpes): حَكِي",
+            "titleAr": "معجم مكّي اللبناني: حَكِي",
+            "url": "http://i3l.univ-grenoble-alpes.fr/~bonzid/makki/ar/lexique/%D8%AD%D9%90%D9%83%D9%90%D9%8A"
+          }
+        ]
       },
       {
         "id": "famous.walaw",

@@ -1,11 +1,22 @@
 import type { FamousPhrase } from './types'
 
+/**
+ * The one http:// host we cite. مُعجم مكّي اللبنانيّ (i3L, Université Grenoble Alpes) is a
+ * 3,000-page scholarly lexicon of Lebanese Arabic that serves no TLS at all: https:// on the
+ * host fails, web.archive.org holds no snapshot of it, and no https copy exists anywhere.
+ * A citation is only a link the reader opens in its own tab, so nothing is loaded into our
+ * page and there is no mixed content. Scoped to this host alone; decided by Mohamed on
+ * 29 December 2026, after the https alternatives were checked and came back empty.
+ */
+const HTTP_CITATION_HOSTS = new Set(['i3l.univ-grenoble-alpes.fr'])
+
 /** Citations are external publisher pages, never scripts or credential-bearing URLs. */
 export function isSafeSourceUrl(value: unknown): value is string {
   if (typeof value !== 'string' || value !== value.trim()) return false
   try {
     const url = new URL(value)
-    return url.protocol === 'https:' && !!url.hostname && !url.username && !url.password
+    const allowed = url.protocol === 'https:' || (url.protocol === 'http:' && HTTP_CITATION_HOSTS.has(url.hostname))
+    return allowed && !!url.hostname && !url.username && !url.password
   } catch {
     return false
   }
