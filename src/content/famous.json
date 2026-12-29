@@ -11809,10 +11809,22 @@
         "text": "يا زول",
         "english": "Hey, person (buddy)",
         "standard": "يا رجل",
-        "noteAr": "«الزول» يعني الإنسان، والنداء «يا زول» تحية للقريب والغريب",
-        "note": "'Zol' means a person, and 'ya zol' calls out to anyone, close or not",
+        "noteAr": "الكلمة في السوداني بتعني الشخص أو الإنسان",
+        "note": "In Sudanese Arabic the word means a person, a human being",
         "example": "يا زول وينك من زمان؟",
-        "concept": "buddy"
+        "concept": "buddy",
+        "noteSources": [
+          {
+            "title": "معجم موقع «بحوث التاريخ والحضارة السودانية»: زول",
+            "titleAr": "معجم بحوث التاريخ والحضارة السودانية: زول",
+            "url": "https://www.iqraweb.net/%D9%85%D8%B9%D8%AC%D9%85/%D8%B2%D9%88%D9%84/"
+          },
+          {
+            "title": "سودانيزأونلاين: «مرة أخرى حول كلمة زول»",
+            "titleAr": "سودانيزأونلاين: مرة أخرى حول كلمة زول",
+            "url": "https://sudaneseonline.com/ar/article_13817.shtml"
+          }
+        ]
       },
       {
         "id": "famous.shadeed",
@@ -11829,10 +11841,18 @@
         "text": "حبّابك",
         "english": "Welcome!",
         "standard": "أهلًا بك",
-        "noteAr": "ترحيب سوداني دافي، وأحيانًا «حبّابك عشرة»",
-        "note": "A warm Sudanese welcome, sometimes 'ten times welcome'",
+        "noteAr": "ترحيب سوداني دافي، و«حبّابك عشرة» معناها «مرحباً بك عشر مرات»",
+        "note": "A warm Sudanese welcome; «حبّابك عشرة» means 'ten times welcome'",
         "example": "حبّابك عشرة، اتفضّل اقعد",
-        "concept": "welcome"
+        "concept": "welcome",
+        "singleSourceReason": "المقال بيشرح معنى التحية ومعنى «عشرة»؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "مجلة الثقافة، العدد 724 (1952): «حبابك عشرة!» — محمد فريد أبو حديد",
+            "titleAr": "مجلة الثقافة، العدد 724 (1952): حبابك عشرة!",
+            "url": "https://arabicheritagearchive.org/article/THAQAFA-1952-0724-A002"
+          }
+        ]
       },
       {
         "id": "famous.sam7",
@@ -11869,10 +11889,18 @@
         "text": "شنو؟",
         "english": "What?",
         "standard": "ماذا؟",
-        "noteAr": "كلمة السؤال السودانية",
-        "note": "The Sudanese question word",
+        "noteAr": "كلمة السؤال السودانية، وأصلها اختصار «أي شيء هو»",
+        "note": "The Sudanese question word; it is short for 'ayyu shay' huwa ('what thing is it')",
         "example": "الموضوع شنو؟",
-        "concept": "what"
+        "concept": "what",
+        "singleSourceReason": "المعجم بيعطي المعنى والأصل مع بعض؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "معجم موقع «بحوث التاريخ والحضارة السودانية»: شنو",
+            "titleAr": "معجم بحوث التاريخ والحضارة السودانية: شنو",
+            "url": "https://www.iqraweb.net/%D9%85%D8%B9%D8%AC%D9%85/%D8%B4%D9%86%D9%88/"
+          }
+        ]
       },
       {
         "id": "famous.dayir",
