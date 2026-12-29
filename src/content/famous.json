@@ -5254,10 +5254,18 @@
         "text": "معليش",
         "english": "Never mind",
         "standard": "لا بأس",
-        "noteAr": "اعتذار أو تهوين",
-        "note": "A sorry, or 'it's fine'",
+        "noteAr": "اعتذار («آسف») أو تهوين («لا بأس»)؛ وبتتقال كمان لتهدئة حد: «معليش، بسيطة»",
+        "note": "An apology ('sorry') or a let-off ('it's fine'); it is also said to calm someone down: «معليش، بسيطة»",
         "example": "معليش، منرجع منحاول",
-        "concept": "never_mind"
+        "concept": "never_mind",
+        "singleSourceReason": "المصدر بيشرح المعنيين وبيعطي جملة استعمال؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "وردنا: «كلمات لبنانية لا يفهمها العرب بسهولة»",
+            "titleAr": "وردنا: كلمات لبنانية لا يفهمها العرب بسهولة",
+            "url": "https://waradana.com/article/267603-%D9%83%D9%84%D9%85%D8%A7%D8%AA-%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%A7-%D9%8A%D9%81%D9%87%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D8%A8%D8%B3%D9%87%D9%88%D9%84%D8%A9"
+          }
+        ]
       },
       {
         "id": "famous.merci",

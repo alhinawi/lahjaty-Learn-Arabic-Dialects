@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and ninety-nine sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the five hundred sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -62,6 +62,7 @@ describe('note source metadata', () => {
       ['alp', 'famous.bab_al_faraj'], ['alp', 'famous.quweiq'], ['alp', 'famous.bab_al_hadid'],
       ['alp', 'famous.saadallah_square'], ['alp', 'famous.bab_al_nasr_aleppo'],
       ['leb', 'famous.kifak'], ['leb', 'famous.hi_kifak_ca_va'], ['leb', 'famous.yalla_bye'], ['leb', 'famous.shu'],
+      ['leb', 'famous.ma3leish'],
       ['leb', 'famous.merci'], ['leb', 'famous.halla2'],
       ['leb', 'famous.walaw'], ['leb', 'famous.raouche'], ['leb', 'famous.baalbek'], ['leb', 'famous.lebanon_cedar'],
       ['leb', 'famous.byblos'], ['leb', 'famous.jeita'], ['leb', 'famous.saida'],
