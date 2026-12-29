@@ -4586,10 +4586,18 @@
         "text": "يا زلمة",
         "english": "Hey man",
         "standard": "يا رجل",
-        "noteAr": "نداء شامي بين الشباب، وممكن يبقى تعجّب",
-        "note": "A Levantine call between guys; can also show surprise",
+        "noteAr": "الكلمة بتعني الراجل، أو الشاب اللي دخل طور الرجولة، وأصلها من السريانية بمعنى «شخص»",
+        "note": "The word means a man, or a young man who has come into his strength; it goes back to Syriac Šalmo, 'person'",
         "example": "يا زلمة وينك من زمان؟",
-        "concept": "buddy"
+        "concept": "buddy",
+        "singleSourceReason": "الموسوعة تعطي معنى الكلمة وأصلها معاً؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "ياسين عبد الرحيم: «موسوعة العامية السورية» (وزارة الثقافة السورية، 2003)",
+            "titleAr": "ياسين عبد الرحيم: موسوعة العامية السورية (وزارة الثقافة السورية، 2003)",
+            "url": "https://www.dig-doc.org/files/book/mawsueat_aleamia_alsuwria.pdf"
+          }
+        ]
       },
       {
         "id": "famous.kteer",

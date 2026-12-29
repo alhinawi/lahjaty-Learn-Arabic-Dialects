@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the four hundred and ninety-eight sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the four hundred and ninety-nine sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['cai', 'famous.awi'], ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
@@ -53,7 +53,7 @@ describe('note source metadata', () => {
       ['sin', 'famous.oyun_musa'], ['sin', 'famous.st_catherine'], ['sin', 'famous.dahab'], ['sin', 'famous.sharm_el_sheikh'],
       ['sin', 'famous.taba'], ['sin', 'famous.ras_mohammed'], ['sin', 'famous.nuweiba'], ['sin', 'famous.el_tor'],
       ['sin', 'famous.ras_sedr'], ['sin', 'famous.wadi_feiran'], ['sin', 'famous.hamam_pharaoh'],
-      ['dam', 'famous.shu'], ['dam', 'famous.halla2'], ['dam', 'famous.baddi'], ['dam', 'famous.ya_reit'], ['dam', 'famous.mnee7'],
+      ['dam', 'famous.shu'], ['dam', 'famous.halla2'], ['dam', 'famous.baddi'], ['dam', 'famous.ya_reit'], ['dam', 'famous.mnee7'], ['dam', 'famous.ya_zalameh'],
       ['dam', 'famous.hek'], ['dam', 'famous.souk_al_hamidiyeh'], ['dam', 'famous.umayyad_mosque'],
       ['dam', 'famous.damascus_jasmine'], ['dam', 'famous.mount_qasioun'],
       ['dam', 'famous.bab_touma'], ['dam', 'famous.takiyya'], ['dam', 'famous.bab_sharqi'], ['dam', 'famous.souk_bzourieh'],
