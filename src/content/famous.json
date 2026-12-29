@@ -4686,9 +4686,21 @@
         "text": "الياسمين الدمشقي",
         "english": "Damascus jasmine",
         "standard": "الياسمين الدمشقي",
-        "noteAr": "الياسمين على بلكونات بيوت الشام القديمة، ريحته عنوان دمشق",
-        "note": "Jasmine on the balconies of old Damascene houses is the city's signature scent",
-        "example": "ريحة الياسمين يعني دمشق"
+        "noteAr": "الياسمين بيتسلق شرفات البيوت الدمشقية القديمة وجدرانها، وريحته بقت مرتبطة بالمدينة لدرجة إنها بتتعرف بـ«مدينة الياسمين»",
+        "note": "Jasmine climbs the balconies and walls of old Damascene houses, its scent so tied to the city that it is known as 'the city of jasmine'",
+        "example": "ريحة الياسمين يعني دمشق",
+        "noteSources": [
+          {
+            "title": "إذاعة دمشق: «دمشق والياسمين.. زهرة اختصرت حكاية مدينة»",
+            "titleAr": "إذاعة دمشق: دمشق والياسمين",
+            "url": "https://damasradio.fm/%D8%AF%D9%85%D8%B4%D9%82-%D9%88%D8%A7%D9%84%D9%8A%D8%A7%D8%B3%D9%85%D9%8A%D9%86-%D8%B2%D9%87%D8%B1%D8%A9-%D8%A7%D8%AE%D8%AA%D8%B5%D8%B1%D8%AA-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D9%85%D8%AF%D9%8A%D9%86/"
+          },
+          {
+            "title": "صحيفة الثورة: «تسألني سجرة الياسمين»",
+            "titleAr": "صحيفة الثورة: تسألني سجرة الياسمين",
+            "url": "https://thawra.sy/thawra_blog/%d8%aa%d8%b3%d8%a3%d9%84%d9%86%d9%8a-%d8%b3%d8%ac%d8%b1%d8%a9-%d8%a7%d9%84%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86/"
+          }
+        ]
       },
       {
         "id": "famous.mount_qasioun",
@@ -5178,20 +5190,36 @@
         "text": "يلّا باي",
         "english": "Okay, bye!",
         "standard": "مع السلامة",
-        "noteAr": "وداع لبناني مشهور بيخلط العربي والإنجليزي",
-        "note": "A famous Lebanese goodbye mixing Arabic and English",
+        "noteAr": "من أشهر طرق الوداع في لبنان: «باي» الإنجليزي، وغالباً بيسبقه «يلّا»؛ والمصدر بينبّه إنها مش شاملة كل المواقف",
+        "note": "One of the most common goodbyes in Lebanon: the English 'bye', usually preceded by «يلّا»; the source notes it is far from universal",
         "example": "يلّا باي، منحكي بكرا",
-        "concept": "goodbye"
+        "concept": "goodbye",
+        "singleSourceReason": "The page states that 'bye' is one of the most common goodbyes in Lebanon, usually preceded by «يلّا», and adds that its use is far from universal.",
+        "noteSources": [
+          {
+            "title": "Lebanese Arabic Institute: «How to Say Goodbye in Lebanese Arabic»",
+            "titleAr": "معهد اللبنانية للعربية: الوداع باللبناني",
+            "url": "https://www.lebanesearabicinstitute.com/goodbye-lebanese-arabic/"
+          }
+        ]
       },
       {
         "id": "famous.shu",
         "text": "شو؟",
         "english": "What?",
         "standard": "ماذا؟",
-        "noteAr": "كلمة السؤال الشامية، وممكن تبقى لوحدها تعجّب",
-        "note": "The Levantine 'what', alone it can show surprise",
+        "noteAr": "كلمة السؤال في اللبناني؛ و«شو؟» لوحدها بتبقى تعجّب أو طلب إعادة الكلام",
+        "note": "The Lebanese question word; on its own «شو؟» expresses surprise, or asks the other person to repeat",
         "example": "شو عم تحكي؟",
-        "concept": "what"
+        "concept": "what",
+        "singleSourceReason": "The page states the word's question use and that «šū?» on its own can express surprise or outrage, or ask for something to be repeated.",
+        "noteSources": [
+          {
+            "title": "Lebanese Arabic Institute: «šū / شو»",
+            "titleAr": "معهد اللبنانية للعربية: «شو»",
+            "url": "https://www.lebanesearabicinstitute.com/shu/"
+          }
+        ]
       },
       {
         "id": "famous.ya_3eini",
