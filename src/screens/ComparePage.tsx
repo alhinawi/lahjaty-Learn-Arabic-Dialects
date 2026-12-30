@@ -118,6 +118,11 @@ export default function ComparePage() {
                       <p dir="ltr" lang="en" className="text-start text-xs text-slate-500">
                         {f.english}
                       </p>
+                      {(lang === 'ar' ? f.noteAr : f.note) && (
+                        <p dir={lang === 'ar' ? 'rtl' : 'ltr'} lang={lang} className={`mt-1 text-xs text-slate-500 ${lang === 'ar' ? 'dialect-text' : ''}`}>
+                          {lang === 'ar' ? f.noteAr : f.note}
+                        </p>
+                      )}
                     </div>
                     <PlayButton dialectId={d.id} phraseId={f.id} text={f.text} size="sm" />
                   </li>
