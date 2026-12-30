@@ -2,11 +2,11 @@ import type { Metadata } from 'next'
 import JsonLd from '../../../components/JsonLd'
 import DialectPage from '../../../screens/DialectPage'
 import { metadataFor } from '../../../lib/seo'
-import { dialects, STANDARD_ID } from '../../../lib/content'
+import { dialects } from '../../../lib/content'
 export const dynamicParams = false
 
 export function generateStaticParams() {
-  return dialects.filter((d) => d.id !== STANDARD_ID).map((d) => ({ dialectId: d.id }))
+  return dialects.map((d) => ({ dialectId: d.id }))
 }
 
 interface Props {
