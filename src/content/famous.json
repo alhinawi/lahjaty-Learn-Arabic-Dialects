@@ -588,10 +588,18 @@
         "text": "أهلًا وسهلًا",
         "english": "Welcome",
         "standard": "أهلًا وسهلًا",
-        "noteAr": "ترحيب يصلح لكل مكان وكل ضيف",
-        "note": "A warm welcome that fits any place and any guest",
+        "noteAr": "عبارة ترحيب بالضيف",
+        "note": "A greeting to the guest",
         "example": "أهلًا وسهلًا بكم في بيتنا",
-        "concept": "welcome"
+        "concept": "welcome",
+        "singleSourceReason": "المعجم بيشرح العبارة نفسها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: أهلًا وسهلًا",
+            "titleAr": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: أهلاً وسهلاً",
+            "url": "https://dictionary.ksaa.gov.sa/result/%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%88%D8%B3%D9%87%D9%84%D8%A7%D9%8B"
+          }
+        ]
       },
       {
         "id": "famous.kayfa_haluk",
@@ -608,10 +616,18 @@
         "text": "ماذا؟",
         "english": "What?",
         "standard": "ماذا؟",
-        "noteAr": "كلمة السؤال في الفصحى، وبتتقال قبل الفعل: ماذا تريد؟",
-        "note": "The standard question word, used before the verb: what do you want?",
+        "noteAr": "أداة استفهام مركبة من «ما» الاستفهامية و«ذا» الموصولة",
+        "note": "A question word made of the interrogative «ما» and the relative «ذا»",
         "example": "ماذا تريد أن تشرب؟",
-        "concept": "what"
+        "concept": "what",
+        "singleSourceReason": "المعجم بيشرح العبارة نفسها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: ماذا",
+            "titleAr": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: ماذا",
+            "url": "https://dictionary.ksaa.gov.sa/result/%D9%85%D8%A7%D8%B0%D8%A7"
+          }
+        ]
       },
       {
         "id": "famous.al_aan",
@@ -628,10 +644,18 @@
         "text": "جدًّا",
         "english": "Very",
         "standard": "جدًّا",
-        "noteAr": "تأتي بعد الصفة للتأكيد",
-        "note": "Comes after an adjective to make it stronger",
+        "noteAr": "ظرف بمعنى «إلى حدّ بعيد»، وبييجي بعد الصفة: «نسبة عالية جدًّا»",
+        "note": "An adverb meaning to a high degree; it comes after the adjective, as in «نسبة عالية جدًّا»",
         "example": "الطعام لذيذ جدًّا",
-        "concept": "very"
+        "concept": "very",
+        "singleSourceReason": "المعجم بيشرح العبارة نفسها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: جِدًّا",
+            "titleAr": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: جدًّا",
+            "url": "https://dictionary.ksaa.gov.sa/result/%D8%AC%D8%AF%D9%8B%D9%91%D8%A7"
+          }
+        ]
       },
       {
         "id": "famous.bi_kull_surur",
@@ -668,40 +692,72 @@
         "text": "لا بأس",
         "english": "No harm / It's fine",
         "standard": "لا بأس",
-        "noteAr": "تقال لتهوين الأمر أو للموافقة",
-        "note": "Said to play something down or to agree",
+        "noteAr": "مقبول، لا اعتراض عليه",
+        "note": "Acceptable; nothing to object to",
         "example": "تأخّرت قليلًا؟ لا بأس",
-        "concept": "never_mind"
+        "concept": "never_mind",
+        "singleSourceReason": "المعجم بيشرح العبارة نفسها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: لا بأس",
+            "titleAr": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: لا بأس",
+            "url": "https://dictionary.ksaa.gov.sa/result/%D9%84%D8%A7%20%D8%A8%D8%A3%D8%B3"
+          }
+        ]
       },
       {
         "id": "famous.bil_taakid",
         "text": "بالتأكيد",
         "english": "Certainly",
         "standard": "بالتأكيد",
-        "noteAr": "تأكيد قوي في الكلام الرسمي",
-        "note": "A strong yes in formal speech",
+        "noteAr": "أمر مؤكد لا مجال للتشكيك فيه",
+        "note": "Something certain, with no room for doubt",
         "example": "هل ستحضر؟ بالتأكيد",
-        "concept": "yes"
+        "concept": "yes",
+        "singleSourceReason": "المعجم بيشرح العبارة نفسها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: بِالتَّأْكِيدِ",
+            "titleAr": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: بالتأكيد",
+            "url": "https://dictionary.ksaa.gov.sa/result/%D8%A8%D8%A7%D9%84%D8%AA%D8%A3%D9%83%D9%8A%D8%AF"
+          }
+        ]
       },
       {
         "id": "famous.shukran_jazilan",
         "text": "شكرًا جزيلًا",
         "english": "Thank you very much",
         "standard": "شكرًا جزيلًا",
-        "noteAr": "شكر رسمي حارّ",
-        "note": "Warm formal thanks",
+        "noteAr": "عبارة احترام وشكر على عمل أو مساعدة",
+        "note": "A phrase of respect and thanks for a deed or a favour",
         "example": "شكرًا جزيلًا على مساعدتك",
-        "concept": "thanks"
+        "concept": "thanks",
+        "singleSourceReason": "المعجم بيشرح العبارة نفسها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: شُكْرًا جَزِيلًا",
+            "titleAr": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: شكرًا جزيلًا",
+            "url": "https://dictionary.ksaa.gov.sa/result/%D8%B4%D9%83%D8%B1%D9%8B%D8%A7%20%D8%AC%D8%B2%D9%8A%D9%84%D9%8B%D8%A7"
+          }
+        ]
       },
       {
         "id": "famous.ila_al_liqaa",
         "text": "إلى اللقاء",
         "english": "Goodbye / See you",
         "standard": "إلى اللقاء",
-        "noteAr": "وداع رسمي مع أمل اللقاء مرة أخرى",
-        "note": "A formal goodbye that hopes to meet again",
+        "noteAr": "تحية وداع، معناها: حتى نلتقي، أو نلتقي مجددًا في وقت آخر",
+        "note": "A farewell: until we meet, or we meet again another time",
         "example": "إلى اللقاء في الحلقة القادمة",
-        "concept": "goodbye"
+        "concept": "goodbye",
+        "singleSourceReason": "المعجم بيشرح العبارة نفسها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: إلى اللقاء",
+            "titleAr": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: إلى اللقاء",
+            "url": "https://dictionary.ksaa.gov.sa/result/%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%84%D9%82%D8%A7%D8%A1"
+          }
+        ]
       },
       {
         "id": "famous.tafaddal",
@@ -735,18 +791,34 @@
         "text": "مساء الخير",
         "english": "good evening",
         "standard": "مساء الخير",
-        "noteAr": "تحية المساء في الفصحى، والرد عليها: مساء النور",
-        "note": "The formal evening greeting; the reply is masa an-nur",
-        "example": "مساء الخير، كيف كان يومك؟"
+        "noteAr": "تحية طيبة",
+        "note": "A kind greeting",
+        "example": "مساء الخير، كيف كان يومك؟",
+        "singleSourceReason": "المعجم بيشرح العبارة نفسها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: مساء الخير",
+            "titleAr": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: مساء الخير",
+            "url": "https://dictionary.ksaa.gov.sa/result/%D9%85%D8%B3%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AE%D9%8A%D8%B1"
+          }
+        ]
       },
       {
         "id": "famous.sabah_el_kheir",
         "text": "صباح الخير",
         "english": "good morning",
         "standard": "صباح الخير",
-        "noteAr": "التحية الصباحية في الفصحى، وجوابها: صباح النور",
-        "note": "The standard morning greeting; the reply is sabah el-noor",
-        "example": "صباح الخير يا جماعة"
+        "noteAr": "تحية يتبادلها الناس صباحًا، ودعاء بحلول الخير للمُسلَّم عليه",
+        "note": "A greeting people exchange in the morning, wishing the other person good",
+        "example": "صباح الخير يا جماعة",
+        "singleSourceReason": "المعجم بيشرح العبارة نفسها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
+        "noteSources": [
+          {
+            "title": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: صباح الخير",
+            "titleAr": "معجم الرياض — مجمع الملك سلمان العالمي للغة العربية: صباح الخير",
+            "url": "https://dictionary.ksaa.gov.sa/result/%D8%B5%D8%A8%D8%A7%D8%AD%20%D8%A7%D9%84%D8%AE%D9%8A%D8%B1"
+          }
+        ]
       },
       {
         "id": "famous.min_fadlak",
