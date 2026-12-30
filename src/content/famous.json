@@ -944,10 +944,18 @@
         "text": "يا باشا",
         "english": "Boss! (friendly respect)",
         "standard": "يا سيّدي",
-        "noteAr": "لقب قديم، بقى تحية هزار واحترام في نفس الوقت",
-        "note": "An old title that became a playful, respectful way to address anyone",
-        "example": "تحت أمرك يا باشا",
-        "concept": "sir"
+        "noteAr": "كان أعلى لقب مدني في مصر، الملك هو اللي كان بيمنحه، وبعد 1952 رجع للشارع تاني كتحية هزار واحترام",
+        "note": "It was the highest civil title in Egypt, granted by the king; after 1952 it came back to the street as a joking, respectful greeting",
+        "example": "اتفضل يا باشا",
+        "concept": "sir",
+        "noteSources": [
+          {
+            "title": "النهارده — باشا وبيه وأفندي وهانم: أصل الألقاب في مصر ومعناها ومين كان بياخدها",
+            "titleAr": "النهارده — باشا وبيه وأفندي وهانم: أصل الألقاب في مصر ومعناها ومين كان بياخدها",
+            "url": "https://elnaharda.com/%d8%a3%d8%a8%d9%8a%d8%b6-x-%d8%a3%d8%b3%d9%88%d8%af/%d9%85%d8%b9%d9%86%d9%89-%d8%a8%d8%a7%d8%b4%d8%a7-%d9%88%d8%a8%d9%8a%d9%87-%d9%88%d8%a3%d9%81%d9%86%d8%af%d9%8a"
+          }
+        ],
+        "singleSourceReason": "المقال بيشرح اللقب نفسه: أعلى لقب مدني، الملك اللي كان بيمنحه، ورجوعه للشارع بعد 1952؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.ma3lesh",
@@ -964,9 +972,21 @@
         "text": "في المشمش",
         "english": "When pigs fly",
         "standard": "هذا لن يحدث",
-        "noteAr": "المشمش موسمه قصيّر جدًّا، فبقت تعني حاجة مش هتحصل",
-        "note": "Apricot season is very short, so it means something that will never happen",
-        "example": "هيرجّع الفلوس؟ في المشمش!"
+        "noteAr": "المثل من قرية العمار الكبرى بالقليوبية، اللي كان أهلها بيعقدوا اتفاقات الجواز على موسم المشمش، وبقى يتقال للحاجة الصعبة اللي مش هتحصل",
+        "note": "The proverb comes from the apricot-growing village of Al-Amar in Qalyubia, where weddings were agreed for the apricot season; it now means a wish that will not come true",
+        "example": "هنتجوز في المشمش",
+        "noteSources": [
+          {
+            "title": "بوابة الأهرام — «في المشمش».. حكاية كلمة تحمل أماني أهل «العمار»",
+            "titleAr": "بوابة الأهرام — «في المشمش».. حكاية كلمة تحمل أماني أهل «العمار»",
+            "url": "https://gate.ahram.org.eg/News/5178912.aspx"
+          },
+          {
+            "title": "بوابة الوفد — تعرف على حقيقة المثل الشعبى «فى المشمش»",
+            "titleAr": "بوابة الوفد — تعرف على حقيقة المثل الشعبى «فى المشمش»",
+            "url": "https://www.alwafd.news/854793"
+          }
+        ]
       },
       {
         "id": "famous.ya_salam",
