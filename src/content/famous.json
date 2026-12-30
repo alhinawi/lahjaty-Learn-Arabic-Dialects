@@ -1001,10 +1001,18 @@
         "text": "يا سلام!",
         "english": "Wow! / Oh really?",
         "standard": "يا للروعة!",
-        "noteAr": "إعجاب، وأحيانًا سخرية خفيفة حسب النبرة",
-        "note": "Admiration, or light sarcasm depending on the tone",
-        "example": "يا سلام! الملوخية دي تجنّن",
-        "concept": "wow"
+        "noteAr": "صيحة تعجّب معناها «يا إلهي» أو «يا سلام على كده»؛ بتتقال للإعجاب، وبتقلب سخرية لما اللي قدامك يعمل حاجة قليلة الأدب",
+        "note": "An exclamation of amazement, like 'my goodness'; it praises something lovely and turns sarcastic when the person is being rude",
+        "example": "يا سلام على البنت الحلوة دي",
+        "concept": "wow",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «سلام»، ص427",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «سلام»، ص427",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n445/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيشرح الكلمة نفسها ويذكر الاستعمالين (الإعجاب والسخرية) بأمثلة؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.3ala_fekra",
