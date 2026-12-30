@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the five hundred and fourteen sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the five hundred and sixteen sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['fs', 'famous.ahlan_wa_sahlan'], ['fs', 'famous.madha'], ['fs', 'famous.jiddan'], ['fs', 'famous.la_baas'],
