@@ -873,10 +873,18 @@
         "text": "خلاص",
         "english": "That's it / Enough / Done",
         "standard": "انتهى الأمر",
-        "noteAr": "كلمة بمليون معنى: موافقة، أو نهاية، أو كفاية",
-        "note": "One word, many uses: agreed, it's over, or that's enough",
-        "example": "خلاص، نتقابل بكرة الساعة خمسة",
-        "concept": "enough"
+        "noteAr": "معناها إن الشيء انتهى أو فرغ؛ وفي البيع كانت تعني إن الثمن مش مقبول والبيع ما تمّ",
+        "note": "It means the thing is over and done; in a sale it meant the price was refused and the deal fell through",
+        "example": "",
+        "concept": "enough",
+        "noteSources": [
+          {
+            "title": "معجم تيمور الكبير في الألفاظ العامية — أحمد تيمور، تحقيق حسين نصار، دار الكتب والوثائق القومية، ط2 2002، ج3 ص195 (مادة: خلص)",
+            "titleAr": "معجم تيمور الكبير في الألفاظ العامية — أحمد تيمور، تحقيق حسين نصار، دار الكتب والوثائق القومية، ط2 2002، ج3 ص195 (مادة: خلص)",
+            "url": "https://shamela.ws/book/150964/751"
+          }
+        ],
+        "singleSourceReason": "المعجم بيشرح الكلمة نفسها ويذكر معناها في الاستعمال العادي وفي البيع؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.mashi",

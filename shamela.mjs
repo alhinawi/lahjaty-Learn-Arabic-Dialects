@@ -1,0 +1,11 @@
+import puppeteer from 'puppeteer-core'
+const browser = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] })
+const page = await browser.newPage()
+await page.setUserAgent('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36')
+await page.goto('https://shamela.ws/book/150964', { waitUntil: 'networkidle2', timeout: 60000 })
+await new Promise(r => setTimeout(r, 3000))
+const title = await page.title()
+const links = await page.evaluate(() => [...document.querySelectorAll('a')].map(a => ({ t: a.innerText.trim(), h: a.getAttribute('href') })).filter(x => x.h && /150964/.test(x.h)))
+console.log('TITLE', title, 'links', links.length)
+for (const l of links.slice(0, 200)) console.log(l.h, '|', l.t.slice(0, 50))
+await browser.close()
