@@ -1290,11 +1290,19 @@
       {
         "id": "famous.saba7_el_fol",
         "text": "صباح الفل",
-        "english": "Morning as fresh as jasmine",
+        "english": "Good morning (variant)",
         "standard": "صباح الخير",
-        "noteAr": "ردّ مبهج على صباح الخير",
-        "note": "A cheerful reply to good morning",
-        "example": "صباح الفل يا جارنا"
+        "noteAr": "تحية صباح بديلة لـ«صباح الخير»، من نفس بابها",
+        "note": "A morning greeting used the way 'good morning' is, alongside it",
+        "example": "",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «صباح»، ص493",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «صباح»، ص493",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n511/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل العبارة كتحية صباح بنفس معنى «صباح الخير»؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.khalas_ba2a",
@@ -1311,9 +1319,17 @@
         "text": "بلاش",
         "english": "Let's not / Skip it",
         "standard": "لا داعي",
-        "noteAr": "بتمنع بيها حد بلطف أو بتلغي فكرة",
-        "note": "A soft way to stop someone or drop an idea",
-        "example": "بلاش النهاردة، البحر هايج"
+        "noteAr": "أداة بتمنع حد أو تطلب منه يبطل حاجة بلطف، وبتستعمل كمان لإلغاء فكرة والاستغناء عنها",
+        "note": "A particle that stops someone or asks them to cut something out, softly, and it also drops an idea and does without it",
+        "example": "بلاش هزار!",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «بلاش»، ص98",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «بلاش»، ص98",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n116/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيشرح الأداة نفسها ووظيفتها وبيدّي أمثلة؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.yalla_3al_ba7r",
