@@ -1298,10 +1298,18 @@
         "text": "يا معلّم",
         "english": "Boss / Chief",
         "standard": "يا أستاذ",
-        "noteAr": "تحية احترام لأي حد شاطر في شغله، من الصنايعي للصاحب",
-        "note": "Respect for anyone good at what they do, from a craftsman to a friend",
-        "example": "تسلم إيدك يا معلّم",
-        "concept": "sir"
+        "noteAr": "لقب ونداء لصاحب مشروع صغير أو اللي بيدير شغل ناس تانية (زي الأسطى أو صاحب الدكان) ≈ «بس»، وكمان نداء مهذّب لراجل بسيط",
+        "note": "A title and form of address for a man who owns a small business or directs other people's work (a foreman, a shopkeeper) ≈ boss; also a polite way to address a working-class man",
+        "example": "",
+        "concept": "sir",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «معلّم»، ص596",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «معلّم»، ص596",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n614/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل اللقب والنداء نفسه وبيدّي معنى المادة؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.saba7_el_fol",
@@ -1325,10 +1333,18 @@
         "text": "خلاص بقى",
         "english": "Enough already",
         "standard": "كفى",
-        "noteAr": "«بقى» بتزوّد التأكيد، لما تكون زهقت",
-        "note": "'Ba'a' adds weight when you've had enough",
-        "example": "خلاص بقى، نروح ننام",
-        "concept": "enough"
+        "noteAr": "«خلاص» بتقفل الكلام بمعنى «انتهى»، و«بقى» بعدها بتأكد المعنى: كفاية كده",
+        "note": "'Xalaas' closes the matter ('done'), and 'ba'a' after it carries the 'that's it then' force",
+        "example": "يبقى خلاص بقى",
+        "concept": "enough",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «خلاص»، ص260",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «خلاص»، ص260",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n278/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «خلاص» كظرف نهائي وبيدّي التركيب نفسه مع «بقى»؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.balash",
