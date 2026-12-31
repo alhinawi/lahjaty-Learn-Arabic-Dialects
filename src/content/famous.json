@@ -861,9 +861,9 @@
       {
         "id": "famous.ya_3am",
         "text": "يا عم",
-        "english": "Hey man / Dude",
+        "english": "Mate / buddy",
         "standard": "يا صديقي",
-        "noteAr": "نداء غير رسمي للرجل معناه «يا صاحبي»؛ وأصله لقب للعمّ أو للرجل الأكبر سنًّا اللي بتتعامل معاه باحترام",
+        "noteAr": "نداء غير رسمي للرجل معناه «يا صاحبي»؛ وأصله لقب احترام بيتقال لرجل أكبر من اللي بيكلّمه",
         "note": "An informal way of addressing a man, like 'mate'; it also works as a respectful title for an older man or one you treat as an uncle",
         "example": "على فين يا عم؟",
         "concept": "buddy",
@@ -951,9 +951,17 @@
         "text": "أهو",
         "english": "Here it is / There you go",
         "standard": "ها هو",
-        "noteAr": "بتشاور بيها على حاجة قدّامك، أو بتأكّد بيها كلامك",
-        "note": "Points at something in front of you, or backs up what you said",
-        "example": "المفتاح أهو على الترابيزة"
+        "noteAr": "أداة بتلفت النظر لحاجة قدامك معناها «هو ده»، وبتستعمل كمان لتأكيد الكلام: «شوف، زي ما بقولك»",
+        "note": "It points at something in front of you, like 'here it is', and it also backs up what you are saying: 'see, there you are'",
+        "example": "بكلّم عربي أهو",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «أهو»، ص43",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «أهو»، ص43",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n61/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيشرح الاستعمالين بنفسه وبيدّي أمثلة؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.ya_basha",
@@ -978,7 +986,7 @@
         "text": "معلش",
         "english": "Never mind / Sorry",
         "standard": "لا بأس",
-        "noteAr": "معناها «ما فيش مشكلة، متقلقش»، وبتتقال كمان كاعتذار خفيف: «آسف» أو «العفو»",
+        "noteAr": "معناها «ما فيش مشكلة، متقلقش»، وبتتقال كمان كاعتذار خفيف بمعنى «العفو»",
         "note": "It means 'never mind, don't worry about it', and it also serves as a light apology: 'sorry' or 'excuse me'",
         "example": "",
         "concept": "never_mind",
