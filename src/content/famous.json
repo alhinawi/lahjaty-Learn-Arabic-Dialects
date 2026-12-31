@@ -863,10 +863,18 @@
         "text": "يا عم",
         "english": "Hey man / Dude",
         "standard": "يا صديقي",
-        "noteAr": "نداء ودّي لأي حد، حتى لو أصغر منك",
-        "note": "A friendly way to call anyone, even someone younger than you",
-        "example": "يا عم سيبك من الكلام ده وتعالى نتمشّى",
-        "concept": "buddy"
+        "noteAr": "نداء غير رسمي للرجل معناه «يا صاحبي»؛ وأصله لقب للعمّ أو للرجل الأكبر سنًّا اللي بتتعامل معاه باحترام",
+        "note": "An informal way of addressing a man, like 'mate'; it also works as a respectful title for an older man or one you treat as an uncle",
+        "example": "على فين يا عم؟",
+        "concept": "buddy",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «عمّ»، ص603",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «عمّ»، ص603",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n621/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيشرح اللقب والنداء بنفسه وبيدّي أمثلة استعمال؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.khalas",
@@ -970,10 +978,18 @@
         "text": "معلش",
         "english": "Never mind / Sorry",
         "standard": "لا بأس",
-        "noteAr": "اعتذار خفيف، أو طبطبة لما حد يزعل",
-        "note": "A light sorry, or comfort when someone is upset",
-        "example": "معلش يا صاحبي، خيرها في غيرها",
-        "concept": "never_mind"
+        "noteAr": "معناها «ما فيش مشكلة، متقلقش»، وبتتقال كمان كاعتذار خفيف: «آسف» أو «العفو»",
+        "note": "It means 'never mind, don't worry about it', and it also serves as a light apology: 'sorry' or 'excuse me'",
+        "example": "",
+        "concept": "never_mind",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «معلش»، ص828",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «معلش»، ص828",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n846/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيدّي معنى الكلمة نفسها في الاستعمالين؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.fel_mishmish",
