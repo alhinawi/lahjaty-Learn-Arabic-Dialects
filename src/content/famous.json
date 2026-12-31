@@ -1242,40 +1242,56 @@
       {
         "id": "famous.ana_nrooh",
         "text": "أنا نروح",
-        "english": "I'm going (Alex style)",
+        "english": "I'm going",
         "standard": "أنا سأذهب",
-        "noteAr": "الإسكندراني بيقول «ن» للمتكلّم المفرد، ودي علامة مميزة في لهجته",
-        "note": "Alexandrians use 'n-' for 'I', a distinctive mark of their accent",
-        "example": "أنا نروح الشغل ونيجي بالليل"
+        "noteAr": "",
+        "note": "",
+        "example": ""
       },
       {
         "id": "famous.ana_n2ollak",
         "text": "أنا نقولّك",
         "english": "Let me tell you",
         "standard": "دعني أخبرك",
-        "noteAr": "نفس قاعدة «ن»، بتبدأ بيها حكاية أو نصيحة",
-        "note": "Same 'n-' rule, used to start a story or advice",
-        "example": "أنا نقولّك على مطعم سمك يجنّن"
+        "noteAr": "",
+        "note": "",
+        "example": ""
       },
       {
         "id": "famous.qawi",
         "text": "قوي",
         "english": "Very",
         "standard": "جدًّا",
-        "noteAr": "إسكندرية بتنطق القاف في «قوي» بدل «أوي» القاهرية",
-        "note": "Alexandria keeps the Q in 'qawi' instead of Cairo's 'awi'",
-        "example": "الجوّ حلو قوي النهاردة",
-        "concept": "very"
+        "noteAr": "بتتقال بعد الصفة بمعنى «جدًّا»",
+        "note": "It comes after an adjective to mean 'very'",
+        "example": "حلو قوي",
+        "concept": "very",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «قوي»، ص725",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «قوي»، ص725",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n743/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل الكلمة كظرف بمعنى «إلى حد كبير» وبيدّي أمثلة؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.ya_gada3",
         "text": "يا جدع",
         "english": "Hey man",
         "standard": "يا صديقي",
-        "noteAr": "الجدع هو الشهم اللي يقف جنبك، والنداء ده علامة إسكندرانية",
-        "note": "A 'gada3' is a stand-up guy; calling people this is very Alexandrian",
-        "example": "إيه يا جدع، فينك من زمان؟",
-        "concept": "buddy"
+        "noteAr": "الجدع هو اللي فيه شهامة وأصالة وذكاء وشجاعة؛ والنداء بيه تحية غير رسمية لشاب، وساعات بتيجي بعتاب",
+        "note": "A gada3 is someone with integrity, wits and courage; calling someone this is an informal way to address a younger man, sometimes with a hint of reproach",
+        "example": "خليك جدع",
+        "concept": "buddy",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «جدع»، ص151",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «جدع»، ص151",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n169/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيشرح الكلمة نفسها والنداء بيها وبيدّي أمثلة؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.ya_m3allem",
