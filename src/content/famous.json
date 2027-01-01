@@ -899,10 +899,18 @@
         "text": "ماشي",
         "english": "Okay / Fine",
         "standard": "حسنًا",
-        "noteAr": "أشهر موافقة مصرية، وممكن تتقال بنبرة رضا أو زهق",
-        "note": "The classic Egyptian okay; the tone tells you if it's happy or fed up",
-        "example": "ماشي، هعدّي عليك بالليل",
-        "concept": "okay"
+        "noteAr": "«تمام» أو «أوكي» — موافقة على كلام حد",
+        "note": "O.K., all right — agreeing to what someone said",
+        "example": "هنشوفك هنا بكرة. — ماشي",
+        "concept": "okay",
+"noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «ماشي»، ص825",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «ماشي»، ص825",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n843/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «ماشي» كأداة رد بمعنى O.K./all right، وبيدّي حوار قصير بيوضّح الاستخدام؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.eh_el_halawa",
@@ -941,10 +949,18 @@
         "text": "دلوقتي",
         "english": "Now",
         "standard": "الآن",
-        "noteAr": "أصلها «في هذا الوقت»، ومفيش مصري مبيقولهاش",
-        "note": "Comes from 'at this time'; every Egyptian says it",
-        "example": "أنا جاي دلوقتي، استنّاني",
-        "concept": "now"
+        "noteAr": "ظرف بمعنى «الآن»، وبتستخدم كمان للأمر الفوري",
+        "note": "'Now'; also used for an immediate order",
+        "example": "أنا لسه جاي دلوقتي",
+        "concept": "now",
+"noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «وقت»، ص950",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «وقت»، ص950",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n968/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «دلوقتي» في مادة «وقت» بمعنى now، وبيدّي جملتين للاستخدام؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.aho",
@@ -1043,10 +1059,18 @@
         "text": "على فكرة",
         "english": "By the way",
         "standard": "بالمناسبة",
-        "noteAr": "مقدّمة لمعلومة جديدة أو ملاحظة صغيّرة",
-        "note": "Opens a new fact or a small remark",
-        "example": "على فكرة، أنا شفته امبارح",
-        "concept": "by_the_way"
+        "noteAr": "بمعنى «بالمناسبة»",
+        "note": "By the way, incidentally",
+        "example": "",
+        "concept": "by_the_way",
+"noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «فكرة»، ص666",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «فكرة»، ص666",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n684/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «على فكرة» في مادة «فكرة» بمعنى by the way، والمادة مفيهاش جملة استخدام فالمثال اتساب فاضي."
       },
       {
         "id": "famous.khan_el_khalili",
@@ -1368,9 +1392,17 @@
         "text": "يلّا عالبحر",
         "english": "Let's go to the sea",
         "standard": "هيّا إلى البحر",
-        "noteAr": "البحر جزء من يوم أي إسكندراني، صيف وشتا",
-        "note": "The sea is part of every Alexandrian's day, summer or winter",
-        "example": "يلّا عالبحر ناكل ذرة مشوية"
+        "noteAr": "«يلّا» نداء للحركة: تعالَ، قوم، خلّينا نمشي",
+        "note": "An urge to move: come on, get going",
+        "example": "يلّا بينا",
+"noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «يلّا»، ص964",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «يلّا»، ص964",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n982/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «يلّا» كأداة نداء للحركة وبيدّي جملها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.ya_kbeer",

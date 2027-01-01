@@ -14,18 +14,18 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the five hundred and twenty-nine sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the five hundred and thirty-three sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['fs', 'famous.ahlan_wa_sahlan'], ['fs', 'famous.madha'], ['fs', 'famous.jiddan'], ['fs', 'famous.la_baas'],
       ['fs', 'famous.bil_taakid'], ['fs', 'famous.shukran_jazilan'], ['fs', 'famous.ila_al_liqaa'],
       ['fs', 'famous.masaa_al_khair'], ['fs', 'famous.sabah_el_kheir'],
-      ['cai', 'famous.ya_3am'], ['cai', 'famous.khalas'], ['cai', 'famous.awi'], ['cai', 'famous.aho'], ['cai', 'famous.ya_basha'], ['cai', 'famous.ma3lesh'], ['cai', 'famous.fel_mishmish'], ['cai', 'famous.ya_salam'],
+      ['cai', 'famous.ya_3am'], ['cai', 'famous.khalas'], ['cai', 'famous.mashi'], ['cai', 'famous.awi'], ['cai', 'famous.delwa2ti'], ['cai', 'famous.aho'], ['cai', 'famous.ya_basha'], ['cai', 'famous.ma3lesh'], ['cai', 'famous.fel_mishmish'], ['cai', 'famous.ya_salam'], ['cai', 'famous.3ala_fekra'],
       ['cai', 'famous.khan_el_khalili'], ['cai', 'famous.cairo_tower'],
       ['cai', 'famous.al_azhar'], ['cai', 'famous.muizz_street'], ['cai', 'famous.cairo_citadel'],
       ['cai', 'famous.pyramids'], ['cai', 'famous.hussein_mosque'], ['cai', 'famous.sultan_hassan'],
       ['cai', 'famous.amr_mosque'],
-      ['alx', 'famous.qawi'], ['alx', 'famous.ya_gada3'], ['alx', 'famous.ya_m3allem'], ['alx', 'famous.saba7_el_fol'], ['alx', 'famous.khalas_ba2a'], ['alx', 'famous.balash'], ['alx', 'famous.qaitbay'], ['alx', 'famous.bibliotheca'], ['alx', 'famous.kabda_iskandarani'], ['alx', 'famous.raml_tram'],
+      ['alx', 'famous.qawi'], ['alx', 'famous.ya_gada3'], ['alx', 'famous.ya_m3allem'], ['alx', 'famous.saba7_el_fol'], ['alx', 'famous.khalas_ba2a'], ['alx', 'famous.balash'], ['alx', 'famous.yalla_3al_ba7r'], ['alx', 'famous.qaitbay'], ['alx', 'famous.bibliotheca'], ['alx', 'famous.kabda_iskandarani'], ['alx', 'famous.raml_tram'],
       ['alx', 'famous.stanley_bridge'], ['alx', 'famous.bahary'], ['alx', 'famous.montaza'], ['alx', 'famous.ras_el_tin'],
       ['alx', 'famous.agami'], ['alx', 'famous.borg_el_arab'],
       ['shq', 'famous.tell_basta'], ['shq', 'famous.ahmed_orabi'], ['shq', 'famous.ashar_ramadan'], ['shq', 'famous.bilbeis'], ['shq', 'famous.san_el_hagar'],
