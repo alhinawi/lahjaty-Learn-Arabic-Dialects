@@ -1966,16 +1966,6 @@
         "concept": "want"
       },
       {
-        "id": "famous.ya_kbeer",
-        "text": "يا كبير",
-        "english": "Big man!",
-        "standard": "يا سيّدي",
-        "noteAr": "مدح بهزار بين شباب المنصورة",
-        "note": "Joking praise among Mansoura's young men",
-        "example": "تسلم يا كبير، ظبطتها",
-        "concept": "sir"
-      },
-      {
         "id": "famous.ya_3am_el_hag",
         "text": "يا عم الحاج",
         "english": "Respected sir (to an elder)",
