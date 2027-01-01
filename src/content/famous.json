@@ -2287,10 +2287,18 @@
         "text": "حبّة",
         "english": "A little bit",
         "standard": "قليلًا",
-        "noteAr": "بدل «شويّة»، زي حبّة القمح",
-        "note": "Instead of 'shwayya', like a single grain of wheat",
-        "example": "استنّى حبّة وأنا جاي",
-        "concept": "a_little"
+        "noteAr": "بتيجي بمعنى كمية صغيرة أو وقت قصير، زي «شويّة»",
+        "note": "Used for a small amount or a short while: 'wait a bit'",
+        "example": "استنى حبّة",
+        "concept": "a_little",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «حبّة»، ص188",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «حبّة»، ص188",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n206/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل المعنيين (كمية صغيرة / وقت قصير) وبيدّي الجملة نفسها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.el_gheet",
@@ -2316,9 +2324,17 @@
         "text": "بالهنا والشفا",
         "english": "Enjoy your meal",
         "standard": "بالهناء والشفاء",
-        "noteAr": "دعاء للي بياكل، ومبيتقالش مرة واحدة بس",
-        "note": "A wish for whoever is eating, and never said just once",
-        "example": "كل كمان، بالهنا والشفا"
+        "noteAr": "رد على عزومة أكل أو على شكر على الأكل، وبتتقال كمان لما بتدّي حد دوا",
+        "note": "A reply to an invitation to share food or to thanks for a meal; also said when handing someone medicine",
+        "example": "",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «شفا»، ص470",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «شفا»، ص470",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n488/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل الجملة نفسها ومواضع استعمالها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.ya_khooya",
