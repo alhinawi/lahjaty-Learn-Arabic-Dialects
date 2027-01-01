@@ -2354,10 +2354,18 @@
         "text": "قوي",
         "english": "Very",
         "standard": "جدًّا",
-        "noteAr": "المعنى «جدًا»، وفي المصري العام بتتقال «أوي»",
-        "note": "'Very'; in general Egyptian it is usually said 'awi'",
-        "example": "الجو برد قوي النهاردة",
-        "concept": "very"
+        "noteAr": "بعد الصفة معناها «جدًا» وبتشدد الوصف، وبعد النفي بتخففه: «مش قوي» يعني مش قد كده",
+        "note": "After an adjective it means 'very' and raises the degree; after a negation it lowers it: 'not so good'",
+        "example": "المكتب حلو بس الشغل مش قوي",
+        "concept": "very",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «قوي»، ص725",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — مادة «قوي»، ص725",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n743/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «قوي» كأداة توكيد بمعنى to a great degree، وبيدّي جملها: «حلو قوي»، «ممكن قوي»، «كفاية قوي»، وجملة «المكتب حلو بس الشغل مش قوي»؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.da_kalam",

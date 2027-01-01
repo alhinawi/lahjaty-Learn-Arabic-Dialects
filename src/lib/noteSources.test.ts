@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the five hundred and thirty-three sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the five hundred and thirty-four sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['fs', 'famous.ahlan_wa_sahlan'], ['fs', 'famous.madha'], ['fs', 'famous.jiddan'], ['fs', 'famous.la_baas'],
@@ -34,7 +34,7 @@ describe('note source metadata', () => {
       ['dkh', 'famous.gamasa'], ['dkh', 'famous.dar_ibn_luqman'], ['dkh', 'famous.lake_manzala'],
       ['dkh', 'famous.om_kalthoum'], ['dkh', 'famous.mansoura_corniche'], ['dkh', 'famous.mit_ghamr'], ['dkh', 'famous.manazala_city'],
       ['dkh', 'famous.aga'], ['dkh', 'famous.talkha'], ['dkh', 'famous.senbellawein'], ['dkh', 'famous.belqas'],
-      ['mnf', 'famous.7abba'], ['mnf', 'famous.bel_hana'], ['mnf', 'famous.mit_abu_el_kom'], ['mnf', 'famous.sers_el_layan'], ['mnf', 'famous.shebin_el_kom'], ['mnf', 'famous.sadat_city'], ['mnf', 'famous.ashmoun_kilim'],
+      ['mnf', 'famous.7abba'], ['mnf', 'famous.bel_hana'], ['mnf', 'famous.qawi'], ['mnf', 'famous.mit_abu_el_kom'], ['mnf', 'famous.sers_el_layan'], ['mnf', 'famous.shebin_el_kom'], ['mnf', 'famous.sadat_city'], ['mnf', 'famous.ashmoun_kilim'],
       ['mnf', 'famous.menouf'], ['mnf', 'famous.quweisna'], ['mnf', 'famous.bagour'], ['mnf', 'famous.tala'], ['mnf', 'famous.birket_el_sab'],
       ['ghr', 'famous.7alawet_el_moled'], ['ghr', 'famous.moulid_el_badawi'], ['ghr', 'famous.el_mahalla'], ['ghr', 'famous.ghazl_el_mahalla_club'],
       ['ghr', 'famous.sammanoud'], ['ghr', 'famous.ahmad_badawi_mosque'], ['ghr', 'famous.kafr_el_zayat'], ['ghr', 'famous.zefta'],
