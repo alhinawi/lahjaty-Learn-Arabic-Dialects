@@ -913,16 +913,6 @@
         "singleSourceReason": "المعجم بيسجّل «ماشي» كأداة رد بمعنى O.K./all right، وبيدّي حوار قصير بيوضّح الاستخدام؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
-        "id": "famous.eh_el_halawa",
-        "text": "إيه الحلاوة دي!",
-        "english": "How lovely is this!",
-        "standard": "ما أجمل هذا!",
-        "noteAr": "إعجاب بأي حاجة حلوة: أكل، مكان، لبس",
-        "note": "Praise for anything nice: food, a place, an outfit",
-        "example": "إيه الحلاوة دي! الشقّة دي جديدة؟",
-        "concept": "wow"
-      },
-      {
         "id": "famous.awi",
         "text": "أوي",
         "english": "Very / So much",
@@ -1403,25 +1393,6 @@
           }
         ],
         "singleSourceReason": "المعجم بيسجّل «يلّا» كأداة نداء للحركة وبيدّي جملها؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
-      },
-      {
-        "id": "famous.ya_kbeer",
-        "text": "يا كبير",
-        "english": "Big man!",
-        "standard": "يا سيّدي",
-        "noteAr": "مدح وهزار لما حد يعمل حاجة حلوة",
-        "note": "Praise with a smile when someone does something great",
-        "example": "إنت كبير يا كبير، كسبت الماتش",
-        "concept": "sir"
-      },
-      {
-        "id": "famous.el_ba7r_3ali",
-        "text": "البحر عالي النهاردة",
-        "english": "The sea is rough today",
-        "standard": "البحر مرتفع الموج اليوم",
-        "noteAr": "جملة إسكندرانية أصيلة لما الموج يبقى عالي والكورنيش يتقفل",
-        "note": "A true Alexandrian line for rough-sea days when the Corniche closes",
-        "example": "البحر عالي النهاردة، بلاش ننزل الماية."
       },
       {
         "id": "famous.qaitbay",
