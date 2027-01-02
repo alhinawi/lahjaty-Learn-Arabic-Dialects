@@ -4040,9 +4040,17 @@
         "text": "جوي",
         "english": "Very",
         "standard": "جدًّا",
-        "noteAr": "الصعيدي بينطق القاف جيم مصرية، ودي أول حاجة بتلفت الودان",
-        "note": "Sa'idis say Q as a hard G; it's the first thing ears notice",
-        "example": "الحرّ جوي النهارده",
+        "noteAr": "أداة توكيد بمعنى «جدًا»، بتتقال بعد الصفة",
+        "note": "An intensifier meaning 'very', placed after the adjective",
+        "example": "الراجل خاطب فصيح جوي",
+        "noteSources": [
+          {
+            "title": "Khalafallah, A Descriptive Grammar of Saʿīdī Egyptian Colloquial Arabic (Mouton, 1969) — ص83 (مادة: gawey)",
+            "titleAr": "Khalafallah, A Descriptive Grammar of Saʿīdī Egyptian Colloquial Arabic (Mouton, 1969) — ص83 (مادة: gawey)",
+            "url": "https://archive.org/details/SaidiArabic"
+          }
+        ],
+        "singleSourceReason": "الكتاب بيسجّل /gawey/ بمعنى very في قايمة الظروف، وبيدّي جملة /?irra:jel xati:b fasi:h gawey/ «الراجل خاطب فصيح جوي»؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
         "concept": "very"
       },
       {
@@ -4050,9 +4058,17 @@
         "text": "دلوك",
         "english": "Now",
         "standard": "الآن",
-        "noteAr": "أقصر من «دلوقتي»، ومشهورة في الصعيد كله",
-        "note": "Shorter than Cairo's dilwa'ti, heard all over Upper Egypt",
-        "example": "هجيلك دلوك حالًا",
+        "noteAr": "كلمة «الآن» عند أهل الصعيد",
+        "note": "The Saʿīdī word for 'now'",
+        "example": "",
+        "noteSources": [
+          {
+            "title": "Khalafallah, A Descriptive Grammar of Saʿīdī Egyptian Colloquial Arabic (Mouton, 1969) — ص82 (مادة: dilwak)",
+            "titleAr": "Khalafallah, A Descriptive Grammar of Saʿīdī Egyptian Colloquial Arabic (Mouton, 1969) — ص82 (مادة: dilwak)",
+            "url": "https://archive.org/details/SaidiArabic"
+          }
+        ],
+        "singleSourceReason": "الكتاب بيسجّل /dilwak/ بمعنى now في قايمة ظروف الزمان عند أهل الصعيد؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
         "concept": "now"
       },
       {
@@ -4096,9 +4112,17 @@
         "text": "زين",
         "english": "Good / Fine",
         "standard": "جيّد",
-        "noteAr": "كلمة عربية قديمة لسه عايشة في الصعيد",
-        "note": "An old Arabic word still alive in Upper Egypt",
-        "example": "المحصول زين السنة دي",
+        "noteAr": "صفة بمعنى «طيّب/حسن»، وجمعها زينين",
+        "note": "An adjective meaning 'good'; plural zenīn",
+        "example": "",
+        "noteSources": [
+          {
+            "title": "Khalafallah, A Descriptive Grammar of Saʿīdī Egyptian Colloquial Arabic (Mouton, 1969) — ص54 (مادة: zeni)",
+            "titleAr": "Khalafallah, A Descriptive Grammar of Saʿīdī Egyptian Colloquial Arabic (Mouton, 1969) — ص54 (مادة: zeni)",
+            "url": "https://archive.org/details/SaidiArabic"
+          }
+        ],
+        "singleSourceReason": "الكتاب بيسجّل /zeni/ بمعنى good وجمعها /zeni:n/؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
         "concept": "good"
       },
       {
