@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the five hundred and thirty-nine sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the five hundred and forty sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['fs', 'famous.ahlan_wa_sahlan'], ['fs', 'famous.madha'], ['fs', 'famous.jiddan'], ['fs', 'famous.la_baas'],
@@ -51,7 +51,7 @@ describe('note source metadata', () => {
       ['kfs', 'famous.tell_el_farain'], ['kfs', 'famous.burg_el_burullus'], ['kfs', 'famous.sidi_salem'], ['kfs', 'famous.bila'],
       ['kfs', 'famous.qallin'], ['kfs', 'famous.el_riyad_kfs'],
       ['sai', 'famous.gawi'], ['sai', 'famous.delwak'],
-      ['sai', 'famous.3ad'], ['sai', 'famous.zein'],
+      ['sai', 'famous.3ad'], ['sai', 'famous.keef'], ['sai', 'famous.zein'],
       ['sai', 'famous.el_3omda'],
       ['sai', 'famous.luxor'],
       ['sai', 'famous.aswan'], ['sai', 'famous.dendera'], ['sai', 'famous.qena'], ['sai', 'famous.esna'],
