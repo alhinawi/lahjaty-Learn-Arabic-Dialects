@@ -2256,16 +2256,6 @@
     ],
     "mnf": [
       {
-        "id": "famous.3al_el_3al",
-        "text": "عال العال",
-        "english": "Excellent!",
-        "standard": "ممتاز",
-        "noteAr": "أعلى درجة من «عال»، يعني كل حاجة تمام",
-        "note": "The top level of 'good': everything is great",
-        "example": "الأكل عال العال، تسلم إيدك",
-        "concept": "good"
-      },
-      {
         "id": "famous.ya_ibn_3ammi",
         "text": "يا ابن عمّي",
         "english": "Hey cousin",
@@ -2309,16 +2299,6 @@
           }
         ],
         "singleSourceReason": "المعجم بيسجّل «غِيط» بمعنى مكان الزرع ويجمعها على غيطان؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
-      },
-      {
-        "id": "famous.el_dar",
-        "text": "الدار",
-        "english": "The house",
-        "standard": "البيت",
-        "noteAr": "البيت في الريف اسمه الدار",
-        "note": "In the countryside, home is 'el-dar'",
-        "example": "تعالى الدار نتعشّى سوا",
-        "concept": "house"
       },
       {
         "id": "famous.bel_hana",
@@ -2366,31 +2346,21 @@
         "singleSourceReason": "المعجم بيسجّل «قوي» كأداة توكيد بمعنى to a great degree، وبيدّي جملها: «حلو قوي»، «ممكن قوي»، «كفاية قوي»، وجملة «المكتب حلو بس الشغل مش قوي»؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
-        "id": "famous.da_kalam",
-        "text": "ده كلام!",
-        "english": "Now you're talking!",
-        "standard": "هذا هو الكلام الصحيح",
-        "noteAr": "لما حد يقول رأي عاجبك جدًّا",
-        "note": "When someone says something you really agree with",
-        "example": "نزرع رز السنة دي؟ ده كلام!"
-      },
-      {
         "id": "famous.estanna_3alayya",
         "text": "استنّى عليّا",
         "english": "Wait for me",
         "standard": "انتظرني",
-        "noteAr": "«عليّا» بدل «استنّاني»، طريقة ريفية حلوة",
-        "note": "'3alayya' instead of 'estannani', a sweet country twist",
-        "example": "استنّى عليّا لحد ما ألبس"
-      },
-      {
-        "id": "famous.menoufi_3aneed",
-        "text": "المنوفي عنيد",
-        "english": "The Menoufi is stubborn",
-        "standard": "أهل المنوفية معروفون بالعناد",
-        "noteAr": "مقولة مصرية محببة عن أهل المنوفية وصلابتهم في المواقف",
-        "note": "A beloved Egyptian saying about Menoufia people standing their ground",
-        "example": "خلاص قرر، والمنوفي عنيد، مش هيغير رأيه."
+        "noteAr": "بمعنى «انتظرني»: طلب من حد إنه يستناك",
+        "note": "Means 'wait for me': asking someone to hold on for you",
+        "example": "",
+        "noteSources": [
+          {
+            "title": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — ص38 (مادة «أمّال»): ?istanna galayya ?ummaal give me a little time, will you!",
+            "titleAr": "Hinds & Badawi, A Dictionary of Egyptian Arabic (Librairie du Liban / AUC, 1986) — ص38 (مادة «أمّال»): ?istanna galayya ?ummaal give me a little time, will you!",
+            "url": "https://archive.org/details/A.Dictionary.of.Egyptian.Arabic/page/n56/mode/2up"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل الجملة نفسها «?istanna galayya ?ummaal give me a little time, will you!» بمعنى اطلب من حد يستناك؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.mit_abu_el_kom",
