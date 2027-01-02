@@ -14,7 +14,7 @@ import { content } from './content'
 const phrase = (): FamousPhrase => structuredClone(getFamous('psr', 'famous.maqluba')!)
 
 describe('note source metadata', () => {
-  it('keeps the five hundred and forty-one sourced famous notes, one only where a reason is stated', () => {
+  it('keeps the five hundred and forty-eight sourced famous notes, one only where a reason is stated', () => {
     const sourced = Object.entries(famousContent.dialects).flatMap(([d, list]) => list.filter((p) => p.noteSources).map((p) => [d, p.id]))
     expect(sourced).toEqual([
       ['fs', 'famous.ahlan_wa_sahlan'], ['fs', 'famous.madha'], ['fs', 'famous.jiddan'], ['fs', 'famous.la_baas'],
@@ -77,6 +77,8 @@ describe('note source metadata', () => {
       ['psu', 'famous.bab_al_amoud'], ['psu', 'famous.mount_gerizim'], ['psu', 'famous.akka'],
       ['psu', 'famous.haifa'], ['psu', 'famous.jaffa_city'], ['psu', 'famous.nazareth'],
       ['psu', 'famous.ramallah'], ['psu', 'famous.tiberias'],
+      ['psr', 'famous.hassa'], ['psr', 'famous.ya_khal'], ['psr', 'famous.mawsam_el_zeitun'],
+      ['psr', 'famous.yamma'], ['psr', 'famous.yaba'], ['psr', 'famous.zaki'], ['psr', 'famous.ya_3ammi'],
       ['psr', 'famous.maqluba'], ['psr', 'famous.el_kuffiyeh'], ['psr', 'famous.khubz_taboon'], ['psr', 'famous.al_khalil'],
       ['psr', 'famous.jericho'], ['psr', 'famous.gaza'], ['psr', 'famous.sebastia'], ['psr', 'famous.jenin'],
       ['psr', 'famous.bethlehem'], ['psr', 'famous.nablus'],
