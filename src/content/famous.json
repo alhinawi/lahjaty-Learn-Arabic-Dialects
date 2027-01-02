@@ -6035,23 +6035,21 @@
     ],
     "psr": [
       {
-        "id": "famous.tsheefak",
-        "text": "تشيفك؟",
-        "english": "How are you?",
-        "standard": "كيف حالك؟",
-        "noteAr": "الكاف قد تُنطق «تش» في بعض اللهجات الريفية؛ النطق يختلف حسب القرية والمتكلم",
-        "note": "Kaf can become ch in some rural varieties; pronunciation varies by village and speaker",
-        "example": "تشيفك يا خال؟ تشيف الأهل؟",
-        "concept": "how_are_you"
-      },
-      {
         "id": "famous.hassa",
         "text": "هسّا",
         "english": "Now",
         "standard": "الآن",
-        "noteAr": "كلمة الوقت الحالي في الريف",
-        "note": "The countryside word for right now",
-        "example": "هسّا بنروح عالزيتون",
+        "noteAr": "كلمة الوقت الحالي بمعنى «الآن»",
+        "note": "The word for 'right now'",
+        "example": "انا هسا طايحة على البلد",
+        "noteSources": [
+          {
+            "title": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #34388 (هَسَّا)",
+            "titleAr": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #34388 (هَسَّا)",
+            "url": "https://sites.google.com/nyu.edu/palestine-lexicon/"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «هَسَّا» بمعنى now وبيدّي جملة استعمال؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
         "concept": "now"
       },
       {
@@ -6059,38 +6057,52 @@
         "text": "يا خال",
         "english": "Uncle!",
         "standard": "يا خالي",
-        "noteAr": "نداء احترام لأي راجل أكبر منك",
-        "note": "A respectful call for any older man",
-        "example": "تفضّل يا خال، الشاي جاهز",
+        "noteAr": "الخال هو أخو الأم، وبتتقال نداء برضه",
+        "note": "A maternal uncle; also used as a form of address",
+        "example": "",
+        "noteSources": [
+          {
+            "title": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #8939 (خَال)",
+            "titleAr": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #8939 (خَال)",
+            "url": "https://sites.google.com/nyu.edu/palestine-lexicon/"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «خَال» بمعنى maternal_uncle؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
         "concept": "sir"
-      },
-      {
-        "id": "famous.heetsh",
-        "text": "هيتش",
-        "english": "Like this",
-        "standard": "هكذا",
-        "noteAr": "بعض اللهجات الريفية تنطق الكاف «تش»، وليس كل اللهجات أو الكلمات",
-        "note": "Some rural varieties have ch for kaf, but not in every variety or word",
-        "example": "اعملها هيتش، أسهل",
-        "concept": "like_this"
       },
       {
         "id": "famous.mawsam_el_zeitun",
         "text": "موسم الزيتون",
         "english": "Olive season",
         "standard": "موسم الزيتون",
-        "noteAr": "العيلة كلّها بتطلع تقطف سوا، وده أحلى موسم في السنة",
-        "note": "The whole family goes out to pick together, the best season of the year",
-        "example": "بموسم الزيتون كل القرية بتطلع عالأرض"
+        "noteAr": "موسم قطف الزيتون، والعيلة كلها بتنزل تقطف سوا",
+        "note": "Olive harvest, when the whole family goes out to pick together",
+        "example": "",
+        "noteSources": [
+          {
+            "title": "Al Jazeera, \"Olives – A Palestinian family affair\", 20 Oct 2010 — \"It is olive harvest in the occupied Palestinian Territory\"",
+            "titleAr": "الجزيرة، «Olives – A Palestinian family affair»، 20 أكتوبر 2010 — «It is olive harvest in the occupied Palestinian Territory»",
+            "url": "https://www.aljazeera.com/features/2010/10/20/olives-a-palestinian-family-affair"
+          }
+        ],
+        "singleSourceReason": "التقرير بيوصف موسم الزيتون كشغل العيلة كلها سوا؛ والادعاء الثقافي مش محتاج غير مصدر واحد موثّق بشرح سبب كفايته."
       },
       {
         "id": "famous.yamma",
         "text": "يمّا",
         "english": "Mom",
         "standard": "يا أمّي",
-        "noteAr": "نداء الأم بحنيّة، وكمان تعجّب «يمّا!»",
-        "note": "Calling mom tenderly, also 'oh my!'",
-        "example": "يمّا، الأكل زاكي كتير",
+        "noteAr": "نداء الأم، وبتتقال كمان للتعجّب",
+        "note": "Calling mum, and also said in shock or surprise",
+        "example": "يمّا وين الأكل؟",
+        "noteSources": [
+          {
+            "title": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #538 (يَمَّا)",
+            "titleAr": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #538 (يَمَّا)",
+            "url": "https://sites.google.com/nyu.edu/palestine-lexicon/"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «يَمَّا» بمعنى mum وOMG في النداء، وبيدّي جمل الاستعمال؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
         "concept": "mom"
       },
       {
@@ -6098,9 +6110,17 @@
         "text": "يابا",
         "english": "Dad",
         "standard": "يا أبي",
-        "noteAr": "نداء الأب في الريف",
-        "note": "Calling dad in the countryside",
-        "example": "يابا وين حاطط المفتاح؟",
+        "noteAr": "نداء الأب",
+        "note": "Calling dad",
+        "example": "",
+        "noteSources": [
+          {
+            "title": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #29 (يَابَا)",
+            "titleAr": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #29 (يَابَا)",
+            "url": "https://sites.google.com/nyu.edu/palestine-lexicon/"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «يَابَا» بمعنى daddy/father؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
         "concept": "dad"
       },
       {
@@ -6108,27 +6128,34 @@
         "text": "زاكي",
         "english": "Tasty",
         "standard": "لذيذ",
-        "noteAr": "مدح الأكل في فلسطين",
-        "note": "How Palestinians praise food",
-        "example": "المسخّن زاكي كتير"
-      },
-      {
-        "id": "famous.tsalb",
-        "text": "تشلب",
-        "english": "Dog",
-        "standard": "كلب",
-        "noteAr": "الكاف قد تُنطق «تش» في بعض اللهجات الريفية، ولا تُعمّم القاعدة على كل القرى",
-        "note": "Kaf can become ch in some rural varieties; this is not a rule for every village",
-        "example": "التشلب بيحرس الحاكورة"
+        "noteAr": "صفة للطعام بمعنى «لذيذ»",
+        "note": "Said of food: delicious",
+        "example": "",
+        "noteSources": [
+          {
+            "title": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #13057 (زَاكِي)",
+            "titleAr": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #13057 (زَاكِي)",
+            "url": "https://sites.google.com/nyu.edu/palestine-lexicon/"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «زَاكِي» بمعنى delicious ومقابلها الفصيح «لذيذ»؛ الكلمة ومعناها مصدر واحد موثّق يكفيها."
       },
       {
         "id": "famous.ya_3ammi",
         "text": "يا عمّي",
         "english": "My uncle",
         "standard": "يا عمّي",
-        "noteAr": "نداء لأي راجل كبير، أو بين الأصحاب بهزار",
-        "note": "Any older man, or friends in jest",
-        "example": "اسمع يا عمّي، القصة طويلة",
+        "noteAr": "العمّ هو أخو الأب، وبتتقال نداء برضه",
+        "note": "A paternal uncle; also used as a form of address",
+        "example": "",
+        "noteSources": [
+          {
+            "title": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #21827 (عَمّ)",
+            "titleAr": "Maknuune: A Large Open Palestinian Arabic Lexicon (Dibas, Khairallah, Habash et al., WANLP 2022) — مدخل #21827 (عَمّ)",
+            "url": "https://sites.google.com/nyu.edu/palestine-lexicon/"
+          }
+        ],
+        "singleSourceReason": "المعجم بيسجّل «عَمّ» بمعنى paternal_uncle؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
         "concept": "sir"
       },
       {
