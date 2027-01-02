@@ -4026,16 +4026,6 @@
     ],
     "sai": [
       {
-        "id": "famous.ya_wad_3ammi",
-        "text": "يا ود عمّي",
-        "english": "Hey cousin",
-        "standard": "يا ابن عمّي",
-        "noteAr": "نداء محبّة لأي راجل، حتى لو مش قريبك فعلًا",
-        "note": "Warm way to call any man, related or not",
-        "example": "تعالى يا ود عمّي اشرب الشاي",
-        "concept": "buddy"
-      },
-      {
         "id": "famous.gawi",
         "text": "جوي",
         "english": "Very",
@@ -4090,22 +4080,21 @@
       },
       {
         "id": "famous.keef",
-        "text": "كيف؟",
+        "text": "كِيه؟",
         "english": "How?",
         "standard": "كيف؟",
-        "noteAr": "الصعيد بيستعمل «كيف» بدل «إزاي»",
-        "note": "Upper Egypt says 'keef' instead of Cairo's 'ezzay'",
-        "example": "كيف حالك يا خوي؟",
+        "noteAr": "أداة الاستفهام في الصعيد بمعنى «إزاي»",
+        "note": "The Saʿīdī interrogative for 'how'",
+        "example": "",
+        "noteSources": [
+          {
+            "title": "Khalafallah, A Descriptive Grammar of Saʿīdī Egyptian Colloquial Arabic (Mouton, 1969) — ص77 (أداة الاستفهام 'ke:)",
+            "titleAr": "Khalafallah, A Descriptive Grammar of Saʿīdī Egyptian Colloquial Arabic (Mouton, 1969) — ص77 (أداة الاستفهام 'ke:)",
+            "url": "https://archive.org/details/SaidiArabic"
+          }
+        ],
+        "singleSourceReason": "الكتاب بيسجّل أداة الاستفهام الصعيدية /'ke:/ بمعنى how في قسم كامل؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
         "concept": "how"
-      },
-      {
-        "id": "famous.ya_boy",
-        "text": "يا بوي!",
-        "english": "Oh my!",
-        "standard": "يا للعجب!",
-        "noteAr": "تعجّب أو خضّة، أصلها «يا أبوي»",
-        "note": "Surprise or a little shock; it literally means 'oh father'",
-        "example": "يا بوي! القطر فاتني"
       },
       {
         "id": "famous.zein",
@@ -4124,44 +4113,6 @@
         ],
         "singleSourceReason": "الكتاب بيسجّل /zeni/ بمعنى good وجمعها /zeni:n/؛ الكلمة ومعناها مصدر واحد موثّق يكفيها.",
         "concept": "good"
-      },
-      {
-        "id": "famous.ya_khoy",
-        "text": "يا خوي",
-        "english": "My brother",
-        "standard": "يا أخي",
-        "noteAr": "نداء أخوي لأي حد بتحترمه",
-        "note": "A brotherly call for anyone you respect",
-        "example": "تسلم يا خوي، مش هنساهالك",
-        "concept": "buddy"
-      },
-      {
-        "id": "famous.mashy_el_hal",
-        "text": "ماشي الحال",
-        "english": "Things are fine",
-        "standard": "الأمور تسير بخير",
-        "noteAr": "ردّ متواضع على «عامل إيه؟»",
-        "note": "A modest answer to 'how are you doing?'",
-        "example": "الحمد لله، ماشي الحال"
-      },
-      {
-        "id": "famous.el_dar",
-        "text": "الدار",
-        "english": "The house",
-        "standard": "البيت",
-        "noteAr": "في الصعيد والريف البيت اسمه الدار",
-        "note": "In Upper Egypt and the countryside, home is 'el-dar'",
-        "example": "اتفضّل الدار دارك",
-        "concept": "house"
-      },
-      {
-        "id": "famous.el_sa3eed_fo2",
-        "text": "الصعيد فوق",
-        "english": "Upper Egypt is on top",
-        "standard": "الصعيد في الأعلى",
-        "noteAr": "مقولة فخر صعيدية أصيلة: الصعيد دايماً فوق",
-        "note": "A classic line of Sa'idi pride: Upper Egypt always comes out on top",
-        "example": "متنساش أصلك: الصعيد فوق!"
       },
       {
         "id": "famous.el_3omda",
